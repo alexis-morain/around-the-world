@@ -33,15 +33,15 @@ A work counts for a country if it was made there (author from the country, or pr
 
 Fiction only, animation allowed, documentaries excluded. A film is used only once.
 
-### Books (165) and series (123)
+### Books (171) and series (123)
 
 | Level | Books | Series | Rule |
 |---|---|---|---|
 | A | 32 | 43 | Sourced: national sales, a national reading poll or a set text of the school curriculum for books; a measured audience record (Nielsen, BARB, Médiamétrie, Kantar…) for series. |
-| B | 57 | 59 | Strong signal: a sourced pick that rests only on a worldwide figure, a mention without a figure or a single season, or an automatic pick with a strong signal (10+ Wikipedia articles for a book, 50+ TMDB votes for a series). |
-| C | 76 | 21 | Automatic pick with a weak signal. |
+| B | 61 | 59 | Strong signal: a sourced pick that rests only on a worldwide figure, a mention without a figure or a single season, or an automatic pick with a strong signal (10+ Wikipedia articles for a book, 50+ TMDB votes for a series). |
+| C | 78 | 21 | Automatic pick with a weak signal. |
 
-Automatic picks: the literary work by an author of the country with the most Wikipedia articles (Wikidata, religious and political texts excluded), and the country's most-voted series on TMDB. 34 countries have no book and 106 no series yet, mostly small states.
+Automatic picks: the literary work by an author of the country with the most Wikipedia articles (Wikidata, religious and political texts excluded), and the country's most-voted series on TMDB. 28 countries have no book and 76 no series yet, mostly small states.
 
 Every manual call is written down with its reason, in French: [`data/overrides.json`](data/overrides.json) for films, [`data/overrides_livres_series.json`](data/overrides_livres_series.json) for books and series. Full method: [`docs/methode.md`](docs/methode.md) (in French).
 
@@ -83,7 +83,7 @@ python3 scripts/export_xlsx.py      # writes films-du-monde.xlsx (needs openpyxl
 
 `enrich_ratings.py` reads the ratings through the movie lookup of a [Radarr](https://radarr.video/) instance (`RADARR_URL` and `RADARR_API_KEY` in `.env`). Without one, keep the committed `data/ratings.json`.
 
-Sourced research lives in `data/raw/`: `tierA_*.json` and `tierA2_*.json` for films ([`docs/spec-niveau-A.md`](docs/spec-niveau-A.md)), `bsA_*.json` for books and series ([`docs/spec-livres-series.md`](docs/spec-livres-series.md)).
+Sourced research lives in `data/raw/`: `tierA_*.json` to `tierA3_*.json` for films, with the checks of A picks in `verif_A_*.json` ([`docs/spec-niveau-A.md`](docs/spec-niveau-A.md)), `bsA_*.json` to `bsA4_*.json` for books and series ([`docs/spec-livres-series.md`](docs/spec-livres-series.md)).
 
 ## Credits and licenses
 
