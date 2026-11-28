@@ -1,0 +1,104 @@
+[
+ {
+  "iso2": "HK",
+  "book": {
+   "level": "A",
+   "title_original": "射鵰英雄傳",
+   "title_fr": "La Légende du héros chasseur d'aigles",
+   "title_en": "The Legend of the Condor Heroes",
+   "author": "Jin Yong",
+   "year": 1957,
+   "language": "zh",
+   "wikidata": "Q1197817",
+   "metric": "sales",
+   "value": "Jin Yong : plus de 100 millions d'exemplaires vendus (tous titres)",
+   "source_url": "https://en.wikipedia.org/wiki/Jin_Yong",
+   "note": "Feuilleton du Hong Kong Commercial Daily (1957-1959). Le chiffre de ventes porte sur l'auteur, pas sur ce titre, son roman le plus connu. Contrôle du 27/11. La série retenue pour Hong Kong en est l'adaptation de TVB (1983)."
+  }
+ },
+ {
+  "iso2": "DO",
+  "book": {
+   "level": "A",
+   "title_original": "Enriquillo",
+   "title_fr": "Enriquillo",
+   "title_en": "Enriquillo",
+   "author": "Manuel de Jesús Galván",
+   "year": 1882,
+   "language": "es",
+   "wikidata": "Q5834045",
+   "metric": "canon",
+   "value": "roman national, édité par le ministère de l'Éducation",
+   "source_url": "https://es.wikipedia.org/wiki/Enriquillo_(novela)",
+   "note": "Roman historique sur le cacique taïno Enriquillo, dans la bibliothèque numérique du ministère de l'Éducation dominicain. Pas de chiffre de ventes."
+  }
+ },
+ {
+  "iso2": "LA",
+  "book": {
+   "level": "A",
+   "title_original": "ສັງສິນໄຊ",
+   "title_fr": "Sinxay",
+   "title_en": "Sang Sinxay (Sinxay)",
+   "author": "Pangkham",
+   "year": null,
+   "language": "lo",
+   "wikidata": "Q6637829",
+   "metric": "canon",
+   "value": "l'un des trois chefs-d'œuvre de la littérature lao",
+   "source_url": "https://en.wikipedia.org/wiki/Sang_Sinxay",
+   "note": "Épopée en vers de l'époque du Lan Xang (XVIe-XVIIe siècle), attribuée à Pangkham. Pas de chiffre de lecture."
+  }
+ },
+ {
+  "iso2": "LR",
+  "book": {
+   "level": "A",
+   "title_original": "Murder in the Cassava Patch",
+   "title_fr": "Meurtre dans le champ de manioc",
+   "title_en": "Murder in the Cassava Patch",
+   "author": "Bai T. Moore",
+   "year": 1968,
+   "language": "en",
+   "wikidata": "Q17110069",
+   "metric": "canon",
+   "value": "classique enseigné au lycée",
+   "source_url": "https://en.wikipedia.org/wiki/Bai_T._Moore",
+   "note": "Novella de Bai T. Moore, classique de la littérature libérienne encore étudié au lycée selon Wikipédia."
+  }
+ },
+ {
+  "iso2": "MD",
+  "book": {
+   "level": "A",
+   "title_original": "Povara bunătății noastre",
+   "title_fr": "Le Poids de notre bonté",
+   "title_en": "The Burden of Our Kindness",
+   "author": "Ion Druță",
+   "year": 1968,
+   "language": "ro",
+   "wikidata": "Q20007023",
+   "metric": "canon",
+   "value": "classique de la prose moldave",
+   "source_url": "https://ro.wikipedia.org/wiki/Povara_bun%C4%83t%C4%83%C8%9Bii_noastre",
+   "note": "Dilogie d'Ion Druță, né en Bessarabie, sur un village de la plaine de Soroca de 1914 aux débuts du régime soviétique. Aucune source de lecture : choix fragile."
+  }
+ },
+ {
+  "iso2": "NE",
+  "book": {
+   "level": "A",
+   "title_original": "Sarraounia",
+   "title_fr": "Sarraounia",
+   "title_en": "Sarraounia",
+   "author": "Abdoulaye Mamani",
+   "year": 1980,
+   "language": "fr",
+   "wikidata": "Q139373124",
+   "metric": "canon",
+   "value": "roman de référence sur la reine Sarraounia",
+   "source_url": "https://en.wikipedia.org/wiki/Abdoulaye_Mamani",
+   "note": "Roman d'Abdoulaye Mamani sur la résistance de la reine azna à la colonne Voulet-Chanoine (1899), adapté au cinéma en 1986. Usage scolaire évoqué par un extrait seulement : choix fragile."
+  }
+ }
+]

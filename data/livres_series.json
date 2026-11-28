@@ -1558,7 +1558,27 @@
   "note": "Série : Seule candidate : une série russe."
  },
  "DO": {
-  "book": null,
+  "book": {
+   "orig": "Enriquillo",
+   "fr": "Enriquillo",
+   "en": "Enriquillo",
+   "author": "Manuel de Jesús Galván",
+   "author_en": "Manuel de Jesús Galván",
+   "year": "1882",
+   "qid": "",
+   "links": 0,
+   "cover": null,
+   "cover_credit": "",
+   "level": "B",
+   "metric": "canon",
+   "value": "roman national, édité par le ministère de l'Éducation",
+   "source_url": "https://es.wikipedia.org/wiki/Enriquillo_(novela)",
+   "research_note": "Roman historique sur le cacique taïno Enriquillo, dans la bibliothèque numérique du ministère de l'Éducation dominicain. Pas de chiffre de ventes.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": {
    "orig": "Líos de Familia",
    "fr": "Líos de Familia",
@@ -1575,7 +1595,7 @@
    "value": "10",
    "source_url": "https://www.themoviedb.org/tv/157305"
   },
-  "note": "Livre : Les candidats sont de Vargas Llosa (Pérou) ; pas d'œuvre dominicaine assez documentée."
+  "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11)."
  },
  "DZ": {
   "book": {
@@ -2291,7 +2311,27 @@
   "note": ""
  },
  "HK": {
-  "book": null,
+  "book": {
+   "orig": "射鵰英雄傳",
+   "fr": "La Légende du héros chasseur d'aigles",
+   "en": "The Legend of the Condor Heroes",
+   "author": "Jin Yong",
+   "author_en": "Jin Yong",
+   "year": "1957",
+   "qid": "Q1197817",
+   "links": 14,
+   "level": "B",
+   "metric": "sales",
+   "value": "Jin Yong : plus de 100 millions d'exemplaires vendus (tous titres)",
+   "source_url": "https://en.wikipedia.org/wiki/Jin_Yong",
+   "cover": null,
+   "cover_credit": "",
+   "research_note": "Feuilleton du Hong Kong Commercial Daily (1957-1959). Le chiffre de ventes porte sur l'auteur, pas sur ce titre, son roman le plus connu. Contrôle du 27/11. La série retenue pour Hong Kong en est l'adaptation de TVB (1983).",
+   "overview_fr": "",
+   "overview_en": "The Legend of the Condor Heroes (射鵰英雄傳) is a wuxia novel by Chinese writer Jin Yong. It is the first part of the Condor Trilogy and is followed by The Return of the Condor Heroes and The Heaven Sword and Dragon Saber. It was first serialized between 1 January 1957 and 19 May 1959 in the newspaper Hong Kong Commercial Daily. Jin Yong revised the novel twice, first in the 1970s and later in the 2000s.",
+   "wiki_fr": "",
+   "wiki_en": "https://en.wikipedia.org/wiki/The_Legend_of_the_Condor_Heroes"
+  },
   "series": {
    "orig": "射鵰英雄傳",
    "fr": "射鵰英雄傳",
@@ -2309,7 +2349,7 @@
    "source_url": "https://zh.wikipedia.org/wiki/射鵰英雄傳_(1983年電視劇)",
    "research_note": "Pages Wikipédia zh et en ouvertes (mêmes chiffres) ; source primaire (TVB) non consultée. Remplace Come Home Love: Lo and Behold (choix auto). Série en cantonais, adaptée de Jin Yong ; production TVB de Hong Kong."
   },
-  "note": "Série : niveau B, chiffres de TVB repris par Wikipédia."
+  "note": "Livre : niveau B, ventes connues pour l'auteur seulement (recherche du 27/11). Série : niveau B, chiffres de TVB repris par Wikipédia."
  },
  "HN": {
   "book": {
@@ -3177,9 +3217,29 @@
   "note": "Livre : niveau B, liste de lecture familiale du ministère (2026), pas un classement des ventes."
  },
  "LA": {
-  "book": null,
+  "book": {
+   "orig": "ສັງສິນໄຊ",
+   "fr": "Sinxay",
+   "en": "Sang Sinxay (Sinxay)",
+   "author": "Pangkham",
+   "author_en": "Pangkham",
+   "year": "",
+   "qid": "Q6637829",
+   "links": 7,
+   "level": "B",
+   "metric": "canon",
+   "value": "l'un des trois chefs-d'œuvre de la littérature lao",
+   "source_url": "https://en.wikipedia.org/wiki/Sang_Sinxay",
+   "cover": null,
+   "cover_credit": "",
+   "research_note": "Épopée en vers de l'époque du Lan Xang (XVIe-XVIIe siècle), attribuée à Pangkham. Pas de chiffre de lecture.",
+   "overview_fr": "",
+   "overview_en": "Sang Sinxay is a Lao epic poem written by Pang Kham. It tells the story of the hero Sinxay (ສິນໄຊ) who goes on a quest to rescue his aunt Soumountha (ສູມຸນທາ) who was abducted by the demon Nyak Koumphan (ຍັກກູມພັນ). The poem is believed to have been written sometime between the mid-16th and the end of the 17th century in the Lao kingdom of Lan Xang. Sang Sinxay is considered one of the three masterpieces of Lao literature. The poem is popular in Laos and in the Isan region of Thailand, where its scenes are also depicted on numerous temples.",
+   "wiki_fr": "",
+   "wiki_en": "https://en.wikipedia.org/wiki/Sang_Sinxay"
+  },
   "series": null,
-  "note": ""
+  "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11)."
  },
  "LB": {
   "book": {
@@ -3308,9 +3368,29 @@
   "note": "Livre : titre original forcé (Wikidata renvoie un titre japonais)."
  },
  "LR": {
-  "book": null,
+  "book": {
+   "orig": "Murder in the Cassava Patch",
+   "fr": "Meurtre dans le champ de manioc",
+   "en": "Murder in the Cassava Patch",
+   "author": "Bai T. Moore",
+   "author_en": "Bai T. Moore",
+   "year": "1968",
+   "qid": "Q17110069",
+   "links": 1,
+   "level": "B",
+   "metric": "canon",
+   "value": "classique enseigné au lycée",
+   "source_url": "https://en.wikipedia.org/wiki/Bai_T._Moore",
+   "cover": null,
+   "cover_credit": "",
+   "research_note": "Novella de Bai T. Moore, classique de la littérature libérienne encore étudié au lycée selon Wikipédia.",
+   "overview_fr": "",
+   "overview_en": "Murder in the Cassava Patch is a 1968 novella by Liberian novelist Bai T. Moore. It is required reading for every Liberian high school student, and is widely regarded as a Liberian literary classic in what is a developing literary tradition. It is based on a historic murder.",
+   "wiki_fr": "",
+   "wiki_en": "https://en.wikipedia.org/wiki/Murder_in_the_Cassava_Patch"
+  },
   "series": null,
-  "note": "Livre : Seuls candidats : des mémoires et des anthologies peu documentés."
+  "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11)."
  },
  "LS": {
   "book": {
@@ -3343,7 +3423,7 @@
    "en": "The Seasons",
    "author": "Kristijonas Donelaitis",
    "author_en": "Kristijonas Donelaitis",
-   "year": "1765",
+   "year": "1869",
    "qid": "Q7762870",
    "links": 9,
    "level": "C",
@@ -3560,7 +3640,27 @@
   "note": ""
  },
  "MD": {
-  "book": null,
+  "book": {
+   "orig": "Povara bunătății noastre",
+   "fr": "Le Poids de notre bonté",
+   "en": "The Burden of Our Kindness",
+   "author": "Ion Druță",
+   "author_en": "Ion Druță",
+   "year": "1968",
+   "qid": "",
+   "links": 0,
+   "cover": null,
+   "cover_credit": "",
+   "level": "C",
+   "metric": "canon",
+   "value": "classique de la prose moldave",
+   "source_url": "https://ro.wikipedia.org/wiki/Povara_bun%C4%83t%C4%83%C8%9Bii_noastre",
+   "research_note": "Dilogie d'Ion Druță, né en Bessarabie, sur un village de la plaine de Soroca de 1914 aux débuts du régime soviétique. Aucune source de lecture : choix fragile.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": {
    "orig": "Plaha",
    "fr": "Plaha",
@@ -3577,7 +3677,7 @@
    "value": "6",
    "source_url": "https://www.themoviedb.org/tv/301024"
   },
-  "note": "Livre : Pas d'œuvre moldave assez documentée."
+  "note": "Livre : niveau C, classique sans chiffre de lecture (recherche du 27/11)."
  },
  "ME": {
   "book": {
@@ -3960,9 +4060,29 @@
   "note": "Livre : Seul candidat : les mémoires de Sam Nujoma."
  },
  "NE": {
-  "book": null,
+  "book": {
+   "orig": "Sarraounia",
+   "fr": "Sarraounia",
+   "en": "Sarraounia",
+   "author": "Mamani Abdoulaye",
+   "author_en": "Abdoulaye Mamani",
+   "year": "1980",
+   "qid": "Q139373124",
+   "links": 0,
+   "level": "C",
+   "metric": "canon",
+   "value": "roman de référence sur la reine Sarraounia",
+   "source_url": "https://en.wikipedia.org/wiki/Abdoulaye_Mamani",
+   "cover": "/covers/Q139373124.jpg",
+   "cover_credit": "https://openlibrary.org/works/OL6378548W",
+   "research_note": "Roman d'Abdoulaye Mamani sur la résistance de la reine azna à la colonne Voulet-Chanoine (1899), adapté au cinéma en 1986. Usage scolaire évoqué par un extrait seulement : choix fragile.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": null,
-  "note": "Livre : Seul candidat : un livre d'un auteur nigérian."
+  "note": "Livre : niveau C, classique sans chiffre de lecture (recherche du 27/11)."
  },
  "NG": {
   "book": {
@@ -5118,8 +5238,8 @@
    "orig": "",
    "fr": "",
    "en": "They Poured Fire on Us From the Sky",
-   "author": "Alephonsion Deng, Benson Deng",
-   "author_en": "Alephonsion Deng, Benson Deng",
+   "author": "Benson Deng, Alephonsion Deng",
+   "author_en": "Benson Deng, Alephonsion Deng",
    "year": "2005",
    "qid": "Q7783748",
    "links": 1,

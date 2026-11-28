@@ -1,0 +1,94 @@
+[
+  {
+    "iso2": "NI",
+    "current_title": "La Yuma (2010)",
+    "verdict": "confirmé",
+    "reason": "Page ouverte : la revue (Casi) literal (2019) dit « la película nicaragüense más taquillera hasta ahora », 26 000 billets au Nicaragua (6 semaines sur tous les écrans) et 19 000 en France, soit 45 000 au total. Le chiffre retenu (26 000) est bien le chiffre domestique. Film nicaraguayen (Camila Films, réalisatrice française installée à Managua depuis 1989, actrice nicaraguayenne), en espagnol. Réserve : le même article cite Alsino y el cóndor (1982, 38 000 spectateurs « en salles ») comme seul comparable, sans dire si c'est au Nicaragua ; c'est une coproduction internationale réalisée par le Chilien Miguel Littín, donc pas un film national au sens de la spec. Aucun autre film nicaraguayen chiffré trouvé. Chiffre issu de la presse culturelle, pas d'un institut.",
+    "source_checked": "https://casiliteral.com/la-ventana-discreta/diez-anos-de-la-pelicula-nicaraguense-la-yuma/",
+    "replacement": null
+  },
+  {
+    "iso2": "CM",
+    "current_title": "Paris à tout prix (2008)",
+    "verdict": "à corriger",
+    "reason": "Même film, deux corrections. (1) Année : le film sort en 2007 (Africiné, article du 11/04/2008 : « Paris à tout prix (2007) » ; AllAfrica : 5 400 entrées au 14/08/2007 après la sortie du 9 août 2007). Seul Coulon (2011), cité par L'Étudiant africain, écrit 2008. (2) Chiffre : 70 000 spectateurs vient de Coulon (2011) via L'Étudiant africain (10/10/2026, page ouverte), qui précise qu'il n'existe aucune statistique officielle et que ce sont des estimations d'auteurs ; 25 000 en deux semaines à Douala, Yaoundé et Bafoussam. Africiné (page ouverte) dit seulement que le film « détient le record des entrées au Cameroun, 25 000 en deux semaines ». Film camerounais (Joséphine Ndagnou, financement d'entreprises camerounaises puis Francophonie), en français. Concurrent possible : Pousse-Pousse (1975, Daniel Kamwa) > 1 M d'entrées en Afrique francophone, sans chiffre Cameroun. Aucun film plus récent chiffré trouvé (3 salles dans le pays). À garder en A avec la mention « estimation, pas de suivi officiel ».",
+    "source_checked": "https://letudiantafricain.com/blog-letudiant-africain/le-cin%C3%A9ma-camerounais-arr%C3%AAt-sur-image ; https://www.africine.org/analyse/cinema-camerounais-la-re-montee-des-marches/7500",
+    "replacement": null
+  },
+  {
+    "iso2": "CR",
+    "current_title": "Maikol Yordan de viaje perdido (2014)",
+    "verdict": "confirmé",
+    "reason": "La Nación (26/01/2015, page ouverte) : 550 629 spectateurs en presque six semaines, devant La era del hielo 4 (543 790), « la película más taquillera en la historia de Costa Rica » ; chiffre fourni par le représentant du film à partir des données de la distributrice Romaly, pas par un institut. Film costaricien (La Media Docena, réal. Miguel Gómez), en espagnol. Un article du 31/03/2015 (extrait seulement) la dit « nouveau roi de la taquilla », donc le total final est plus haut que 550 629, sans chiffre trouvé. Suite Maikol Yordan 2 (2018) : plus de 100 000 spectateurs fin décembre 2018 (Teletica, extrait), sans revendication de record. Aucun autre film tico ne s'approche.",
+    "source_checked": "https://www.nacion.com/viva/cine/maikol-yordan-de-viaje-perdido-es-la-pelicula-mas-vista-en-la-historia-de-costa-rica/IZ7PGSKN3ZDG7HUGEPD5KHNOXY/story/",
+    "replacement": null
+  },
+  {
+    "iso2": "LK",
+    "current_title": "ගජමන් (Gajaman, 2023)",
+    "verdict": "à remplacer",
+    "reason": "Gajaman (LKR 610 M, Variety août 2025, page ouverte) n'est plus en tête. The Sri COM (19/11/2026, page ouverte) classe : 1. Eda Raa (2026) plus d'1 milliard LKR, premier film cinghalais à passer ce seuil en 63 jours ; 2. Dharmayuddhaya 2 (2026) 630,5 M ; 3. Gajaman 610 M. Eda Raa : biopic du chanteur Milton Mallawarachchi, film national en cinghalais (réal. Aruna Chamaka), fiction biographique. Un post Facebook donne 948,3 M à 50 jours, cohérent. Réserves : chiffres de presse en ligne (pas d'institut, le pays n'a pas de suivi officiel), page très courte ; à revérifier si un article du Sunday Times ou du Daily Mirror donne un total final. Dharmayuddhaya 2 : 500 M en 50 jours selon NewsFirst (extrait). Le choix de Dharmayuddhaya 2 dans les notes de départ (ouverture record) est dépassé.",
+    "source_checked": "https://www.thesricom.lk/eda-raa-makes-history-as-the-first-sinhala-film-to-cross-rs-1-billion-at-the-box-office/",
+    "replacement": {
+      "iso2": "LK",
+      "title_original": "එදා රෑ",
+      "title_en": "Eda Raa (One Voice, Million Hearts)",
+      "year": 2026,
+      "language": "si",
+      "animation": false,
+      "metric": "domestic_gross",
+      "value": "LKR 1+ billion (plus de 1 000 millions de roupies) en 63 jours",
+      "source_url": "https://www.thesricom.lk/eda-raa-makes-history-as-the-first-sinhala-film-to-cross-rs-1-billion-at-the-box-office/",
+      "runner_up": "Dharmayuddhaya 2 (2026), LKR 630,5 M ; Gajaman (2023), LKR 610 M",
+      "note": "Biopic du chanteur Milton Mallawarachchi, sorti le 18/09/2026. Chiffre de presse en ligne (The Sri COM, 19/11/2026), pas d'institut de suivi au Sri Lanka ; film encore en salles, total final plus haut."
+    }
+  },
+  {
+    "iso2": "CI",
+    "current_title": "Marabout chéri (2023)",
+    "verdict": "à corriger",
+    "reason": "Film et chiffre tiennent, la source non. L'URL actuelle (cotedivoirecinema.com/.../test-article-1) est un article de test. Wikipedia fr « Box-office Côte d'Ivoire » (page ouverte) donne, d'après le bulletin ONAC-CI / Côte d'Ivoire Cinéma n° 7 (oct. 2025) : 1. Marabout chéri 2023, 35 312 entrées ; 2. Dans la peau d'un caïd 2019, 21 483 ; 3. Le Gendarme de Abobo 2019, 21 079 (hors coproductions minoritaires). Film ivoirien (réal. Kadhy Touré, en français). Réserves : suivi chiffré seulement depuis 2019 (publication officielle depuis 2024), donc les films plus anciens ne sont pas comparables ; des articles de 2023 (Info Directe, extrait) annoncent plus de 63 000 entrées « en Afrique », chiffre non limité à la Côte d'Ivoire. Remplacer la source par la page Wikipedia ou le PDF ONAC https://cotedivoirecinema.com/wp-content/uploads/2025/10/NUMERO-7-OCT-25-CI-Box-Office-.pdf (non ouvert).",
+    "source_checked": "https://fr.wikipedia.org/wiki/Box-office_C%C3%B4te_d%27Ivoire",
+    "replacement": null
+  },
+  {
+    "iso2": "HN",
+    "current_title": "¿Quién paga la cuenta? (2013)",
+    "verdict": "confirmé",
+    "reason": "La Prensa (07/04/2018, page ouverte) : « la película hondureña más taquillera de la historia », 107 306 spectateurs ; Morazán (2017) seulement 43 765 ; Una loca Navidad catracha et Amor y frijoles complètent le podium (sans chiffre dans la page). Le chiffre de 92 000 pour Una loca Navidad catracha n'est pas dans cette page, non vérifié. Film hondurien (Guacamaya Films, Mathew Kodath), en espagnol. Le classement date de 2018 : aucun film hondurien plus récent chiffré au-dessus trouvé, mais la période 2018-2026 n'a pas été couverte par une source.",
+    "source_checked": "https://www.laprensa.hn/honduras/peliculas-hondurenas-taquillera-cinefilos-cine-honduras-quien-paga-la-cuenta-LCLP1166937",
+    "replacement": null
+  },
+  {
+    "iso2": "SV",
+    "current_title": "La balada de Hortensia (2024)",
+    "verdict": "à corriger",
+    "reason": "Même film, source à changer. La page Screen Daily actuelle (31/12/2024, ouverte) ne donne que plus de 25 000 entrées en quatre jours et le record battu de La Rebusqueda (2014, 22 300 en trois mois) ; elle ne contient pas 55 000. Le chiffre de 55 000 entrées vendues vient de Diario El Salvador (17/04/2025), vu en extrait de recherche seulement, page non ouverte (404 sur l'URL devinée) : « Tras batir el récord de taquilla local, con 55,000 entradas vendidas ». Source : https://diarioelsalvador.com (article « La Balada de Hortensia se prepara para su estreno en EE. UU. »). Film salvadorien (comédien Julio Yúdice, réal. Arturo Menéndez), en espagnol ; production Premiere Entertainment (coprod. avec acteurs mexicains/cubains). Mojados en Navidad (nov. 2025, même vedette) : aucun chiffre d'entrées trouvé, donc l'affirmation « 2e de l'historique » du choix actuel n'est pas vérifiée et un dépassement n'est pas exclu. Chiffre de fin de carrière non trouvé.",
+    "source_checked": "https://www.screendaily.com/news/premiere-entertainment-groups-the-ballad-of-hortensia-smashes-el-salvador-box-office-record-exclusive/5200419.article ; extrait Diario El Salvador du 17/04/2025",
+    "replacement": null
+  },
+  {
+    "iso2": "PY",
+    "current_title": "7 cajas (2012)",
+    "verdict": "confirmé",
+    "reason": "La Nación (05/06/2026, page ouverte), d'après le consultant Juan Pablo Orellana (données Comscore/Ultracine) : classement historique du cinéma paraguayen, 1. 7 cajas (2012) 280 371 tickets ; 2. Los buscadores (2017) 137 637 ; 3. Leal (2018) 100 324. Chiffres exacts. Film paraguayen (Juan Carlos Maneglia et Tana Schémbori), en espagnol et guarani. Source récente et chiffrée.",
+    "source_checked": "https://www.lanacion.com.py/espectaculo/2026/06/05/narciso-y-el-renacer-albirrojo-destacan-en-la-taquilla-nacional",
+    "replacement": null
+  },
+  {
+    "iso2": "UY",
+    "current_title": "En la puta vida (2001)",
+    "verdict": "confirmé",
+    "reason": "Subrayado (25/08/2026, page ouverte) : En la puta vida, environ 145 000 entrées d'après l'étude Udelar / ICAU / MEC (autres sources 140-150 000), « le plus grand succès du cinéma uruguayen moderne, aucun film national postérieur ne l'a dépassé ». Suivent El baño del Papa (2007) 68 000, El viñedo (2000) 64 000, 25 Watts (2001) 60 000, La noche de 12 años (2018) 58 000. Film uruguayen (réal. Beatriz Flores Silva), en espagnol (coprod. Argentine, Belgique, Espagne). Réserve : El pequeño héroe del Arroyo del Oro (1933) estimé à 150 000 spectateurs cumulés sur 20 ans, non comparable, déjà noté.",
+    "source_checked": "https://www.subrayado.com.uy/uruguay-el-cine-estas-son-las-peliculas-mas-vistas-la-historia-n1016292",
+    "replacement": null
+  },
+  {
+    "iso2": "BE",
+    "current_title": "Loft (2008)",
+    "verdict": "à corriger",
+    "reason": "Même film, chiffre et source à préciser. L'URL actuelle (cineuropa.org) est une page d'accueil. Wikipedia fr « Liste des films belges ayant fait le plus d'entrées en Belgique » (page ouverte, production majoritairement belge) : 1. Loft (2008) 1 194 434 entrées, néerlandais ; 2. Koko Flanel (1990) 1 082 000 ; 3. Hector (1987) 933 000 ; 4. Daens (1993) 848 000. Chiffre à remplacer par 1 194 434 (au lieu de « plus de 1 150 000 »). Wikipedia en (page ouverte) : 1 082 480 entrées au 19/02/2009 selon De Standaard, record flamand battant Koko Flanel. Film belge (Erik Van Looy, acteurs flamands), en néerlandais. Réserve : la liste fr est une ébauche, sans source de chiffres précise sauf renvoi au rapport VAF 2012 ; aucun film belge plus récent ne figure au-dessus.",
+    "source_checked": "https://fr.wikipedia.org/wiki/Liste_des_films_belges_ayant_fait_le_plus_d%27entr%C3%A9es_en_Belgique",
+    "replacement": null
+  }
+]

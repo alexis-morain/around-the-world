@@ -117,8 +117,8 @@
   "note": "Série : Seule candidate : une série russe."
  },
  "DO": {
-  "book": null,
-  "note": "Livre : Les candidats sont de Vargas Llosa (Pérou) ; pas d'œuvre dominicaine assez documentée."
+  "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11).",
+  "book_level": "B"
  },
  "DZ": {
   "book": "Q12212596",
@@ -174,7 +174,8 @@
  },
  "HK": {
   "series_level": "B",
-  "note": "Série : niveau B, chiffres de TVB repris par Wikipédia."
+  "note": "Livre : niveau B, ventes connues pour l'auteur seulement (recherche du 27/11). Série : niveau B, chiffres de TVB repris par Wikipédia.",
+  "book_level": "B"
  },
  "HR": {
   "series_level": "B",
@@ -235,6 +236,10 @@
   "book_level": "B",
   "note": "Livre : niveau B, liste de lecture familiale du ministère (2026), pas un classement des ventes."
  },
+ "LA": {
+  "book_level": "B",
+  "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11)."
+ },
  "LB": {
   "book": "Q1196302",
   "note": "Livre : Le Prophète de Khalil Gibran, écrit en anglais, retenu malgré la règle de langue : aucun candidat en arabe n'est documenté."
@@ -244,8 +249,8 @@
   "note": "Livre : titre original forcé (Wikidata renvoie un titre japonais)."
  },
  "LR": {
-  "book": null,
-  "note": "Livre : Seuls candidats : des mémoires et des anthologies peu documentés."
+  "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11).",
+  "book_level": "B"
  },
  "LT": {
   "book": "Q7762870",
@@ -267,8 +272,8 @@
   "note": "Livre : L'Ajurrūmiyya est une grammaire : Le Pain nu de Mohamed Choukri retenu."
  },
  "MD": {
-  "book": null,
-  "note": "Livre : Pas d'œuvre moldave assez documentée."
+  "note": "Livre : niveau C, classique sans chiffre de lecture (recherche du 27/11).",
+  "book_level": "C"
  },
  "MK": {
   "book": "Q29832270",
@@ -309,8 +314,8 @@
   "note": "Livre : Seul candidat : les mémoires de Sam Nujoma."
  },
  "NE": {
-  "book": null,
-  "note": "Livre : Seul candidat : un livre d'un auteur nigérian."
+  "note": "Livre : niveau C, classique sans chiffre de lecture (recherche du 27/11).",
+  "book_level": "C"
  },
  "NG": {
   "book_level": "B",
