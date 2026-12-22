@@ -69,7 +69,7 @@ Conséquence pratique : vous tomberez plus souvent sur un petit pays que sur un
 
 Environ six pays sur dix ont leurs trois œuvres, et le niveau varie beaucoup d'un type d'œuvre à l'autre. Sur 197 films, 82 sont de niveau A, 23 de niveau B, 63 de niveau C et 29 de niveau D, soit un peu plus de quatre sur dix en A.
 
-Pour les livres, 32 des 171 retenus sont en A, 61 en B et 78 en C. Pour les séries, 43 des 123 retenues sont en A, 59 en B et 21 en C. Le tirage tombe donc plus souvent sur un film solide que sur un livre solide, et certains pays n'ont pas de livre ni de série. Quand le trio est incomplet, la fiche affiche « Pas de série retenue pour ce pays » plutôt que d'inventer. C'est pour cela qu'il faut lire les tampons : une soirée A, A, A est possible, mais elle n'est pas garantie.
+Pour les livres, 31 des 178 retenus sont en A, 69 en B et 78 en C. Pour les séries, 41 des 126 retenues sont en A, 64 en B et 21 en C. Le tirage tombe donc plus souvent sur un film solide que sur un livre solide, et certains pays n'ont pas de livre ni de série. Quand le trio est incomplet, la fiche affiche « Pas de série retenue pour ce pays » plutôt que d'inventer. C'est pour cela qu'il faut lire les tampons : une soirée A, A, A est possible, mais elle n'est pas garantie.
 
 ## Et si vous préférez choisir vous-même plutôt que tirer ?
 

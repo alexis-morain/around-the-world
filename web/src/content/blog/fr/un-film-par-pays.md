@@ -80,11 +80,11 @@ Le [Nigeria](/pays/ng/) montre l'autre cas : le niveau A y repose sur un seul c
 
 ## Et les livres et les séries ?
 
-Même question, même échelle de fiabilité, avec des critères propres à chaque type. Le site compte 171 livres et 123 séries.
+Même question, même échelle de fiabilité, avec des critères propres à chaque type. Le site compte 178 livres et 126 séries.
 
-Pour les livres, 32 sont en niveau A (ventes dans le pays, sondage national de lecture ou classique du programme scolaire cité par une source), 61 en B et 78 en C. En France, c'est *Le Petit Prince*, plus de 12 millions d'exemplaires vendus dans le pays selon Wikipédia. En Corée, *Celui qui revient* de Han Kang, premier des ventes Yes24 sur dix ans.
+Pour les livres, 31 sont en niveau A (ventes dans le pays, sondage national de lecture ou classique du programme scolaire cité par une source), 69 en B et 78 en C. En France, c'est *Le Petit Prince*, plus de 12 millions d'exemplaires vendus dans le pays selon Wikipédia. En Corée, *Celui qui revient* de Han Kang, premier des ventes Yes24 sur dix ans.
 
-Pour les séries, 43 sont en A (audience mesurée dans le pays ou source explicite), 59 en B et 21 en C. La série française est *Dolmen* (2005, 12 879 360 téléspectateurs pour le dernier épisode d'après Médiamétrie). La série coréenne est *그대 그리고 나*, 66,9 % des foyers en 1998. Il reste 28 pays sans livre et 76 sans série, surtout des micro-États : le site préfère un trou à une invention.
+Pour les séries, 41 sont en A (audience mesurée dans le pays ou source explicite), 64 en B et 21 en C. La série française est *Dolmen* (2005, 12 879 360 téléspectateurs pour le dernier épisode d'après Médiamétrie). La série coréenne est *그대 그리고 나*, 66,9 % des foyers en 1998. Il reste 21 pays sans livre et 73 sans série, surtout des micro-États : le site préfère un trou à une invention.
 
 ## Comment s'en servir pour une soirée ?
 

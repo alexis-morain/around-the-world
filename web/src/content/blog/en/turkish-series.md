@@ -92,6 +92,6 @@ In France the site picks *Dolmen* (2005), 12,879,360 viewers for its last episod
 
 The country page gathers the film, the book and the series from the same country, with where to watch the film in France. IMDb and TMDB ratings, when they exist, play no part in the ranking but help you choose.
 
-The [series catalogue](/en/catalogue/?tab=series) lets you compare the level of each country. Of 123 series, 43 are level A, 59 are B and 21 are C. Small countries have few sources, and the [Method](/en/methode/) page explains what each level guarantees.
+The [series catalogue](/en/catalogue/?tab=series) lets you compare the level of each country. Of 126 series, 41 are level A, 64 are B and 21 are C. Small countries have few sources, and the [Method](/en/methode/) page explains what each level guarantees.
 
 If a more-watched Turkish series exists and you have its source, let us know. Turkish audience figures are a field where compilations contradict each other, and a sourced correction beats a legend.

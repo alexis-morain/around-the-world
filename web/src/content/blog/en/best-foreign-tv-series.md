@@ -1,6 +1,6 @@
 ---
-title: "Best foreign TV series: 43 shows by home-country audience"
-description: "Best foreign TV series, ranked by what their home country watched: 43 level-A shows out of 123, each with a measured audience and a source. Full table."
+title: "Best foreign TV series: 41 shows by home-country audience"
+description: "Best foreign TV series, ranked by what their home country watched: 41 level-A shows out of 126, each with a measured audience and a source. Full table."
 date: 2027-06-29
 lang: en
 translationKey: "series-etrangeres"
@@ -8,16 +8,16 @@ keyword: "best foreign tv series"
 countries: ["TR", "KR", "JP", "IT", "BR", "DK"]
 faq:
   - q: "What are the best foreign TV series to watch?"
-    a: "It depends on the yardstick. Ratings lists such as IMDb and Rotten Tomatoes rank by perceived quality. We rank by audience in the country of origin: 43 series in our catalogue have a measured, sourced audience, from Dolmen in France to Oshin in Japan, and each has its own country page."
+    a: "It depends on the yardstick. Ratings lists such as IMDb and Rotten Tomatoes rank by perceived quality. We rank by audience in the country of origin: 41 series in our catalogue have a measured, sourced audience, from Dolmen in France to Oshin in Japan, and each has its own country page."
   - q: "Which foreign series drew the biggest audience at home?"
     a: "In our table, the biggest single number is the M*A*S*H finale in the United States on 28 February 1983: 105.9 million viewers, the Nielsen record for a scripted episode. Percentages run higher elsewhere (Greece's Ψίθυροι Καρδιάς hit a 76.1 percent share) but cannot be compared with millions of viewers."
   - q: "Can you compare audiences across countries?"
     a: "Not directly. Each country has its own instrument (Médiamétrie, Nielsen, Ibope, Kantar, Barb) and its own measure: viewers, rating points, share, a season average or a record episode. The table shows them as published, with the source, rather than forcing them into one fake ranking."
   - q: "How many series on the site have a measured audience?"
-    a: "Of 123 national series, 43 are level A (measured audience or explicit source), 59 are B (at least 50 TMDB votes) and 21 are C. Of the 43 A series, 38 rest on an audience measurement, three on press reports, one on a survey and one on Netflix's viewing chart."
+    a: "Of 126 national series, 41 are level A (measured audience or explicit source), 64 are B (at least 50 TMDB votes, or a source without a measured audience) and 21 are C. Of the 41 A series, 36 rest on an audience measurement, three on press reports, one on a survey and one on Netflix's viewing chart."
 ---
 
-The best foreign TV series, in the site's sense, are the ones their home country watched most. We count 43 at level A out of 123 national series, each with a published audience figure and a source.
+The best foreign TV series, in the site's sense, are the ones their home country watched most. We count 41 at level A out of 126 national series, each with a published audience figure and a source.
 
 ## What do we mean by best foreign TV series?
 
@@ -37,11 +37,11 @@ For other regions, see [telenovelas](/en/blog/telenovelas/) in Latin America and
 
 The numbers cannot be compared line by line. One country gives viewers, another rating points, a third an audience share. Some describe a single episode, others a season average.
 
-*Farmacia de guardia* shows a peak of 13.85 million in Spain, *Matador* 3.6 million in Denmark ("probably overstated", per the Danish press), *Avenida Brasil* 50.9 Ibope points. There is no honest conversion between those three measures.
+*Farmacia de guardia* shows a peak of 13.85 million in Spain, *Matador* 3.6 million in Denmark ("probably overstated", per the Danish press), *Ikatan Cinta* 14.8 rating points in Indonesia. There is no honest conversion between those three measures.
 
 So we leave them as they are: level A does not say two series are equal. Our [method page](/en/methode/) details the four levels.
 
-## The 43 level-A series, by region
+## The 41 level-A series, by region
 
 Each row repeats the figure and source on the country page as it stood on 22 December 2026. Several come from search snippets, and the country page says so.
 
@@ -74,7 +74,6 @@ Each row repeats the figure and source on the country page as it stood on 22 Dec
 | Country | Series | Home-country audience | Source |
 |---|---|---|---|
 | Argentina | *Valientes* (2009) | 27.3 average rating points (Canal 13, 2009-2010) | [Wikipédia ES](https://es.wikipedia.org/wiki/Audiencia_de_televisi%C3%B3n_en_Argentina) |
-| Brazil | *Avenida Brasil* (2012) | final episode: 50.9 Ibope points, 72% share (19 Oct 2012) | [UOL](https://televisao.uol.com.br/noticias/redacao/2012/10/19/ultimo-capitulo-de-avenida-brasil-tem-509-de-ibope-e-e-maior-audiencia-da-tv-no-ano.htm) |
 | Canada | *Corner Gas* (2004) | 1.4M average; finale on 13 Apr 2009: 3.02M | [Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/corner-gas) |
 | Chile | *Amores de mercado* (2001) | 46.7 average rating points, peak 64 (Time Ibope) | [Wikipédia ES](https://es.wikipedia.org/wiki/Amores_de_mercado_(telenovela_chilena)) |
 | Colombia | *Yo soy Betty, la fea* (1999) | 54.7 rating points, episode 162 (20 Jun 2000) | [El Tiempo](https://www.eltiempo.com/cultura/cine-y-tv/betty-la-fea-que-records-tiene-la-telenovela-mas-vista-en-la-historia-de-colombia-819772) |
@@ -98,11 +97,10 @@ Each row repeats the figure and source on the country page as it stood on 22 Dec
 | Country | Series | Home-country audience | Source |
 |---|---|---|---|
 | India | *Ramayan* (1987) | 82% audience according to the BBC; broadcaster figures, not audited | [Wikipédia EN](https://en.wikipedia.org/wiki/Ramayan_(1987_TV_series)) |
-| Indonesia | *Ikatan Cinta* (2020) | rating 14.8, share 51.5% on 23 Feb 2021 (AGB Nielsen) | [Katadata](https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/cf50406d670ea40/termasuk-ikatan-cinta-ini-5-sinetron-yang-memperoleh-rating-tertinggi-di-indonesia) |
+| Indonesia | *Ikatan Cinta* (2020) | average rating 12.0 in 2021 (Nielsen); 14.8 and a 51.5% share on 23 Feb 2021 per the producer | [Katadata](https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/cf50406d670ea40/termasuk-ikatan-cinta-ini-5-sinetron-yang-memperoleh-rating-tertinggi-di-indonesia) |
 | Israel | *A Touch Away* (2007) | 28.9% average, the most-watched daily drama | [Ifat](https://ifat.co.il/%D7%A2%D7%A0%D7%A3-%D7%94%D7%A4%D7%A8%D7%A1%D7%95%D7%9D-%D7%95%D7%AA%D7%A2%D7%A9%D7%99%D7%99%D7%AA-%D7%94%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94-%D7%9B%D7%9E%D7%A8%D7%A7%D7%97%D7%94/) |
 | Japan | *Oshin* (1983) | 52.6% average, peak 62.9% (Video Research, Kanto) | [Ambassade du Japon](https://www.tt.emb-japan.go.jp/Oshin.htm) |
 | Malaysia | *7 Hari Mencintaiku* (2016) | 12M viewers (Nielsen) | [Wikipédia MS](https://ms.wikipedia.org/wiki/7_Hari_Mencintaiku_(musim_1)) |
-| New Zealand | *Outrageous Fortune* (2005) | finale: 724,980 viewers, 18.1% of the population (Nielsen) | [Stuff](https://www.stuff.co.nz/the-press/news/4327291/Outrageous-finale) |
 | Philippines | *Pangako Sa 'Yo* (2015) | finale at 44.5% (Kantar Media) | [Wikipédia EN](https://en.wikipedia.org/wiki/Pangako_sa_%27Yo_(2015_TV_series)) |
 | Singapore | *The Little Nyonya* (2008) | 993,000 per episode on average; finale at 1.67M (33.8%) | [Wikipédia EN](https://en.wikipedia.org/wiki/The_Little_Nyonya) |
 | South Korea | *그대 그리고 나* (1997) | 66.9% of households, finale on 26 Apr 1998 (Nielsen Korea) | [Wikipédia EN](https://en.wikipedia.org/wiki/Korean_drama) |
@@ -124,9 +122,9 @@ The weakest: *Asmalı Konak* rests on a relayed ranking (a secondary source), *C
 
 We did not check where each can be streamed: many are hard to find. Letting the [random country generator](/en/blog/random-country-generator/) pick a country avoids deciding between genres.
 
-## And the other 80 series in the catalogue?
+## And the other 85 series in the catalogue?
 
-They are B (59 series, at least 50 TMDB votes) or C (21 series, fewer). These are popularity picks on TMDB: series well known on the platform, not necessarily the most watched at home. Russia, with *Better Than Us* at B, is one example.
+They are B (64 series: at least 50 TMDB votes, or a source without a measured audience, like *Avenida Brasil*, Brazil's biggest audience of 2012 but not a record) or C (21 series, under 50 votes). These are mostly popularity picks on TMDB: series well known on the platform, not necessarily the most watched at home. Russia, with *Better Than Us* at B, is one example.
 
 The [series catalogue](/en/catalogue/?tab=series) filters by level, by continent or by "seen" status. The levels are shown so you can tell what each pick rests on.
 

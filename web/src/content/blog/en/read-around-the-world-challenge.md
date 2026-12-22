@@ -1,6 +1,6 @@
 ---
 title: "Read around the world challenge: 12 countries, 12 books"
-description: "A read around the world challenge using the book each country actually reads: 171 books in the catalogue, 32 at level A, and a 12-month route to start with."
+description: "A read around the world challenge using the book each country actually reads: 178 books in the catalogue, 31 at level A, and a 12-month route to start with."
 date: 2027-02-23
 lang: en
 translationKey: "defi-lecture"
@@ -12,23 +12,23 @@ faq:
   - q: "What book should I read for each country?"
     a: "The site gives one book per country: To Kill a Mockingbird for the United States, The Lord of the Rings for the United Kingdom, Norwegian Wood for Japan, So Long a Letter for Senegal. Each choice carries a reliability level from A to D and its source."
   - q: "How many countries have a book on the site?"
-    a: "171 of 199 countries have a book as of 22 December 2026: 32 at level A, 61 at level B and 78 at level C. Twenty-eight countries have none yet. Levels B and C rest on the number of Wikipedia articles about the work, not on sales."
+    a: "178 of 199 countries have a book as of 22 December 2026: 31 at level A, 69 at level B and 78 at level C. Twenty-one countries have none yet. Levels B and C rest on the number of Wikipedia articles about the work, not on sales."
   - q: "Is a level A book always the country's best seller?"
     a: "No. Level A covers sourced sales, national polls and books set by a school syllabus. So Long a Letter is A because it is on the Senegalese syllabus, and its 750,000 copies are worldwide, not Senegalese. Each country page says what its A rests on."
 ---
 
-A read around the world challenge works best with the book each country actually reads. Around the World lists 171, 32 of them at level A. Here is how they break down, a twelve-month route to get started, and what each level lets you conclude.
+A read around the world challenge works best with the book each country actually reads. Around the World lists 178, 31 of them at level A. Here is how they break down, a twelve-month route to get started, and what each level lets you conclude.
 
 ## How many books does the site list, and at which level?
 
-As of 22 December 2026, 171 of 199 countries have a book: 32 at level A, 61 at B and 78 at C. Twenty-eight countries have none.
+As of 22 December 2026, 178 of 199 countries have a book: 31 at level A, 69 at B and 78 at C. Twenty-one countries have none.
 
 | Level | Countries | What it guarantees |
 |---|---|---|
-| A | 32 | sales, national poll or school syllabus, with a source |
-| B | 61 | at least 10 Wikipedia articles on the work |
+| A | 31 | sales, national poll or school syllabus, with a source |
+| B | 69 | at least 10 Wikipedia articles on the work, or a source without a figure |
 | C | 78 | fewer than 10 Wikipedia articles |
-| no book | 28 | no pick yet |
+| no book | 21 | no pick yet |
 
 Levels B and C do not measure what a country reads. They measure what the rest of the world knows about the work. A B book is a fine book from that country, not proof that it is the most read. That is the limit of any reading challenge built without reading data, and the reason this route starts with the A books. The [Method page](/en/methode/) explains each level, and the [book catalogue](/en/catalogue/?tab=book) lets you filter by it.
 

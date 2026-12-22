@@ -1,6 +1,6 @@
 ---
 title: "Défi lecture tour du monde : 12 pays, 12 livres, un an"
-description: "Un défi lecture tour du monde avec le livre que chaque pays lit vraiment : 171 livres au catalogue, 32 de niveau A, et un parcours de 12 mois pour commencer."
+description: "Un défi lecture tour du monde avec le livre que chaque pays lit vraiment : 178 livres au catalogue, 31 de niveau A, et un parcours de 12 mois pour commencer."
 date: 2027-02-23
 lang: fr
 translationKey: "defi-lecture"
@@ -12,23 +12,23 @@ faq:
   - q: "Quel livre lire pour chaque pays ?"
     a: "Le site donne un livre par pays : Le Petit Prince pour la France, La Ballade de l'impossible pour le Japon, Une si longue lettre pour le Sénégal, Ne tirez pas sur l'oiseau moqueur pour les États-Unis. Chaque choix a un niveau de fiabilité de A à D et sa source."
   - q: "Combien de pays ont un livre sur le site ?"
-    a: "171 pays sur 199 ont un livre au 22 décembre 2026 : 32 de niveau A, 61 de niveau B, 78 de niveau C. Vingt-huit pays n'en ont pas encore. Les niveaux B et C reposent sur le nombre d'articles Wikipédia consacrés à l'œuvre, pas sur des ventes."
+    a: "178 pays sur 199 ont un livre au 22 décembre 2026 : 31 de niveau A, 69 de niveau B, 78 de niveau C. Vingt et un pays n'en ont pas encore. Les niveaux B et C reposent sur le nombre d'articles Wikipédia consacrés à l'œuvre, pas sur des ventes."
   - q: "Un livre de niveau A est-il forcément le plus vendu du pays ?"
     a: "Non. Le niveau A regroupe des ventes sourcées, des sondages nationaux et des textes imposés par un programme scolaire. Une si longue lettre est A parce qu'elle est au programme sénégalais, et ses 750 000 exemplaires sont mondiaux, pas sénégalais. La fiche de chaque pays dit sur quoi le A repose."
 ---
 
-Un défi lecture tour du monde se joue mieux avec le livre que chaque pays lit vraiment. Around the World en propose 171, dont 32 de niveau A. Voici comment ils se répartissent, un parcours de douze mois pour commencer, et ce que chaque niveau permet de conclure.
+Un défi lecture tour du monde se joue mieux avec le livre que chaque pays lit vraiment. Around the World en propose 178, dont 31 de niveau A. Voici comment ils se répartissent, un parcours de douze mois pour commencer, et ce que chaque niveau permet de conclure.
 
 ## Combien de livres le site propose-t-il, et à quel niveau ?
 
-Au 22 décembre 2026, 171 pays sur 199 ont un livre : 32 en niveau A, 61 en B et 78 en C. Vingt-huit pays n'en ont pas.
+Au 22 décembre 2026, 178 pays sur 199 ont un livre : 31 en niveau A, 69 en B et 78 en C. Vingt et un pays n'en ont pas.
 
 | Niveau | Nombre de pays | Ce qu'il garantit |
 |---|---|---|
-| A | 32 | ventes, sondage national ou programme scolaire, avec source |
-| B | 61 | au moins 10 articles Wikipédia sur l'œuvre |
+| A | 31 | ventes, sondage national ou programme scolaire, avec source |
+| B | 69 | au moins 10 articles Wikipédia sur l'œuvre, ou une source sans chiffre |
 | C | 78 | moins de 10 articles Wikipédia |
-| sans livre | 28 | pas encore de choix |
+| sans livre | 21 | pas encore de choix |
 
 Les niveaux B et C ne mesurent pas ce que le pays lit : ils mesurent ce que le monde sait de l'œuvre. Un livre B est donc un bon livre de ce pays, pas la preuve qu'il est le plus lu. C'est la limite de tout défi lecture construit sans données de lecture, et la raison pour laquelle ce parcours commence par les A. La [page Méthode](/methode/) détaille chaque niveau, et le [catalogue des livres](/catalogue/?tab=book) permet de les filtrer.
 

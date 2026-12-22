@@ -92,6 +92,6 @@ En France, le site retient *Dolmen* (2005), 12 879 360 téléspectateurs pou
 
 La fiche du pays réunit le film, le livre et la série du même pays, avec pour le film l'endroit où le voir en France. Les notes IMDb et TMDB, quand elles existent, n'entrent pas dans le classement mais aident à choisir.
 
-Le [catalogue des séries](/catalogue/?tab=series) permet de comparer le niveau de chaque pays. 43 séries sur 123 sont en niveau A, 59 en B et 21 en C. Les petits pays ont peu de sources, et la page [Méthode](/methode/) explique ce que chaque niveau garantit.
+Le [catalogue des séries](/catalogue/?tab=series) permet de comparer le niveau de chaque pays. 41 séries sur 126 sont en niveau A, 64 en B et 21 en C. Les petits pays ont peu de sources, et la page [Méthode](/methode/) explique ce que chaque niveau garantit.
 
 Si une série turque plus regardée existe et que vous avez sa source, signalez-la : l'audience turque est un terrain où les compilations se contredisent, et une correction sourcée vaut mieux qu'une légende.
