@@ -1,0 +1,61 @@
+---
+/* Un article du blog : texte, FAQ, puis les fiches des pays dont il parle. */
+import { render } from "astro:content";
+import { postHref, blogHref, fmtDate, readingTime, publishedPosts, type Post } from "../lib/blog";
+import { clientIndex } from "../lib/films";
+import { tileHtml } from "../lib/cards";
+import { href, REPO } from "../lib/i18n";
+import type { Lang } from "../lib/logic";
+
+interface Props { post: Post }
+const { post } = Astro.props;
+const lang = post.data.lang as Lang;
+const fr = lang === "fr";
+const { Content } = await render(post);
+const countries = clientIndex(lang);
+const tiles = post.data.countries
+  .map((iso) => countries.find((c) => c.iso === iso.toUpperCase()))
+  .filter(Boolean)
+  .map((c) => tileHtml(c!, lang));
+const others = (await publishedPosts(lang)).filter((p) => p.id !== post.id).slice(0, 3);
+---
+<article class="post wrap">
+  <header class="post-head">
+    <p class="post-meta"><a href={blogHref(lang)}>{fr ? "Le journal" : "The journal"}</a> · <time datetime={post.data.date.toISOString().slice(0, 10)}>{fmtDate(post.data.date, lang)}</time> · {readingTime(post.body)} min{fr ? " de lecture" : " read"}</p>
+    <h1 class="display">{post.data.h1 || post.data.title}</h1>
+    <p class="post-standfirst">{post.data.description}</p>
+  </header>
+  <div class="prose"><Content /></div>
+
+  {post.data.faq && post.data.faq.length > 0 && (
+    <section class="post-faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">{fr ? "Questions fréquentes" : "Frequently asked questions"}</h2>
+      {post.data.faq.map((f) => (
+        <details>
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </section>
+  )}
+
+  {tiles.length > 0 && (
+    <section class="post-countries" aria-labelledby="pc-h">
+      <h2 id="pc-h">{fr ? "Les fiches de l'article" : "Country pages in this piece"}</h2>
+      <ul class="post-tiles">{tiles.map((t) => <li set:html={t} />)}</ul>
+    </section>
+  )}
+
+  <aside class="post-foot">
+    <p>{fr
+      ? <>Chaque pays du site a son film, son livre et sa série, avec la source du choix et son niveau de fiabilité. <a href={href(lang)}>Tirer un pays au sort</a>, ou lire <a href={href(lang, "methode/")}>la méthode</a>. Une erreur ? <a href={`${REPO}/issues`}>Signalez-la sur GitHub</a>.</>
+      : <>Every country on the site has its film, book and series, with the source behind each pick and how reliable it is. <a href={href(lang)}>Draw a random country</a>, or read <a href={href(lang, "methode/")}>the method</a>. Spotted a mistake? <a href={`${REPO}/issues`}>Report it on GitHub</a>.</>}</p>
+  </aside>
+
+  {others.length > 0 && (
+    <nav class="post-more" aria-labelledby="pm-h">
+      <h2 id="pm-h">{fr ? "À lire aussi" : "Read next"}</h2>
+      <ul>{others.map((p) => <li><a href={postHref(p)}>{p.data.h1 || p.data.title}</a></li>)}</ul>
+    </nav>
+  )}
+</article>

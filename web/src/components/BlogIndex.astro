@@ -1,0 +1,41 @@
+---
+/* La liste des articles sortis, du plus récent au plus ancien. */
+import { publishedPosts, postHref, fmtDate, readingTime } from "../lib/blog";
+import type { Lang } from "../lib/logic";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const posts = await publishedPosts(lang);
+const [lead, ...rest] = posts;
+const fr = lang === "fr";
+---
+<div class="journal wrap">
+  <header class="journal-head">
+    <h1 class="display">{fr ? "Le journal" : "The journal"}</h1>
+    <p class="journal-intro">{fr
+      ? "Un pays, un cinéma, une littérature : ce que les gens regardent et lisent vraiment, chiffres et sources à l'appui. Un article chaque mardi."
+      : "One country, one cinema, one literature at a time: what people actually watch and read, with the numbers and the sources. A new piece every Tuesday."}</p>
+  </header>
+  {posts.length === 0 && <p class="journal-empty">{fr ? "Premier article le 5 janvier 2027." : "First piece on 5 January 2027."}</p>}
+  {lead && (
+    <a class="post-lead" href={postHref(lead)}>
+      <span class="post-meta"><time datetime={lead.data.date.toISOString().slice(0, 10)}>{fmtDate(lead.data.date, lang)}</time> · {readingTime(lead.body)} min</span>
+      <span class="post-title">{lead.data.h1 || lead.data.title}</span>
+      <span class="post-desc">{lead.data.description}</span>
+    </a>
+  )}
+  {rest.length > 0 && (
+    <ol class="post-list">
+      {rest.map((p) => (
+        <li>
+          <a href={postHref(p)}>
+            <time datetime={p.data.date.toISOString().slice(0, 10)}>{fmtDate(p.data.date, lang)}</time>
+            <span class="post-title">{p.data.h1 || p.data.title}</span>
+            <span class="post-desc">{p.data.description}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+  )}
+  <p class="journal-rss"><a href={`rss.xml`}>RSS</a></p>
+</div>

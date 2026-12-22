@@ -1,0 +1,84 @@
+# La publication du blog : un article par semaine, le mardi, sans geste.
+#
+# Les articles sont des fichiers markdown datés (web/src/content/blog/). Un article dont la
+# date est future est écrit mais invisible : le site ne l'inclut qu'à un build fait ce jour-là
+# ou après (web/src/lib/publication.ts). Ce workflow est donc le calendrier : chaque mardi à
+# 06:00 UTC il appelle le crochet de déploiement Vercel (secret VERCEL_DEPLOY_HOOK, projet
+# « web », branche main), attend que les articles du jour répondent, puis les annonce à
+# IndexNow (Bing, Yandex, et les moteurs qui s'en servent).
+#
+# Les pushs sur main redéploient déjà le site par l'intégration Git de Vercel : rien à faire ici.
+
+name: publier
+
+on:
+  schedule:
+    - cron: "0 6 * * 2"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publier
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+      SITE: https://aroundtheworld.morain.fr
+      INDEXNOW_KEY: 1f55591be9b4cd99d1180b5d90a16135
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Articles du jour
+        id: jour
+        run: |
+          set -eu
+          today=$(date -u +%F)
+          urls=""
+          for f in web/src/content/blog/fr/*.md web/src/content/blog/en/*.md; do
+            [ -e "$f" ] || continue
+            d=$(sed -n 's/^date: *"\{0,1\}\([0-9-]\{10\}\).*/\1/p' "$f" | head -1)
+            [ "$d" = "$today" ] || continue
+            grep -q '^draft: *true' "$f" && continue
+            slug=$(basename "$f" .md)
+            case "$f" in */fr/*) urls="$urls $SITE/blog/$slug/";; *) urls="$urls $SITE/en/blog/$slug/";; esac
+          done
+          echo "urls=$urls" >> "$GITHUB_OUTPUT"
+          echo "Articles datés du $today :${urls:- aucun}"
+
+      - name: Reconstruire le site
+        run: |
+          set -eu
+          if [ -z "$HOOK" ]; then echo "::error::Secret VERCEL_DEPLOY_HOOK absent"; exit 1; fi
+          curl -fsS -X POST "$HOOK" > /dev/null
+          echo "Déploiement demandé à Vercel"
+
+      - name: Attendre les articles en ligne
+        if: steps.jour.outputs.urls != ''
+        run: |
+          set -u
+          for i in $(seq 1 40); do
+            ok=1
+            for u in ${{ steps.jour.outputs.urls }}; do
+              code=$(curl -s -o /dev/null -w "%{http_code}" "$u")
+              [ "$code" = "200" ] || ok=0
+            done
+            if [ $ok = 1 ]; then echo "Tous les articles du jour répondent"; exit 0; fi
+            sleep 30
+          done
+          echo "::error::Les articles du jour ne répondent pas après 20 minutes (voir le déploiement Vercel)"
+          exit 1
+
+      - name: Annoncer à IndexNow
+        if: steps.jour.outputs.urls != ''
+        run: |
+          set -eu
+          list=$(printf '"%s",' ${{ steps.jour.outputs.urls }} "$SITE/blog/" "$SITE/en/blog/" | sed 's/,$//')
+          curl -sS -o /dev/null -w "IndexNow : %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"aroundtheworld.morain.fr\",\"key\":\"$INDEXNOW_KEY\",\"keyLocation\":\"$SITE/$INDEXNOW_KEY.txt\",\"urlList\":[$list]}"

@@ -1,0 +1,16 @@
+---
+import Base from "../../../layouts/Base.astro";
+import BlogPost from "../../../components/BlogPost.astro";
+import { postPaths, postAlt, postJsonLd } from "../../../lib/blogPage";
+import { posterSrc, byIso } from "../../../lib/films";
+
+export const getStaticPaths = () => postPaths("en");
+const { post } = Astro.props;
+const { alt, noAlternate } = await postAlt(post);
+const first = byIso.get(post.data.countries[0]?.toUpperCase() ?? "");
+const image = first ? posterSrc(first, "w780") || undefined : undefined;
+---
+<Base lang="en" page="blog" title={post.data.title} description={post.data.description} alt={alt} noAlternate={noAlternate} ogType="article" image={image} solidHeader>
+  <script slot="head" type="application/ld+json" set:html={postJsonLd(post, Astro.site!)} />
+  <BlogPost post={post} />
+</Base>

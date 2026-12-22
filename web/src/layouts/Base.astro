@@ -7,9 +7,13 @@ import type { Lang } from "../lib/logic";
 
 interface Props {
   lang: Lang; title?: string; description?: string; image?: string;
-  page: "home" | "catalogue" | "method" | "country" | "support"; alt: string; solidHeader?: boolean;
+  page: "home" | "catalogue" | "method" | "country" | "support" | "blog"; alt: string; solidHeader?: boolean;
+  /** "article" sur un billet du blog. */
+  ogType?: string;
+  /** Pas d'équivalent dans l'autre langue : pas de hreflang (le lien de langue mène quand même à `alt`). */
+  noAlternate?: boolean;
 }
-const { lang, title, description, image, page, alt, solidHeader = false } = Astro.props;
+const { lang, title, description, image, page, alt, solidHeader = false, ogType = "website", noAlternate = false } = Astro.props;
 const L = t(lang);
 const fullTitle = title ? `${title} · ${L.htmlTitle}` : `${L.htmlTitle} : ${L.tagline}`;
 const total = films.reduce((n, f) => n + (f.level ? 1 : 0) + (f.book ? 1 : 0) + (f.series ? 1 : 0), 0);
@@ -38,8 +42,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   <title>{fullTitle}</title>
   <meta name="description" content={desc} />
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang={lang === "fr" ? "en" : "fr"} href={altUrl} />
-  <meta property="og:type" content="website" />
+  {!noAlternate && <link rel="alternate" hreflang={lang} href={canonical} />}
+  {!noAlternate && <link rel="alternate" hreflang={lang === "fr" ? "en" : "fr"} href={altUrl} />}
+  {!noAlternate && <link rel="alternate" hreflang="x-default" href={lang === "fr" ? canonical : altUrl} />}
+  <link rel="alternate" type="application/rss+xml" title={lang === "fr" ? "Around the World, le journal" : "Around the World, the journal"} href={new URL(href(lang, "blog/rss.xml"), Astro.site).href} />
+  <meta property="og:type" content={ogType} />
   <meta property="og:site_name" content={L.htmlTitle} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={desc} />
@@ -48,6 +55,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
   <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
   <link rel="icon" href={`${base}/favicon.svg`} type="image/svg+xml" />
   <link rel="preconnect" href="https://image.tmdb.org" />
+  <slot name="head" />
 </head>
 <body data-lang={lang} data-base={base} data-total={total}>
   <a class="skip" href="#main">{L.skip}</a>
@@ -61,6 +69,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
       <a href={href(lang)} aria-current={page === "home" ? "page" : undefined}>{L.nav.home}</a>
       <a href={href(lang, "catalogue/")} aria-current={page === "catalogue" ? "page" : undefined}>{L.nav.catalogue}</a>
       <a href={href(lang, "methode/")} aria-current={page === "method" ? "page" : undefined}>{L.nav.method}</a>
+      <a href={href(lang, "blog/")} aria-current={page === "blog" ? "page" : undefined}>{L.nav.blog}</a>
     </nav>
     <div class="tools">
       <p class="progress" id="progress" aria-live="polite"></p>

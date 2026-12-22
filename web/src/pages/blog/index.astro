@@ -1,0 +1,6 @@
+---
+import Base from "../../layouts/Base.astro";
+import BlogIndex from "../../components/BlogIndex.astro";
+import { href } from "../../lib/i18n";
+---
+<Base lang="fr" page="blog" title={"Le journal"} description={"Ce que chaque pays regarde et lit vraiment : cinémas nationaux, séries et livres les plus vus, chiffres d'audience et sources. Un article chaque mardi."} alt={href("en", "blog/")} solidHeader><BlogIndex lang="fr" /></Base>
