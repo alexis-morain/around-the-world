@@ -48,6 +48,11 @@
   "series_level": "B",
   "note": "Série : niveau B, sondage de lecteurs d'un journal (2009, 420 voix) (3e passe, 20/11)."
  },
+ "BI": {
+  "book_fr": "Baho!",
+  "book_en": "Baho!",
+  "note": "Livre : titre français d'origine (publié en France en 2012) et titre de la traduction anglaise de Christopher Schaefer (2015) : Baho!."
+ },
  "BJ": {
   "series_level": "B",
   "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11)."
@@ -168,9 +173,18 @@
   "book_level": "B",
   "note": "Livre : niveau B, classique cité par la presse, sans chiffre."
  },
+ "GQ": {
+  "book_fr": "La bastarda",
+  "note": "Livre : aucune traduction française ou anglaise publiée trouvée (« The Bastard » n'est qu'une glose), titre espagnol d'origine."
+ },
  "GR": {
   "book": "Q1059553",
   "note": "Livre : Les Vies parallèles de Plutarque sont des biographies : Alexis Zorba de Kazantzakis retenu."
+ },
+ "GW": {
+  "book_fr": "Eterna Paixão",
+  "book_en": "Eterna Paixão",
+  "note": "Livre : aucune traduction française ou anglaise trouvée, titre portugais d'origine."
  },
  "HK": {
   "series_level": "B",
@@ -214,7 +228,9 @@
  },
  "KE": {
   "book": "Q3953479",
-  "note": "Livre : Décoloniser l'esprit est un essai : Enfant, ne pleure pas, roman de Ngugi, retenu."
+  "note": "Livre : Décoloniser l'esprit est un essai : Enfant, ne pleure pas, roman de Ngugi, retenu. Titres fr et en : l'original swahili (aucune traduction publiée trouvée).",
+  "book_fr": "Kidagaa Kimemwozea",
+  "book_en": "Kidagaa Kimemwozea"
  },
  "KG": {
   "series_level": "B",
@@ -226,11 +242,17 @@
  },
  "KM": {
   "book": "Q137458972",
-  "note": "Livre : La Tresse est de Laetitia Colombani, française : Mon étincelle d'Ali Zamir retenu."
+  "note": "Livre : La Tresse est de Laetitia Colombani, française : Mon étincelle d'Ali Zamir retenu. Titre français : l'original.",
+  "book_fr": "Mon Étincelle"
  },
  "KP": {
   "book": null,
   "note": "Livre : Seuls candidats : des écrits de Kim Il-sung et Kim Jong-il."
+ },
+ "KR": {
+  "series_fr": "You and I",
+  "series_en": "You and I",
+  "note": "Série : titre anglais d'usage You and I (MBC, 1997), aucune diffusion française trouvée."
  },
  "KZ": {
   "book_level": "B",
@@ -305,10 +327,6 @@
   "book": "Q3225981",
   "note": "Livre : Robin Sharma est canadien : Le Procès-verbal de Le Clézio, franco-mauricien, retenu."
  },
- "MX": {
-  "book_en": "Pedro Páramo",
-  "note": "Titre anglais corrigé (libellé Wikidata erroné)."
- },
  "NA": {
   "book": null,
   "note": "Livre : Seul candidat : les mémoires de Sam Nujoma."
@@ -324,8 +342,10 @@
  },
  "NO": {
   "book_level": "B",
-  "note": "Livre : niveau B, chiffre de ventes mondial. Mengele Zoo (vote NRK 2007, 2 491 votants) écarté.",
-  "book_research": false
+  "note": "Livre : niveau B, chiffre de ventes mondial. Mengele Zoo (vote NRK 2007, 2 491 votants) écarté. Série : titre TMDB français bancal remplacé ; aucun titre de diffusion française trouvé, titre international The Heavy Water War (The Saboteurs au Royaume-Uni).",
+  "book_research": false,
+  "series_fr": "The Heavy Water War",
+  "series_en": "The Heavy Water War"
  },
  "NP": {
   "series_level": "B",
@@ -380,7 +400,9 @@
  },
  "SC": {
   "book": "Q137459255",
-  "note": "Livre : La Ligne bleue est d'Ingrid Betancourt, franco-colombienne : Une tortue se rappelle d'Antoine Abel retenu."
+  "note": "Livre : La Ligne bleue est d'Ingrid Betancourt, franco-colombienne : Une tortue se rappelle d'Antoine Abel retenu. Titres fr et en : l'original, sans le sous-titre « récit » (aucune traduction anglaise trouvée).",
+  "book_fr": "Une tortue se rappelle",
+  "book_en": "Une tortue se rappelle"
  },
  "SD": {
   "book_level": "B",
@@ -397,7 +419,8 @@
  },
  "SO": {
   "book": "Q105742762",
-  "note": "Livre : Les candidats sont religieux ou en anglais : les poèmes de Mohammed Abdullah Hassan retenus."
+  "note": "Livre : Les candidats sont religieux ou en anglais : les poèmes de Mohammed Abdullah Hassan retenus. Titres fr et en : l'original (aucune traduction trouvée).",
+  "book_fr": "Afbakayle"
  },
  "SR": {
   "book": "Q87725165",

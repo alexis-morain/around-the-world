@@ -307,6 +307,8 @@ def main():
                 if not book.get(f) and rb.get(rf):
                     book[f] = str(rb[rf])
         if book:
+            if o.get("book_fr"):
+                book["fr"] = o["book_fr"]
             if o.get("book_en"):
                 book["en"] = o["book_en"]
             if o.get("book_orig"):
@@ -338,6 +340,10 @@ def main():
                       "tmdb_id": None, "poster": None, "votes": 0, "lang": rs.get("language") or ""}
         if series and s_from == "research":
             series.update(sourced(rs, "series"))
+        if series:  # titres et année forcés (le titre TMDB n'est pas toujours celui d'usage)
+            for k in ("fr", "en", "year"):
+                if o.get(f"series_{k}"):
+                    series[k] = o[f"series_{k}"]
         if series and o.get("series_level"):
             series["level"] = o["series_level"]
         out[iso] = {"book": book, "series": series, "note": o.get("note", "")}

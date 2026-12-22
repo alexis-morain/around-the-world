@@ -653,8 +653,8 @@
  "BI": {
   "book": {
    "orig": "Baho!",
-   "fr": "",
-   "en": "",
+   "fr": "Baho!",
+   "en": "Baho!",
    "author": "Roland Rugero",
    "author_en": "Roland Rugero",
    "year": "2012",
@@ -672,7 +672,7 @@
    "wiki_en": "https://en.wikipedia.org/wiki/Baho!"
   },
   "series": null,
-  "note": ""
+  "note": "Livre : titre français d'origine (publié en France en 2012) et titre de la traduction anglaise de Christopher Schaefer (2015) : Baho!."
  },
  "BJ": {
   "book": {
@@ -2177,7 +2177,7 @@
  "GQ": {
   "book": {
    "orig": "La bastarda",
-   "fr": "",
+   "fr": "La bastarda",
    "en": "La Bastarda",
    "author": "Melibea Obono",
    "author_en": "Melibea Obono",
@@ -2196,7 +2196,7 @@
    "wiki_en": "https://en.wikipedia.org/wiki/La_Bastarda"
   },
   "series": null,
-  "note": ""
+  "note": "Livre : aucune traduction française ou anglaise publiée trouvée (« The Bastard » n'est qu'une glose), titre espagnol d'origine."
  },
  "GR": {
   "book": {
@@ -2265,8 +2265,8 @@
  "GW": {
   "book": {
    "orig": "Eterna Paixão",
-   "fr": "",
-   "en": "",
+   "fr": "Eterna Paixão",
+   "en": "Eterna Paixão",
    "author": "Abdulai Silá",
    "author_en": "Abdulai Silá",
    "year": "1994",
@@ -2284,7 +2284,7 @@
    "wiki_en": ""
   },
   "series": null,
-  "note": ""
+  "note": "Livre : aucune traduction française ou anglaise trouvée, titre portugais d'origine."
  },
  "GY": {
   "book": {
@@ -2924,8 +2924,8 @@
  "KE": {
   "book": {
    "orig": "Kidagaa Kimemwozea",
-   "fr": "",
-   "en": "",
+   "fr": "Kidagaa Kimemwozea",
+   "en": "Kidagaa Kimemwozea",
    "author": "Ken Walibora",
    "author_en": "Ken Walibora",
    "year": "2012",
@@ -2958,7 +2958,7 @@
    "source_url": "https://www.geopoll.com/blog/audience-ratings-q4-2019-kenya/",
    "research_note": "Mesure sur un trimestre, pas un record absolu. 2e : Auntie Boss (NTV) 12,26 %. Absente de TMDB. Country Queen (choix automatique) est un titre Netflix sans audience nationale. Citizen TV annonce 6 à 8 millions de spectateurs par épisode en prime time (Kenyans.co.ke 2024), déclaration de la chaîne."
   },
-  "note": "Livre : Décoloniser l'esprit est un essai : Enfant, ne pleure pas, roman de Ngugi, retenu."
+  "note": "Livre : Décoloniser l'esprit est un essai : Enfant, ne pleure pas, roman de Ngugi, retenu. Titres fr et en : l'original swahili (aucune traduction publiée trouvée)."
  },
  "KG": {
   "book": {
@@ -3031,7 +3031,7 @@
  "KM": {
   "book": {
    "orig": "Mon Étincelle",
-   "fr": "",
+   "fr": "Mon Étincelle",
    "en": "Mon Étincelle",
    "author": "Ali Zamir",
    "author_en": "Ali Zamir",
@@ -3050,7 +3050,7 @@
    "wiki_en": ""
   },
   "series": null,
-  "note": "Livre : La Tresse est de Laetitia Colombani, française : Mon étincelle d'Ali Zamir retenu."
+  "note": "Livre : La Tresse est de Laetitia Colombani, française : Mon étincelle d'Ali Zamir retenu. Titre français : l'original."
  },
  "KN": {
   "book": {
@@ -3120,8 +3120,8 @@
   },
   "series": {
    "orig": "그대 그리고 나",
-   "fr": "그대 그리고 나",
-   "en": "그대 그리고 나",
+   "fr": "You and I",
+   "en": "You and I",
    "year": "1997",
    "overview_fr": "",
    "overview_en": "《그대 그리고 나》는 1997년 10월 11일부터 1998년 4월 26일까지 방영된 MBC 주말연속극이다. 《예스터데이》 후속으로 방영되었다.\n\n방영 내내 관심과 화제를 불러일으키며 경이로운 시청률을 기록하였다.",
@@ -3135,7 +3135,7 @@
    "source_url": "https://en.wikipedia.org/wiki/Korean_drama",
    "research_note": "Tableau 'Top 50 series per nationwide household rating' ; First Love 65,8 %, What Is Love 64,9 %, Sandglass 64,5 % suivent. Remplace Squid Game (choix auto)."
   },
-  "note": ""
+  "note": "Série : titre anglais d'usage You and I (MBC, 1997), aucune diffusion française trouvée."
  },
  "KW": {
   "book": {
@@ -3602,7 +3602,7 @@
    "orig": "بنات للا منانة 3",
    "fr": "Bnate Lalla Menanna",
    "en": "Bnate Lalla Menanna",
-   "year": "",
+   "year": "2012",
    "tmdb_id": null,
    "poster": null,
    "votes": 0,
@@ -3611,7 +3611,7 @@
    "metric": "ratings",
    "value": "saison 3 : plus de 12 millions de téléspectateurs et 45,9 % d'audience sur 2M, 1re semaine du Ramadan 2026 (CIAUMD)",
    "source_url": "https://aujourdhui.ma/culture/attaman-chkoun-kane-ygol-bnate-lalla-menanna-iii-audiences-tv-ces-productions-qui-cartonnent-sur-les-chaines",
-   "research_note": "Meilleur score marocain trouvé. Auparavant L'Maktoub (2M, 2022) : 9 635 000 spectateurs pour un épisode, « la plus regardée de l'histoire des séries 2M » (https://fr.le360.ma/medias/lmaktoub-la-serie-evenement-sur-2m-qui-pulverise-tous-les-records-daudience-258273). Les séries turques doublées en darija font de plus gros scores (Samhini 66 %, 2016). Remplace Casa Street (choix automatique). Année de création et TMDB non trouvés."
+   "research_note": "Meilleur score marocain trouvé. Auparavant L'Maktoub (2M, 2022) : 9 635 000 spectateurs pour un épisode, « la plus regardée de l'histoire des séries 2M » (https://fr.le360.ma/medias/lmaktoub-la-serie-evenement-sur-2m-qui-pulverise-tous-les-records-daudience-258273). Les séries turques doublées en darija font de plus gros scores (Samhini 66 %, 2016). Remplace Casa Street (choix automatique). Année : 2012, première saison diffusée sur 2M (Wikipédia FR, Bnat Lalla Mennana) ; TMDB non trouvé."
   },
   "note": "Livre : L'Ajurrūmiyya est une grammaire : Le Pain nu de Mohamed Choukri retenu."
  },
@@ -3953,7 +3953,7 @@
   "book": {
    "orig": "Los de abajo",
    "fr": "Ceux d'en bas",
-   "en": "Pedro Páramo",
+   "en": "The Underdogs",
    "author": "Mariano Azuela",
    "author_en": "Mariano Azuela",
    "year": "1916",
@@ -3988,7 +3988,7 @@
    "source_url": "https://es-us.vida-estilo.yahoo.com/cuna-lobos-telenovela-paralizo-mexico-203813626.html",
    "research_note": "Remplace Rebelde. Source presse seule, chiffre cité sans institut. D'autres telenovelas (Los ricos también lloran, El derecho de nacer) sont aussi citées comme records : ambigu."
   },
-  "note": "Titre anglais corrigé (libellé Wikidata erroné)."
+  "note": ""
  },
  "MY": {
   "book": {
@@ -4212,8 +4212,8 @@
   },
   "series": {
    "orig": "Kampen om tungtvannet",
-   "fr": "The Heavy Water War : Les soldats de l'ombre",
-   "en": "The Saboteurs",
+   "fr": "The Heavy Water War",
+   "en": "The Heavy Water War",
    "year": "2015",
    "overview_fr": "La Seconde Guerre mondiale commence et l'Allemagne lance son programme nucléaire. Le prix Nobel Werner Heisenberg, responsable du programme, a besoin de l'eau lourde pour alimenter le réacteur qu'il construit. Cette dernière est produite en Norvège, dans une usine à Vemork, près de Rjukan, et le directeur Bjørn Henriksen doit négocier avec les Allemands. Le créateur de la fabrique d'eau lourde,...",
    "overview_en": "When the Nazis secure a heavy water plant to realize their plan to create an atomic bomb, the Norwegian Allies struggle to sabotage the operation.",
@@ -4227,7 +4227,7 @@
    "source_url": "https://www.aftenposten.no/kultur/i/ly2y/tungtvannet-mest-sette-tv-serie-i-vaart-aartusen",
    "research_note": "Page Aftenposten (02/02/2015) vue en extrait de recherche ; le chiffre 1,7 M est confirmé par le rapport annuel NRK 2015 (TNS Gallup). La série Tande på programmet (2 M, 1992) est un divertissement, pas une fiction. Série coproduite (NRK, Norvège/Danemark/Royaume-Uni), tournée en norvégien, allemand et anglais. Id TMDB non trouvé."
   },
-  "note": "Livre : niveau B, chiffre de ventes mondial. Mengele Zoo (vote NRK 2007, 2 491 votants) écarté."
+  "note": "Livre : niveau B, chiffre de ventes mondial. Mengele Zoo (vote NRK 2007, 2 491 votants) écarté. Série : titre TMDB français bancal remplacé ; aucun titre de diffusion française trouvé, titre international The Heavy Water War (The Saboteurs au Royaume-Uni)."
  },
  "NP": {
   "book": {
@@ -4891,8 +4891,8 @@
  "SC": {
   "book": {
    "orig": "Une tortue se rappelle! : récit",
-   "fr": "",
-   "en": "Une tortue se rappelle! : récit",
+   "fr": "Une tortue se rappelle",
+   "en": "Une tortue se rappelle",
    "author": "Antoine Abel",
    "author_en": "Antoine Abel",
    "year": "1977",
@@ -4910,7 +4910,7 @@
    "wiki_en": ""
   },
   "series": null,
-  "note": "Livre : La Ligne bleue est d'Ingrid Betancourt, franco-colombienne : Une tortue se rappelle d'Antoine Abel retenu."
+  "note": "Livre : La Ligne bleue est d'Ingrid Betancourt, franco-colombienne : Une tortue se rappelle d'Antoine Abel retenu. Titres fr et en : l'original, sans le sous-titre « récit » (aucune traduction anglaise trouvée)."
  },
  "SD": {
   "book": {
@@ -5187,7 +5187,7 @@
  "SO": {
   "book": {
    "orig": "Afbakayle",
-   "fr": "",
+   "fr": "Afbakayle",
    "en": "Afbakayle",
    "author": "Mohammed Abdullah Hassan Bardee",
    "author_en": "Muhammad ʿAbdallah Hasan",
@@ -5206,7 +5206,7 @@
    "wiki_en": "https://en.wikipedia.org/wiki/Afbakayle"
   },
   "series": null,
-  "note": "Livre : Les candidats sont religieux ou en anglais : les poèmes de Mohammed Abdullah Hassan retenus."
+  "note": "Livre : Les candidats sont religieux ou en anglais : les poèmes de Mohammed Abdullah Hassan retenus. Titres fr et en : l'original (aucune traduction trouvée)."
  },
  "SR": {
   "book": {
@@ -5604,9 +5604,9 @@
    "lang": "tr",
    "level": "A",
    "metric": "ratings",
-   "value": "28,50 de rating, 81 % de part d'audience, 1re des séries de l'histoire de la TV turque (AGB, classement relayé)",
-   "source_url": "https://www.facebook.com/DiziReytingleri/posts/t%C3%BCrk-tv-tarihinin-en-fazla-izlenen-dizileri1-asmal%C4%B1-konak-2850-reyting-y%C3%BCzde-810/2161385750617198/",
-   "research_note": "Liste relayée sur Facebook et X (extrait de recherche, page non chargée) : source secondaire à confirmer. Wikidata Q2250216."
+   "value": "épisode final (juin 2003) : 25,9 de rating et 78 % de part d'audience sur l'ensemble des téléspectateurs, 28,50 et 81,3 % dans le groupe AB ; record de l'histoire de la TV turque selon Milliyet, devant İkinci Bahar (24,9 ; 51,9 %) et les matchs de l'équipe nationale",
+   "source_url": "https://www.milliyet.com.tr/gundem/100-kisiden-80i-asmali-konaki-izledi-263950",
+   "research_note": "Milliyet, 18/06/2003 (page lue le 22/12/2026) : 28,50 et 81,3 % sont ceux du groupe AB, 25,9 et 78 % ceux de l'ensemble des téléspectateurs. Wikidata Q2250216."
   },
   "note": "Livre : niveau B, chiffre d'un seul éditeur arrêté en 2017."
  },
