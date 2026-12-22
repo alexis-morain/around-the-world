@@ -45,7 +45,10 @@
  },
  "BF": {
   "series_level": "B",
-  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11)."
+  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
+  "series_orig": "Les Bobodiouf",
+  "series_fr": "Les Bobodiouf",
+  "series_en": "Les Bobodiouf"
  },
  "BH": {
   "series_level": "B",
@@ -108,7 +111,8 @@
   "book": "Q579507",
   "note": "Livre : La Guerre de guérilla est un manuel militaire : Le Royaume de ce monde de Carpentier retenu. Série : Landgericht est une série allemande ; les séries cubaines ont moins de 3 votes. Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
   "series": null,
-  "series_level": "B"
+  "series_level": "B",
+  "series_year": "1985"
  },
  "CV": {
   "book_level": "B",
@@ -329,7 +333,8 @@
   "series": null,
   "note": "Série : 成吉思汗 est une production chinoise en mandarin. Série : niveau B, un seul mois de mesure (mai 2015) (3e passe, 20/11).",
   "series_level": "B",
-  "book_orig": "Гологдсон хүүхэн"
+  "book_orig": "Гологдсон хүүхэн",
+  "series_year": "2015"
  },
  "MR": {
   "book": null,

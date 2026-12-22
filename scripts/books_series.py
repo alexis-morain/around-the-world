@@ -341,7 +341,7 @@ def main():
         if series and s_from == "research":
             series.update(sourced(rs, "series"))
         if series:  # titres et année forcés (le titre TMDB n'est pas toujours celui d'usage)
-            for k in ("fr", "en", "year", "lang"):
+            for k in ("orig", "fr", "en", "year", "lang"):
                 if o.get(f"series_{k}"):
                     series[k] = o[f"series_{k}"]
         if series and o.get("series_level"):
