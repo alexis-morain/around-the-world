@@ -283,3 +283,13 @@ export function solidRating<T extends { value: number; votes?: number }>(r: T | 
   if (!r) return null;
   return r.votes != null && r.votes < MIN_RATING_VOTES ? null : r;
 }
+
+/**
+ * La ligne de coordonnées sous le nom d'un pays : « KE · 1°N 38°E · Afrique ».
+ * Latitude et longitude arrondies au degré ; sans position (latlng nul), on garde le code et le continent.
+ */
+export function fmtCoords(iso: string, latlng: [number, number] | null | undefined, continent: string): string {
+  const deg = (v: number, pos: string, neg: string) => `${Math.abs(Math.round(v))}°${Math.round(v) < 0 ? neg : pos}`;
+  const place = latlng ? `${deg(latlng[0], "N", "S")} ${deg(latlng[1], "E", "W")}` : "";
+  return [iso, place, continent].filter(Boolean).join(" · ");
+}

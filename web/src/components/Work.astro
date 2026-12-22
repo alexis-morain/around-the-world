@@ -75,7 +75,7 @@ const lbTitle = lb ? (lang === "fr" ? lb.fr : lb.en) || lb.orig : "";
     </div>
     <div class="work-main">
       <div class="work-head">
-        <p class="work-kind"><span class="rule" aria-hidden="true"></span>{K.the}</p>
+        <p class="work-kind">{K.the}</p>
         <Hw class="work-title display" id={`${id}-h`} lang={mainLang}>{main}</Hw>
         {showLocal && <p class="work-local">{local}</p>}
         <p class="work-meta">{meta.map((m) => <span>{m}</span>)}</p>
@@ -144,7 +144,7 @@ const lbTitle = lb ? (lang === "fr" ? lb.fr : lb.en) || lb.orig : "";
 ) : (
   <section class="work work-empty" id={id} data-kind={kind} aria-labelledby={`${id}-h`}>
     <div class="work-main">
-      <p class="work-kind"><span class="rule" aria-hidden="true"></span>{K.the}</p>
+      <p class="work-kind">{K.the}</p>
       <Hw class="work-none" id={`${id}-h`}>{K.none}</Hw>
       {kind === "film" && f.note_fr && <p class="muted small" lang="fr">{f.note_fr}</p>}
       {lb && <p class="muted small lb-best">{L.lbBest}{colon}<a href={`https://letterboxd.com/film/${lb.slug}/`} target="_blank" rel="noopener">{lbTitle}</a>{lb.year && ` (${lb.year})`}</p>}

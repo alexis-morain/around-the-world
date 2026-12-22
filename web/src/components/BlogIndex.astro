@@ -30,8 +30,10 @@ const fr = lang === "fr";
         <li>
           <a href={postHref(p)}>
             <time datetime={p.data.date.toISOString().slice(0, 10)}>{fmtDate(p.data.date, lang)}</time>
-            <span class="post-title">{p.data.h1 || p.data.title}</span>
-            <span class="post-desc">{p.data.description}</span>
+            <span class="post-body">
+              <span class="post-title">{p.data.h1 || p.data.title}</span>
+              <span class="post-desc">{p.data.description}</span>
+            </span>
           </a>
         </li>
       ))}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { solidRating, letterboxdCsv, type LbFilm, focusBox, dayNumber, pickDaily, parseIdSet, matches, sortItems, fmtRating, runtimeBucket, titleLen, type Item, type Filters } from "./logic";
+import { solidRating, fmtCoords, letterboxdCsv, type LbFilm, focusBox, dayNumber, pickDaily, parseIdSet, matches, sortItems, fmtRating, runtimeBucket, titleLen, type Item, type Filters } from "./logic";
 
 const item = (o: Partial<Item>): Item => ({
   kind: "film", iso: "XX", country: "Xland", title: "Film", alt: "", year: 2000, runtime: 100, level: "A",
@@ -379,5 +379,18 @@ describe("solidRating", () => {
     expect(solidRating({ value: 6.8, votes: 10 })).toEqual({ value: 6.8, votes: 10 });
     expect(solidRating({ value: 67 })).toEqual({ value: 67 });
     expect(solidRating(null)).toBeNull();
+  });
+});
+
+describe("fmtCoords", () => {
+  it("arrondit au degré et met les hémisphères", () => {
+    expect(fmtCoords("KE", [1, 38], "Afrique")).toBe("KE · 1°N 38°E · Afrique");
+    expect(fmtCoords("KE", [-0.4, 37.6], "Afrique")).toBe("KE · 0°N 38°E · Afrique");
+    expect(fmtCoords("AR", [-34, -64], "Amériques")).toBe("AR · 34°S 64°W · Amériques");
+    expect(fmtCoords("JP", [36.2, 138.25], "Asie")).toBe("JP · 36°N 138°E · Asie");
+  });
+  it("sans latlng, garde le code et le continent", () => {
+    expect(fmtCoords("XK", null, "Europe")).toBe("XK · Europe");
+    expect(fmtCoords("XK", undefined, "")).toBe("XK");
   });
 });

@@ -46,8 +46,8 @@ export function cardHtml(d: CardData, lang: Lang, { mixed = false, lead = false,
   const K = L.kind[d.kind];
   const cty = mixed ? `${esc(d.country)} · ${esc(K.name)}` : esc(d.country);
   return `<a class="card${lead ? " card-lead" : ""}" href="${esc(d.href)}" data-kind="${d.kind}" data-iso="${esc(d.iso)}" data-key="${esc(d.key)}"${item ? " " + itemAttrs(item) : ""}>` +
-    (lead ? `<span class="lead-kind"><span class="rule" aria-hidden="true"></span>${esc(K.the)}</span>` : "") +
     `<span class="card-img">${imgHtml(d, lang, { eager })}<span class="card-tags"><span class="tag seen">${esc(K.seenTag)}</span><span class="tag list">${esc(L.rows.list)}</span></span></span>` +
+    (lead ? `<span class="lead-kind">${esc(K.the)}</span>` : "") +
     `<span class="card-cty">${cty}</span><span class="card-ttl">${esc(d.title)}</span>` +
     (d.sub ? `<span class="card-by">${esc(d.sub)}</span>` : "") +
     `</a>`;
@@ -56,8 +56,8 @@ export function cardHtml(d: CardData, lang: Lang, { mixed = false, lead = false,
 /** Emplacement d'une œuvre manquante, à la taille d'une carte : dit clairement qu'il n'y en a pas. */
 export function emptyHtml(kind: (typeof KINDS)[number], lang: Lang): string {
   const K = t(lang).kind[kind];
-  return `<span class="card card-lead card-empty"><span class="lead-kind"><span class="rule" aria-hidden="true"></span>${esc(K.the)}</span>` +
-    `<span class="card-img card-img-empty"><span>${esc(K.none)}</span></span></span>`;
+  return `<span class="card card-lead card-empty"><span class="card-img card-img-empty"><span>${esc(K.none)}</span></span>` +
+    `<span class="lead-kind">${esc(K.the)}</span></span>`;
 }
 
 /** Les trois œuvres du pays côte à côte, à la même taille. */

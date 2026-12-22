@@ -1,10 +1,9 @@
 ---
 /* Accueil : le pays du jour avec ses trois œuvres, la carte, puis des rangées. Le pays du jour est rendu au build puis remplacé par celui du visiteur. */
 import Row from "./Row.astro";
-import Icon from "./Icon.astro";
 import { cardHtml, tileHtml, trioHtml } from "../lib/cards";
 import { CONTINENTS, cardData, clientIndex, countryName, films, onSubscription, withBook, withFilm, withSeries } from "../lib/films";
-import { KINDS, nameLen, pickDaily, type Lang } from "../lib/logic";
+import { KINDS, fmtCoords, nameLen, pickDaily, type Lang } from "../lib/logic";
 import { href, t } from "../lib/i18n";
 
 interface Props { lang: Lang }
@@ -31,15 +30,15 @@ const cat = (q: string) => href(lang, `catalogue/${q}`);
 <h1 class="visually-hidden">{L.brand} : {L.tagline}</h1>
 <section class="hero" id="hero" aria-labelledby="hero-title">
   <div class="hero-text" id="hero-text">
-    <p class="hero-kicker"><span class="rule" aria-hidden="true"></span><span data-hero-kicker>{L.daily}</span></p>
+    <p class="hero-kicker" data-hero-kicker>{L.daily}</p>
     <h2 class="hero-title display" id="hero-title" data-len={nameLen(day.name)}>{day.name}</h2>
-    <p class="hero-sub" id="hero-sub">{L.continents[day.continent]}</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href={href(lang, `${lang === "fr" ? "pays" : "country"}/${day.iso.toLowerCase()}/`)} data-iso={day.iso} data-open id="hero-open"><Icon name="info" />{L.more}</a>
-      <button class="btn btn-ghost" type="button" id="random"><Icon name="shuffle" />{L.random}</button>
-    </div>
+    <p class="hero-sub" id="hero-sub">{fmtCoords(day.iso, day.ll, L.continents[day.continent])}</p>
   </div>
   <ul class="trio" id="trio" aria-label={L.trioLabel} set:html={trioHtml(day, lang, true)} />
+  <div class="hero-actions">
+    <a class="btn btn-primary" href={href(lang, `${lang === "fr" ? "pays" : "country"}/${day.iso.toLowerCase()}/`)} data-iso={day.iso} data-open id="hero-open">{L.more}</a>
+    <button class="btn btn-ghost" type="button" id="random">{L.random}</button>
+  </div>
   <div class="leader" id="leader" aria-hidden="true" hidden>
     <div class="leader-disc"><span class="leader-num" id="leader-num">3</span></div>
   </div>
@@ -68,7 +67,7 @@ const cat = (q: string) => href(lang, `catalogue/${q}`);
 
 <div class="rows">
   <Row id="row-list" title={L.rows.list} cards={[]} lang={lang} client="list" more={cat("?list=1")} />
-  <Row id="row-films" title={L.rows.films} cards={cardsOf(topFilms, "film")} lang={lang} more={cat("?sort=imdb")} />
+  <Row id="row-films" title={L.rows.films} cards={cardsOf(topFilms, "film")} lang={lang} large more={cat("?sort=imdb")} />
   <Row id="row-books" title={L.rows.books} cards={cardsOf(topBooks, "book")} lang={lang} more={cat("?tab=book&sort=pop")} />
   <Row id="row-series" title={L.rows.series} cards={cardsOf(topSeries, "series")} lang={lang} more={cat("?tab=series&sort=pop")} />
   {continents.map(([c, l]) => <Row id={`row-${c}`} title={L.continents[c]} cards={l.map((x) => tileHtml(x, lang))} lang={lang} tiles more={cat(`?continent=${c}`)} />)}

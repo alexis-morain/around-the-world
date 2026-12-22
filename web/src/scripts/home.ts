@@ -1,5 +1,5 @@
 /* Accueil : pays du jour et tirage au hasard (amorce 3, 2, 1), carte, rangées « ma liste » et « vos soirées passées ». */
-import { completedCountries, nameLen, pickDaily, KINDS, type Kind } from "../lib/logic";
+import { completedCountries, fmtCoords, nameLen, pickDaily, KINDS, type Kind } from "../lib/logic";
 import { cardHtml, trioHtml } from "../lib/cards";
 import type { ClientCountry } from "../lib/films";
 import { all, onChange } from "./store";
@@ -26,7 +26,7 @@ export function initHome() {
     const h = document.getElementById("hero-title")!;
     h.textContent = c.name;
     h.dataset.len = nameLen(c.name);
-    document.getElementById("hero-sub")!.textContent = data.continents[c.continent] || "";
+    document.getElementById("hero-sub")!.textContent = fmtCoords(c.iso, c.ll, data.continents[c.continent] || "");
     const open = document.getElementById("hero-open") as HTMLAnchorElement;
     open.dataset.iso = c.iso;
     const first = Object.values(c.works)[0];

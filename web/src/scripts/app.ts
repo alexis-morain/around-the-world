@@ -10,21 +10,11 @@ const current = () => (document.documentElement.dataset.theme === "light" ? "lig
 function applyTheme(theme: "light" | "dark", save = false) {
   document.documentElement.dataset.theme = theme;
   if (save) storage.set("ofpc.theme", theme);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#f4f0ea" : "#100d0c");
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#f5f4f0" : "#121110");
   themeBtn.setAttribute("aria-label", theme === "dark" ? themeBtn.dataset.light! : themeBtn.dataset.dark!);
 }
 applyTheme(current());
 themeBtn.addEventListener("click", () => applyTheme(current() === "dark" ? "light" : "dark", true));
-matchMedia("(prefers-color-scheme: light)").addEventListener("change", (e) => {
-  const s = storage.get("ofpc.theme");
-  if (s !== "light" && s !== "dark") applyTheme(e.matches ? "light" : "dark");
-});
-
-/* ---------- En-tête : opaque dès qu'on quitte le haut de page ---------- */
-const head = document.getElementById("masthead")!;
-const onScroll = () => head.classList.toggle("solid", scrollY > 24);
-addEventListener("scroll", onScroll, { passive: true });
-onScroll();
 
 /* ---------- Progression et marques sur les affiches ---------- */
 const total = Number(document.body.dataset.total);
