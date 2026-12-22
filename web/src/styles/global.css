@@ -534,3 +534,10 @@ button, input, select { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Page de soutien ---------- */
+.support-links { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: .9rem; justify-items: start; }
+.support-links li { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .9rem; }
+.support-links span { color: var(--text-3); font-size: .9rem; }
+.prose ul:not(.support-links) { padding-left: 1.2rem; }
+.support-note { margin-top: 2.5rem; color: var(--text-3); font-size: .92rem; }

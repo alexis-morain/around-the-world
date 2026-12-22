@@ -7,7 +7,7 @@ import type { Lang } from "../lib/logic";
 
 interface Props {
   lang: Lang; title?: string; description?: string; image?: string;
-  page: "home" | "catalogue" | "method" | "country"; alt: string; solidHeader?: boolean;
+  page: "home" | "catalogue" | "method" | "country" | "support"; alt: string; solidHeader?: boolean;
 }
 const { lang, title, description, image, page, alt, solidHeader = false } = Astro.props;
 const L = t(lang);
@@ -83,6 +83,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, "");
     </p>
     <p>{L.ratingsNotice}</p>
     <p>{L.tmdbNotice}</p>
+    <p><a href={href(lang, lang === "fr" ? "soutenir/" : "support/")}>{lang === "fr" ? "Soutenir" : "Support"}</a></p>
   </footer>
 
   <dialog class="sheet" id="sheet" aria-labelledby="country-title">

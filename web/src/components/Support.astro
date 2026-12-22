@@ -1,0 +1,57 @@
+---
+import { REPO } from "../lib/i18n";
+import type { Lang } from "../lib/logic";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const fr = lang === "fr";
+const links = [
+  { name: "GitHub Sponsors", url: "https://github.com/sponsors/alexis-morain", note: fr ? "Mensuel ou ponctuel, 0 % de frais" : "Monthly or one-time, 0% fees", primary: true },
+  { name: "Ko-fi", url: "https://ko-fi.com/alexismorain" },
+  { name: "Buy Me a Coffee", url: "https://buymeacoffee.com/alexismorain" },
+  { name: "PayPal", url: "https://paypal.me/alexmorain2612" },
+];
+---
+<div class="page-head"><h1 class="display">{fr ? "Soutenir Around the World" : "Support Around the World"}</h1></div>
+<div class="prose support">
+  {fr ? (
+    <p>Around the World donne, pour chaque pays, le film, le livre et la série que ses habitants ont le plus vus ou lus. Le site est gratuit, libre, sans pub ni traqueur. Je le fais et le maintiens seul, sur mon temps libre. S’il vous sert, vous pouvez m’aider à le garder en ligne.</p>
+  ) : (
+    <p>Around the World shows, for each country, the film, book and series its people watched or read the most. The site is free and open source, with no ads and no trackers. I build and maintain it alone, in my spare time. If it is useful to you, you can help keep it online.</p>
+  )}
+
+  <ul class="support-links">
+    {links.map((l) => (
+      <li>
+        <a class:list={["btn", l.primary ? "btn-primary" : "btn-ghost"]} href={l.url} target="_blank" rel="noopener">{l.name}</a>
+        {l.note && <span>{l.note}</span>}
+      </li>
+    ))}
+  </ul>
+
+  <h2>{fr ? "Où va l’argent" : "Where the money goes"}</h2>
+  {fr ? (
+    <p>Le nom de domaine morain.fr, l’hébergement du site et le temps passé à vérifier les données, qui viennent de sources ouvertes (TMDB, Wikidata, Open Library). Je n’ai pas de chiffre à afficher : tout ce qui dépasse ces frais finance des mises à jour de la liste.</p>
+  ) : (
+    <p>The morain.fr domain name, the site hosting, and the time spent checking the data, which comes from open sources (TMDB, Wikidata, Open Library). I have no figure to show: anything beyond these costs funds updates to the list.</p>
+  )}
+
+  <h2>{fr ? "Aider sans payer" : "Help without paying"}</h2>
+  {fr ? (
+    <ul>
+      <li>Mettez une étoile au <a href={REPO} target="_blank" rel="noopener">dépôt GitHub</a>.</li>
+      <li>Signalez une erreur ou un meilleur candidat dans les <a href={`${REPO}/issues`} target="_blank" rel="noopener">issues</a>, avec le pays, l’œuvre et une source.</li>
+      <li>Parlez du site autour de vous.</li>
+      <li>Contribuez : les données et le code sont ouverts.</li>
+    </ul>
+  ) : (
+    <ul>
+      <li>Star the <a href={REPO} target="_blank" rel="noopener">GitHub repository</a>.</li>
+      <li>Report a mistake or a better candidate in the <a href={`${REPO}/issues`} target="_blank" rel="noopener">issues</a>, with the country, the work and a source.</li>
+      <li>Tell people about the site.</li>
+      <li>Contribute: the data and the code are open.</li>
+    </ul>
+  )}
+
+  <p class="support-note">{fr ? "Soutien volontaire, sans contrepartie. Pas de reçu fiscal." : "Voluntary support, nothing in return. No tax receipt."}</p>
+</div>

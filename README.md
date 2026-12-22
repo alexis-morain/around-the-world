@@ -85,6 +85,10 @@ python3 scripts/export_xlsx.py      # writes films-du-monde.xlsx (needs openpyxl
 
 Sourced research lives in `data/raw/`: `tierA_*.json` to `tierA3_*.json` for films, with the checks of A picks in `verif_A_*.json` ([`docs/spec-niveau-A.md`](docs/spec-niveau-A.md)), `bsA_*.json` to `bsA4_*.json` for books and series ([`docs/spec-livres-series.md`](docs/spec-livres-series.md)).
 
+## Support
+
+Around the World is free, open source and made by one person in their spare time. If it is useful to you, you can support it on [GitHub Sponsors](https://github.com/sponsors/alexis-morain) or through the [support page](https://aroundtheworld.morain.fr/en/support/). Voluntary support, nothing in return.
+
 ## Credits and licenses
 
 - Code: [MIT](LICENSE).
@@ -110,3 +114,7 @@ Les autres listes « un par pays » classent à la note ou à la réputation. Ce
 Les films se récupèrent dans Letterboxd : [fichier à importer](https://aroundtheworld.morain.fr/around-the-world-films.csv) dans une nouvelle liste, bouton « Import ».
 
 Une erreur ou un meilleur candidat ? Ouvrez une issue avec le pays, l'œuvre et une source.
+
+## Soutenir
+
+Le site est gratuit, libre, et fait par une seule personne sur son temps libre. S'il vous sert, vous pouvez le soutenir sur [GitHub Sponsors](https://github.com/sponsors/alexis-morain) ou via la [page de soutien](https://aroundtheworld.morain.fr/soutenir/). Soutien volontaire, sans contrepartie.
