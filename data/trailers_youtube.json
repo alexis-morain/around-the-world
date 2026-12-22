@@ -1,5 +1,5 @@
 {
- "_doc": "Bandes-annonces YouTube trouvées hors TMDB (22/12/2026, oEmbed vérifié). Appliquées par export_site.py si le film n'a pas de bande-annonce TMDB et que le titre original correspond.",
+ "_doc": "Bandes-annonces YouTube trouvées hors TMDB (22/12/2026, deux passes, oEmbed vérifié). Appliquées par export_site.py si le film n'a pas de bande-annonce TMDB et que le titre original correspond.",
  "AG": {
   "title": "The Sweetest Mango",
   "key": "ENy3wASDafE",
@@ -8,11 +8,11 @@
   "channel": "ttfilmfestival"
  },
  "AO": {
-  "title": "Sambizanga",
-  "key": "CUU5TwKSa20",
+  "title": "Mutu Mbi",
+  "key": "PYHCbHVwu3g",
   "confiance": "haute",
-  "video_title": "SAMBIZANGA | Trailer | Transit Filmfest",
-  "channel": "Transit Filmfest"
+  "video_title": "Mutu Mbi - trailer oficial - filme Angolano 2022",
+  "channel": "LEVIS ALBANO FILM"
  },
  "AT": {
   "title": "Hinterholz 8",
@@ -230,5 +230,54 @@
   "confiance": "haute",
   "video_title": "I Am Nojoom, Age 10 And Divorced: Official Trailer (2014) | R. Mohammed, S. Alkainaie, A. Alkhader",
   "channel": "Filmzie"
+ },
+ "AD": {
+  "title": "Temporada Baixa",
+  "key": "jJZZABqDDpM",
+  "confiance": "haute",
+  "video_title": "Temporada Baixa | Short Film Trailer",
+  "channel": "Marc Martos"
+ },
+ "NR": {
+  "title": "Far End of the Sea",
+  "key": "VGChfvJZlcc",
+  "confiance": "haute",
+  "video_title": "Far End of the Sea | Official Trailer (2026)",
+  "channel": "Pleasant Island Productions"
+ },
+ "TD": {
+  "title": "Bye Bye Africa",
+  "key": "wvnA4-SWYyc",
+  "confiance": "haute",
+  "video_title": "Bye Bye Africa - Movie Trailer | Chad | France - 22nd IFFK",
+  "channel": "IFFK - International Film Festival of Keralam"
+ },
+ "SM": {
+  "title": "Agape",
+  "key": "jYynzlDQL28",
+  "confiance": "haute",
+  "video_title": "Agape | Official Trailer HD | 301 Filmont",
+  "channel": "301 Filmont"
+ },
+ "RS": {
+  "title": "Зона Замфирова",
+  "key": "cQVx_-g9kO4",
+  "confiance": "moyenne",
+  "video_title": "Zona Zamfirova (2002) - Trejler",
+  "channel": "Aleksandra Pavlovic"
+ },
+ "GN": {
+  "title": "L'Absence",
+  "key": "bxO6JU1sDtk",
+  "confiance": "moyenne",
+  "video_title": "L'absence (2009)",
+  "channel": "Films Annonces"
+ },
+ "RO": {
+  "title": "Nea Mărin miliardar",
+  "key": "UDvjryjy0Hk",
+  "confiance": "moyenne",
+  "video_title": "Nea Mărin miliardar (regia Sergiu Nicolaescu, 1979) - PROMO BBCF 2025",
+  "channel": "Bucharest Best Comedy Film"
  }
 }

@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-22",
+ "films": {
+  "AD": {
+   "key": "jJZZABqDDpM",
+   "video_title": "Temporada Baixa | Short Film Trailer",
+   "channel": "Marc Martos",
+   "confiance": "haute",
+   "note": "Chaîne du réalisateur (Marc Martos, même nom que le réalisateur TMDB), bande-annonce du court métrage, 26 s."
+  },
+  "AO": {
+   "key": "PYHCbHVwu3g",
+   "video_title": "Mutu Mbi - trailer oficial - filme Angolano 2022",
+   "channel": "LEVIS ALBANO FILM",
+   "confiance": "haute",
+   "note": "Chaîne du réalisateur Levis Albano ; synopsis concordant. Doublon sur la chaîne MBANJI MOVIE (U3azX713y_8, 'Mutu Mbi I Trailer Oficial')."
+  },
+  "NR": {
+   "key": "VGChfvJZlcc",
+   "video_title": "Far End of the Sea | Official Trailer (2026)",
+   "channel": "Pleasant Island Productions",
+   "confiance": "haute",
+   "note": "Bande-annonce officielle du premier court métrage nauruan, chaîne de la production."
+  },
+  "TD": {
+   "key": "wvnA4-SWYyc",
+   "video_title": "Bye Bye Africa - Movie Trailer | Chad | France - 22nd IFFK",
+   "channel": "IFFK - International Film Festival of Keralam",
+   "confiance": "haute",
+   "note": "Bande-annonce de festival (IFFK 2017), synopsis concordant avec le film de Haroun."
+  },
+  "SM": {
+   "key": "jYynzlDQL28",
+   "video_title": "Agape | Official Trailer HD | 301 Filmont",
+   "channel": "301 Filmont",
+   "confiance": "haute",
+   "note": "Description : écrit et réalisé par Alessio Petrillo (réalisateur TMDB), mise en ligne en 2025 ; chaîne de la production."
+  },
+  "GM": {
+   "key": "3bFfhSPp6_w",
+   "video_title": "The Hand of Fate",
+   "channel": "ibrahim ceesay",
+   "confiance": "moyenne",
+   "note": "Chaîne du réalisateur Ibrahim Ceesay, extrait court de 1 min 28, sans description ; titre exact."
+  },
+  "MC": {
+   "key": "7QuaokDqKPA",
+   "video_title": "\"LE SONGE\" - Jean-Christophe Maillot",
+   "channel": "Les Ballets de Monte-Carlo",
+   "confiance": "moyenne",
+   "note": "Extrait officiel de la compagnie (chorégraphie de Maillot), pas une bande-annonce du film 2011 proprement dite."
+  },
+  "RS": {
+   "key": "cQVx_-g9kO4",
+   "video_title": "Zona Zamfirova (2002) - Trejler",
+   "channel": "Aleksandra Pavlovic",
+   "confiance": "moyenne",
+   "note": "Bande-annonce d'époque du film de Šotra (production Dream Company & RTS) remise en ligne par un particulier ; la chaîne n'est pas officielle."
+  },
+  "RO": {
+   "key": "UDvjryjy0Hk",
+   "video_title": "Nea Mărin miliardar (regia Sergiu Nicolaescu, 1979) - PROMO BBCF 2025",
+   "channel": "Bucharest Best Comedy Film",
+   "confiance": "moyenne",
+   "note": "Promo de projection du festival Bucharest Best Comedy Film (2 min 22), pas une bande-annonce d'origine."
+  },
+  "ZW": {
+   "key": "cQPbWDi_Wx8",
+   "video_title": "FLAME",
+   "channel": "Afrikaeye",
+   "confiance": "moyenne",
+   "note": "Extrait promotionnel de 16 s (festival Afrika Eye), description : femmes combattantes de la guerre de libération du Zimbabwe ; titre court mais film concordant."
+  },
+  "GN": {
+   "key": "bxO6JU1sDtk",
+   "video_title": "L'absence (2009)",
+   "channel": "Films Annonces",
+   "confiance": "moyenne",
+   "note": "Bande-annonce de L'absence de Mama Keïta (sortie en salles 22/01/2014), cinéaste guinéen ; année du titre 2009 concordante ; chaîne d'agrégation de bandes-annonces."
+  }
+ },
+ "non_trouves": {
+  "BJ": "Aucune bande-annonce : seulement des documentaires sur le vaudou et un documentaire sur Abikanlou ; le film lui-même est introuvable sur YouTube.",
+  "BW": "Aucune vidéo du film Ngaka de Simon Sabela ; résultats = homonyme (chaîne Ngaka-Lianya) ou filmographie générale.",
+  "CM": "Seul résultat concordant = « Paris à tout prix » de Reem Kherici (homonyme français) ; « Bande d'annonce Paris à tout prix » de Bayende Tv est un film congolais (RDC) ; aucune bande-annonce du film camerounais.",
+  "KM": "Seulement le film complet en 6 parties (mredaada), pas de bande-annonce.",
+  "CG": "Aucun résultat pour La Rançon d'une alliance (Sébastien Kamba) ; uniquement des homonymes.",
+  "ER": "Seul un extrait de 15 s (chaîne « dani dave », non officielle) et le film complet ; rejeté.",
+  "SZ": "Homonymes (Umshana Kama Lume, uMshana iBoss) et une critique ; pas de bande-annonce de Umshana (Bi Phakathi).",
+  "GH": "Film complet et extraits de particuliers ; aucune bande-annonce officielle.",
+  "GD": "Aucun résultat pour Blinded (Anderson Quarless) ; uniquement des homonymes (Blinded by the Light, chansons).",
+  "GQ": "Homonymes (Teresa, telenovela et biopic) ; les vidéos du court métrage de GQ (ROBBY DEE, FUVIGE) sont le film complet.",
+  "GY": "Film complet (Tony Lee) et homonymes télévisés ; pas de bande-annonce.",
+  "HT": "Film complet seulement (Mixtape Mania, Acervo Carapicuíba) ; aucune bande-annonce.",
+  "KG": "Seulement le film complet (dont chaîne Kyrgyzfilm) et le remake russe 2024 ; pas de bande-annonce du film de 1976.",
+  "KI": "Seulement le film complet de 1 h 51 sur la chaîne du réalisateur Eric Larson.",
+  "LI": "Aucune bande-annonce ; résultats = chansons ou autres films.",
+  "MV": "Seulement le film complet (3 h 13) et des extraits musicaux ; pas de bande-annonce.",
+  "UZ": "Film complet (Ali Khamraev, Uzbekkino) et conférences ; pas de bande-annonce.",
+  "GB": "Un clip de 40 s sans description (chaîne « winklepopper1000 ») et un résumé en 500 mots ; rien de vérifiable.",
+  "EH": "Aucun résultat concordant (titre arabe) ; uniquement des vidéos sans rapport.",
+  "VC": "Candidat « BLACK DOLL Trailer » de 17 s (Laura Sanz) au synopsis proche mais sans lien établi avec Akley Olton ; rejeté.",
+  "ST": "Seulement le film complet (Mina Anzu) et des résultats sur Equador (autre film).",
+  "SC": "Seulement le film complet en parties (Tropikal Soundz).",
+  "SO": "Film complet (court métrage de 18 min) et homonymes (The Tree of Life, Malick).",
+  "SS": "Seul le court métrage lui-même (Nyuonville, 4 min 39), pas de bande-annonce.",
+  "TJ": "Film complet (plusieurs chaînes) et un extrait de fan de 2 min ; pas de bande-annonce.",
+  "TM": "Film complet seulement (Atavatan Tv, Jens Takle) ; pas de bande-annonce.",
+  "TV": "Aucun résultat concordant (Warrior Cock) ; uniquement des homonymes.",
+  "VU": "Seulement le film complet (Wan Smolbag Theatre, 1 h 22) ; pas de bande-annonce."
+ }
+}

@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-22",
+ "resumes": {
+  "film:AD": {
+   "fr": "Un jour d’automne, un homme cherche des champignons dans la montagne. La saison est mauvaise, et son envie grandit lorsqu’il croise des gens dont la récolte est bien meilleure que la sienne. Cela déclenche une spirale de haine et de violence qui semble sans fin.",
+   "src_lang": "es",
+   "src_url": "https://www.themoviedb.org/movie/1638553",
+   "src_kind": "tmdb",
+   "src_text": "Un día cualquiera de otoño, un hombre busca setas en el monte. Frente a la baja temporada de hongos, la envidia del hombre aflorará cuando se tope con personas cuya cosecha haya sido mucho mas provechosa que la suya, desatando así, una espiral de odio y violencia que parece no tener fin."
+  },
+  "book:BH": {
+   "fr": "La Mu’allaqa de Tarafa ibn al-ʿAbd est l’une des Mu’allaqat, ces grands poèmes de la poésie arabe. Elle a été composée par le poète Tarafa ibn al-ʿAbd et compte 104 vers.",
+   "src_lang": "ar",
+   "src_url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%84%D9%82%D8%A9_%D8%B7%D8%B1%D9%81%D8%A9_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A8%D8%AF",
+   "src_kind": "wikipedia",
+   "src_text": "معلقة طرفة بن العبد هي إحدى معلقات الشعر، نظم هذه المعلقة الشاعر طرفة بن العبد. تحتوي هذه المعلقة على 104 بيتا."
+  },
+  "book:BE": {
+   "fr": "De Kapellekensbaan est un roman de 1953 de l’écrivain flamand Louis Paul Boon. Ce livre est généralement reconnu comme son chef-d’œuvre, avec Zomer te Ter-Muren (1956), qui le prolonge et lui est lié. Ensemble, on les a parfois appelés la « Bible de l’anarchiste ».",
+   "src_lang": "nl",
+   "src_url": "https://nl.wikipedia.org/wiki/De_Kapellekensbaan",
+   "src_kind": "wikipedia",
+   "src_text": "De Kapellekensbaan is een roman uit 1953 van de Vlaamse schrijver Louis Paul Boon. Dit boek wordt algemeen erkend als zijn meesterwerk, samen met het volgende en ermee verbonden Zomer te Ter-Muren uit 1956. Samen met dat laatste werk wordt het weleens de Bijbel van de anarchist genoemd."
+  },
+  "series:BO": {
+   "fr": "La série reconstitue l’histoire des révolutions et des guérillas successives que le pays a dû traverser pour se proclamer État indépendant.",
+   "src_lang": "es",
+   "src_url": "https://www.themoviedb.org/tv/136237",
+   "src_kind": "tmdb",
+   "src_text": "La serie reconstruye la historia de las constantes revoluciones y guerrillas por las que tuvo que pasar el país para proclamarse como un estado independiente."
+  },
+  "book:BA": {
+   "fr": "Le Pont sur la Drina est un roman historique d’Ivo Andrić, prix Nobel de littérature, paru en 1945.",
+   "src_lang": "fr",
+   "src_url": "https://fr.wikipedia.org/wiki/Le_Pont_sur_la_Drina",
+   "src_kind": "wikipedia",
+   "src_text": "Le Pont sur la Drina est un roman historique du lauréat du prix Nobel de littérature Ivo Andrić, paru en 1945."
+  },
+  "series:CY": {
+   "fr": "Ivi Dragoumi a disparu de Chypre à l’âge de 10 ans. On la retrouve par hasard à Athènes quatorze ans plus tard, lorsqu’un incendie se déclare chez l’homme qui l’avait enlevée ; elle a eu un bébé avec lui. Sa famille, l’une des plus riches de Chypre, n’avait jamais cessé de la chercher, surtout sa mère Elpida Dragoumi, qui a vécu ces années dans la douleur et dont le mariage s’est défait. Elle a reporté son affection sur ses deux autres enfants, eux aussi marqués, car l’équilibre de la maison a été bouleversé par l’obstination de leur mère à retrouver sa fille.",
+   "src_lang": "el",
+   "src_url": "https://www.themoviedb.org/tv/54395",
+   "src_kind": "tmdb",
+   "src_text": "Η Ήβη Δραγούμη εξαφανίστηκε από την Κύπρο σε ηλικία 10 ετών και βρέθηκε τυχαία στην Αθήνα 14 χρόνια μετά, όταν εκδηλώθηκε πυρκαγιά στο σπίτι του ανθρώπου που την είχε απαγάγει. Μαζί του είχε αποκτήσει και ένα μωρό. Η οικογένειά της, από τις πλουσιότερες της Κύπρου, δεν είχε σταματήσει τις προσπάθειες να την βρει και κυρίως η μητέρα της Ελπίδα Δραγούμη, που πέρασε όλα αυτά τα χρόνια βασανιστικά, ενώ η απώλεια της κόρης της, έφερε κρίση στον γάμο της, που διαλύθηκε. Όλα αυτά τα χρόνια έχει δώσει την αγάπη της στα άλλα δυο παιδιά της, που και αυτά έχουν μια ιδιαίτερη ψυχολογία καθώς οι ισορροπίες στο σπίτι έχουν διαταραχθεί, εξαιτίας της εμμονής της μητέρας τους να συνεχίζει τις προσπάθειες να βρει την χαμένη της κόρη."
+  },
+  "book:CG": {
+   "fr": "La Vie et demie, paru en 1979 aux éditions du Seuil, est le premier roman publié de Sony Labou Tansi. Satire des dictatures africaines, il est considéré comme un classique de la littérature africaine.",
+   "src_lang": "fr",
+   "src_url": "https://fr.wikipedia.org/wiki/La_Vie_et_demie",
+   "src_kind": "wikipedia",
+   "src_text": "La Vie et demie, paru en 1979 aux éditions du Seuil, est le premier roman publié de Sony Labou Tansi. Satire des dictatures africaines, il est considéré comme un classique de la littérature africaine."
+  },
+  "book:HR": {
+   "fr": "Judita est l’œuvre la plus célèbre de Marko Marulić et la première épopée littéraire de la littérature croate écrite en croate. Elle se compose de six chants d’une construction symétrique et de 2 126 vers de douze syllabes à rimes doubles. Marulić l’a écrite en 1501 et elle a été publiée en 1521 ; elle a été rééditée deux fois de son vivant en 18 mois seulement. Elle a aussi été remarquée hors de Croatie et traduite dans de nombreuses langues.",
+   "src_lang": "hr",
+   "src_url": "https://hr.wikipedia.org/wiki/Judita_(Marko_Maruli%C4%87)",
+   "src_kind": "wikipedia",
+   "src_text": "Judita je najznamenitije djelo Marka Marulića i prvi umjetnički ep hrvatske književnosti ispjevan na hrvatskom jeziku. Sastoji se od šest pjevanja simetričnoga rasporeda građe i ukupno 2126 dvostruko rimovanih dvanaesteraca s prenesenom rimom. Napisao ju je 1501. godine, a objavljena je 1521. godine, te za njegova života još dva puta u samo 18 mjeseci. Zapažena je i izvan granica Hrvatske i prevedena na mnoge svjetske jezike."
+  },
+  "series:CU": {
+   "fr": "Sol de Batey est l’une des œuvres majeures de l’écrivaine cubaine Dora Alonso, adaptée à la radio en 1950, puis en feuilleton télévisé. Elle raconte une histoire d’amour, de passion et de trahisons dans le Cuba de la fin du XIXe siècle, où les esclaves luttaient pour leur liberté. Au centre : l’amour entre deux jeunes gens, Rosario, riche héritière d’une des meilleures familles de l’île, et Antonio, lui aussi fortuné mais déclaré hostile à la couronne espagnole. Un prétendant de Rosario cherchera à briser leur relation. La série est tournée en studio à La Havane et dans la ville coloniale de Trinidad.",
+   "src_lang": "es",
+   "src_url": "https://www.themoviedb.org/tv/67985",
+   "src_kind": "tmdb",
+   "src_text": "Es una de las más importantes obras de la escritora cubana Dora Alonso, llevada a la radio en 1950. A partir de ese momento la novela, inspirada en esta obra, se convirtió en un éxito indiscutible y no pasó mucho tiempo antes que otras cadenas radiales la incluyeran en la programación.  Con un reparto estelar, filmada en exteriores, la obra de Dora Alonso fue un éxito total en Cuba y desde entonces, decenas de televisoras del mundo entero la han incluido en la programación.  Narra una historia de amor, pasión y traiciones en la Cuba de finales del Siglo XIX, donde los esclavos luchaban por su libertad. Es considerada por la crítica nacional como la novela más popular de todos los tiempos.  La historia de amor entre dos jóvenes: Rosario y Antonio, es el eje central de esta telenovela que aborda uno de los momentos más trascendentales de la historia de Cuba.  Dentro de los conflictos políticos se recrea el amor entre la niña Rosario, acaudalada y heredera de una de las familias de mejor nombre y posición de toda la isla y Antonio, bastante rico, pero declarado desafecto a la corona española. Un pretendiente de Rosario tratará de acabar con la relación existente entre ellos. Este personaje representa la rectitud prejuiciada hacia los criollos y esclavos, sus ansias de conseguir a Rosario para él, lo hacen ser capaz de cualquier cosa, pero como siempre, el amor, motivo principal de esta serie, triunfa.  Ambientada a la usanza de mediados del siglo XIX, esta novela es recreada en estudios en La Habana y con interiores y exteriores filmados en la exquisita villa colonial de Trinidad."
+  },
+  "series:GE": {
+   "fr": "La série décrit la vie de Nina, Kato et Tina, trois amies d’enfance très différentes les unes des autres. Elle aborde des problèmes sociaux actuels et contemporains.",
+   "src_lang": "ka",
+   "src_url": "https://www.themoviedb.org/tv/84134",
+   "src_kind": "tmdb",
+   "src_text": "სერიალი აღწერს ერთმანეთისგან განსხვავებული ბავშვობის მეგობრების ნინას, კატოს და თინას ცხოვრებას. სერიალი ეხება საზოგადოებისთვის აქტუალურ და თანამედროვე სოციალურ პრობლემებს."
+  },
+  "book:GD": {
+   "fr": "Le Protocole Cole est le quatrième livre publié en italien de la saga Halo. Il suit le capitaine Jacob Keyes et le Grey Team de Spartans, qui se rendent dans un complexe d’astéroïdes appelé Rubble, habité par des humains entrés en contact avec les Covenants et pourtant survivants. Le but des aliens est de se procurer les données de la Terre et des autres colonies. Les problèmes commencent quand un Élite impitoyable prend le commandement.",
+   "src_lang": "it",
+   "src_url": "https://it.wikipedia.org/wiki/Halo%3A_Il_protocollo_Cole",
+   "src_kind": "wikipedia",
+   "src_text": "Il protocollo Cole è il quarto libro pubblicato in italiano riguardante la saga di Halo. Tratta la vicenda del capitano Jacob Keyes e del Grey Team di Spartan che si recano in un complesso di asteroidi chiamato Rubble, abitato da umani che sono venuti a contatto con i Covenant eppure sono sopravvissuti. Lo scopo degli alieni è procurarsi i dati della Terra e delle altre colonie. I problemi arrivano quando sale al comando un Elite spietato."
+  },
+  "book:GW": {
+   "fr": "Eterna Paixão est un roman d’Abdulai Silá, écrivain et journaliste de Guinée-Bissau, publié en 1994. C’est une œuvre importante de la littérature africaine de langue portugaise, qui s’inscrit dans le contexte sociopolitique du pays et de l’Afrique à la fin du XXe siècle. Elle est reconnue comme « le premier roman guinéen ».",
+   "src_lang": "ca",
+   "src_url": "https://ca.wikipedia.org/wiki/Eterna_Paix%C3%A3o",
+   "src_kind": "wikipedia",
+   "src_text": "Eterna Paixão és una novel·la escrita per Abdulai Silá, un escriptor i periodista de Guinea-Bissau, que va ser publicada l'any 1994. És una obra destacada dins la literatura africana de parla portuguesa, i s'emmarca dins el context sociopolític del país i de l'Àfrica en general a finals del segle xx. És reconeguda com \"la primera novel·la guineana\"."
+  },
+  "book:ID": {
+   "fr": "Laskar Pelangi est le premier roman d’Andrea Hirata, publié par Bentang Pustaka en 2005. Il raconte le parcours de dix enfants de familles modestes qui étudient dans une école Muhammadiyah de l’île de Belitung, malgré toutes leurs limites.",
+   "src_lang": "id",
+   "src_url": "https://id.wikipedia.org/wiki/Laskar_Pelangi_(novel)",
+   "src_kind": "wikipedia",
+   "src_text": "Laskar Pelangi adalah novel pertama karya Andrea Hirata yang diterbitkan oleh Bentang Pustaka pada tahun 2005. Novel ini mengisahkan perjalanan sepuluh anak dari keluarga kurang mampu yang menempuh pendidikan di sebuah sekolah Muhammadiyah di Pulau Belitung dengan segala keterbatasan yang ada."
+  },
+  "book:KZ": {
+   "fr": "« Le Nid envolé » (Ұшқан ұя) est une œuvre autobiographique de Baourjan Momych-Ouli, soldat et écrivain kazakh. Elle a paru en russe en 1956 aux éditions de Kalinine. La première édition en kazakh date de 1975, aux éditions « Jazouchy », dans la traduction de T. Imanbekov, et elle a reçu le Prix d’État en 1976. L’auteur avait l’intention d’écrire un autre livre autobiographique en suite, mais il ne l’a pas réalisé.",
+   "src_lang": "kk",
+   "src_url": "https://kk.wikipedia.org/wiki/%D2%B0%D1%88%D2%9B%D0%B0%D0%BD_%D2%B1%D1%8F",
+   "src_kind": "wikipedia",
+   "src_text": "«Ұшқан ұя» — қазақ жауынгері әрі жазушысы Бауыржан Момышұлы жазған автобиографиялық шығарма. Орыс тілінде 1956 жылы Калинин қаласының кітап баспасында шықты. Повесть қазақ тілінде алғаш рет 1975 жылы «Жазушы» баспасында Т. Иманбековтың аудармасымен жарияланды және 1976 жылы Мемлекеттік сыйлыққа ие болды. Жалғасы ретінде автор тағы бір автобиографиялық кітапты жазбақ ниеті болған, алайда жүзеге аспады.\n"
+  },
+  "book:LI": {
+   "fr": "Gutenberg-Schalun. Eine Geschichte aus dem 14. Jahrhundert est un roman historique de 1897 de l’écrivaine liechtensteinoise Hermine Rheinberger.",
+   "src_lang": "it",
+   "src_url": "https://it.wikipedia.org/wiki/Gutenberg-Schalun",
+   "src_kind": "wikipedia",
+   "src_text": "Gutenberg-Schalun. Eine Geschichte aus dem 14. Jahrhundert è un romanzo storico del 1897 della scrittrice liechtensteinese Hermine Rheinberger."
+  },
+  "book:LU": {
+   "fr": "E’ Schrek ob de’ Lezeburger Parnassus est un petit livre de poèmes d’Antoine Meyer (1801-1857), paru en 1829. C’est le premier livre en luxembourgeois et aussi la plus ancienne œuvre de la littérature de langue luxembourgeoise.",
+   "src_lang": "lb",
+   "src_url": "https://lb.wikipedia.org/wiki/E'_Schrek_ob_de'_Lezeburger_Parnassus",
+   "src_kind": "wikipedia",
+   "src_text": "E' Schrek ob de' Lezeburger Parnassus ass e Bichelche mat Gedichter vum Antoine Meyer (1801-1857), dat 1829 erauskoum. Et ass dat éischt Buch op Lëtzebuergesch, an och dat eelst Stéck lëtzebuergeschsproocheg Literatur."
+  },
+  "book:MA": {
+   "fr": "La Nuit sacrée est un roman de Tahar Ben Jelloun publié le 1er septembre 1987, qui a obtenu le prix Goncourt la même année. Il fait suite au roman L’Enfant de sable, publié en 1985.",
+   "src_lang": "fr",
+   "src_url": "https://fr.wikipedia.org/wiki/La_Nuit_sacr%C3%A9e",
+   "src_kind": "wikipedia",
+   "src_text": "La Nuit sacrée est un roman de Tahar Ben Jelloun publié le 1er septembre 1987 et ayant obtenu le prix Goncourt la même année. Ce roman fait suite au roman L'Enfant de sable publié en 1985."
+  },
+  "series:MN": {
+   "fr": "Des problèmes de famille qui ne cessent jamais, la rivalité et le lien précieux entre sœurs, l’amour des parents pour leurs enfants, les épreuves d’un jeune homme fidèle à celle qu’il aime : voilà comment les événements qui nous entourent deviennent l’histoire d’une famille joyeuse.",
+   "src_lang": "mn",
+   "src_url": "https://www.themoviedb.org/tv/345931",
+   "src_kind": "tmdb",
+   "src_text": "Хэзээ ч үл тасрах гэр бүлийн асуудлууд, эгч дүүсийн өрсөлдөөн хийгээд нандин холбоо, эцэг эхийн үрээ гэсэн сэтгэл, хайрандаа чин үнэнч залуугийн туулах хүндхэн сорилтууд гээд бидний эргэн тойронд хөвөрсөөр байдаг үйл явдлууд хэрхэн хөгжилтэй нэгэн гэр бүлийн түүх болсныг үзэгч та үзээрэй."
+  },
+  "series:PA": {
+   "fr": "Le « colibri » est sous l’emprise d’un sortilège qui ne le fait tomber amoureux que de femmes dont le prénom est celui d’une fleur. Malgré sa réputation, son véritable amour est Amapola ; son but principal est de la conquérir et de lui prouver son amour.",
+   "src_lang": "es",
+   "src_url": "https://www.themoviedb.org/tv/284587",
+   "src_kind": "tmdb",
+   "src_text": "El picaflor quien está bajo un hechizo que lo lleva a enamorarse únicamente de mujeres con nombres de flores. A pesar de su reputación, su verdadero amor es Amapola, y su objetivo principal es conquistarla y demostrarle su amor."
+  },
+  "film:SM": {
+   "fr": "Le week-end dans une villa devient décisif pour un couple de jeunes amoureux.",
+   "src_lang": "it",
+   "src_url": "https://www.themoviedb.org/movie/1404691",
+   "src_kind": "tmdb",
+   "src_text": "Il weekend in una villa diventa cruciale per una coppia di giovani innamorati"
+  },
+  "book:CH": {
+   "fr": "Siddhartha. Une épopée indienne est un roman de Hermann Hesse, écrit en allemand et publié en entier en octobre 1922. C’est le récit fictif du voyage spirituel de découverte de soi d’un homme nommé Siddhartha, à l’époque du Bouddha Gautama. Le livre est écrit dans un style plus simple que beaucoup d’autres textes de Hesse.",
+   "src_lang": "en",
+   "src_url": "https://en.wikipedia.org/wiki/Siddhartha_(novel)",
+   "src_kind": "wikipedia",
+   "src_text": "Siddhartha: An Indian novel is a novel authored by Hermann Hesse, originally written in the German language, and published in full in October 1922. Siddhartha is the fictional account of the spiritual journey of self-discovery of a man named Siddhartha during the time of the Gautama Buddha. The book was written in a simpler style than many of Hesse's other writings."
+  },
+  "series:CH": {
+   "fr": "Le promoteur immobilier Rolf Aebersold tente une fois de plus de vendre la maison de sa tante Martha à son insu, mais l’annonce se retrouve par erreur dans la rubrique « Chambres meublées à louer ». Rolf découvre avec effroi que sa tante a transformé sa maison en colocation. Les problèmes des sous-locataires se règlent ensemble, mais non sans idées farfelues et quiproquos.",
+   "src_lang": "de",
+   "src_url": "https://www.themoviedb.org/tv/63402",
+   "src_kind": "tmdb",
+   "src_text": "Als Immobilienhändler Rolf Aebersold einmal mehr versucht, das Haus seiner Tante Martha ohne ihr Wissen zu verkaufen, landet die Anzeige fälschlicherweise in der Rubrik \"Möbelierte Zimmer zu vermieten\". Mit Schreck muss Rolf später feststellen, dass seine Tante ihr Haus in eine WG verwandelt hat. Probleme der Untermieter werden gemeinsam gelöst, was jedoch nicht ohne ausgefallene Ideen und Verwechslungen geschieht."
+  },
+  "series:CZ": {
+   "fr": "Dans cette suite, on retrouve pratiquement tous les personnages principaux de la saga hospitalière de Dietl. Le chef de service Sova (Ladislav Chudík), très âgé, n’est plus au centre de l’action, mais le chef de service Arnošt Blažej (Josef Abrhám) reste solidement à son poste. Lui aussi approche de la soixantaine, ce qui l’amène à regarder en arrière et à faire le bilan de sa vie. Pourtant, Blažej est loin d’en avoir fini et trouve encore assez de forces pour reprendre le flambeau, souvent au profit des autres.",
+   "src_lang": "cs",
+   "src_url": "https://www.themoviedb.org/tv/77612",
+   "src_kind": "tmdb",
+   "src_text": "V novém pokračování se znovu shledáme prakticky se všemi hlavními postavami Dietlovy nemocniční ságy. Pochopitelně – primář Sova (Ladislav Chudík) už není ve svém pokročilém věku středem dění. Na jeho místě však stále pevně stojí primář Arnošt Blažej (Josef Abrhám). I jemu už táhne na šedesátku a to je důvod, aby se za sebou ohlédl, aby bilancoval svůj život. Jenže Blažej rozhodně ještě nekončí a nachází v sobě stále dost sil, aby znovu zvedl prapor – nejednou i za ty druhé."
+  },
+  "series:TR": {
+   "fr": "Bahar est la fille d’une famille stambouliote de fonctionnaires. Alors qu’elle termine ses études d’art à New York, elle rencontre Seymen. Les deux jeunes gens tombent amoureux et partent se marier en Cappadoce. Seymen est l’héritier d’une famille ancienne, développée mais attachée à ses traditions, qui vit avec les siens dans un grand konak appelé Asmalı Konak. Bahar admire la région où elle arrive comme mariée et le respect dont jouit Seymen dans le pays.",
+   "src_lang": "tr",
+   "src_url": "https://www.themoviedb.org/tv/32107",
+   "src_kind": "tmdb",
+   "src_text": "Bahar İstanbullu bürokrat bir ailenin kızıdır. New York'taki sanat eğitimini tamamlarken Seymen ile tanışır. Birbirlerine âşık olan çift evlenmek üzere Kapadokya'ya giderler. Seymen ise Kapadokya'nın gelişmiş, aynı zamanda da geleneklerine bağlı köklü bir ailesinin varisidir. Asmalı Konak denilen büyük bir konakta ailesi ile birlikte yaşamaktadır. Bahar, gelin geldiği yöreye ve Seymen'in yöredeki saygınlığına hayran kalır."
+  },
+  "book:SR": {
+   "fr": "Hoe duur was de suiker ? est un roman historique de Cynthia McLeod, publié en 1987 par VACO à Paramaribo. Premier roman de l’autrice, il est vite devenu populaire au Suriname et aux Pays-Bas. En 2026, il compte environ 37 réimpressions. Le livre a été adapté au cinéma sous le même titre (2013).",
+   "src_lang": "nl",
+   "src_url": "https://nl.wikipedia.org/wiki/Hoe_duur_was_de_suiker%3F_(boek)",
+   "src_kind": "wikipedia",
+   "src_text": "Hoe duur was de suiker? is een historische roman van Cynthia McLeod, gepubliceerd in 1987 door Uitgeverij VACO in Paramaribo. Het boek, McLeods debuutroman, werd snel populair in Suriname en Nederland. Anno 2026 kent het ongeveer 37 herdrukken. Het boek is verfilmd onder dezelfde titel (2013)."
+  },
+  "book:LC": {
+   "fr": "Beef, No Chicken est une pièce en deux actes du dramaturge caribéen Derek Walcott. L’action se passe dans la ville de Couva, à Trinité-et-Tobago. Elle suit Otto Hogan, propriétaire d’un restaurant, dont le refus d’accepter la corruption retarde la construction d’une autoroute au centre de la ville.",
+   "src_lang": "en",
+   "src_url": "https://en.wikipedia.org/wiki/Beef%2C_No_Chicken",
+   "src_kind": "wikipedia",
+   "src_text": "Beef, No Chicken is a two-act play by Caribbean playwright Derek Walcott. The play is set in the town of Couva, in Trinidad and Tobago. It follows restaurant owner Otto Hogan, whose refusal to accept graft delays the building of a highway through the centre of the town."
+  },
+  "series:MM": {
+   "fr": "Aye Yake (Ombre) est un feuilleton birman diffusé en 2018. Il s’inspire d’un roman de Mi Sandar, dont le scénario a été écrit par Aye Kyi Thar Han, Aye Sandar Win et Su Su Sa Pu Pwe, et qui est réalisé par Pyi Thit Naing. May Myint Mor, Khay Set Thwin et Nan Sandar Hla Htun en tiennent les principaux rôles. Il a été diffusé du lundi au vendredi, du 1er mai au 12 juin.",
+   "src_lang": "my",
+   "src_url": "https://my.wikipedia.org/wiki/%E1%80%A1%E1%80%9B%E1%80%AD%E1%80%95%E1%80%BA_(%E1%80%9B%E1%80%AF%E1%80%95%E1%80%BA%E1%80%9E%E1%80%B6%E1%80%87%E1%80%AC%E1%80%90%E1%80%BA%E1%80%9C%E1%80%99%E1%80%BA%E1%80%B8%E1%80%90%E1%80%BD%E1%80%B2)",
+   "src_kind": "wikipedia",
+   "src_text": "အရိပ် သည် ၂၀၁၈ ခုတွင် ထုတ်လွှင့်သည့် မြန်မာဇာတ်လမ်းတွဲ ဖြစ်သည်။ မစန္ဒာ၏ ဝတ္ထုကို အေးကြည်သာဟန်၊ အေးစန္ဒာဝင်းနှင့် ဆုဆုစပယ်ဖူးတို့ ဇာတ်ညွှန်းရေးကာ ပြည်သစ်နိုင် ရိုက်သည်။ မေမြင့်မိုရ်၊ ခေးဆက်သွင်နှင့် နန်းစန္ဒာလှထွန်းတို့ အဓိက ပါဝင်ထားသည်။ မေလ ၁ ရက်မှ စလွှင့်ပြီး အပတ်စဉ် တနင်္လာမှ သောကြာအထိ ပြသည်။ ဇွန်လ ၁၂ ရက်တွင် ဇာတ်သိမ်းသည်။"
+  },
+  "film:CM": {
+   "fr": "Paris à tout prix est un film dramatique camerounais, écrit, produit et réalisé par Joséphine Ndagnou, sorti en 2007.",
+   "src_lang": "fr",
+   "src_url": "https://fr.wikipedia.org/wiki/Paris_%C3%A0_tout_prix_(film%2C_2007)",
+   "src_kind": "wikipedia",
+   "src_text": "Paris à tout prix est un film dramatique camerounais écrit, produit et réalisé par Joséphine Ndagnou, sorti en 2007."
+  },
+  "book:CY": {
+   "fr": "« Le 9 juillet 1821 à Nicosie de Chypre » est un poème du poète chypriote Vasilis Michaelides. Il évoque la pendaison de l’archevêque de Chypre Kyprianos le 9 juillet 1821. Il semble avoir été écrit entre 1884 et 1895 et a été publié pour la première fois en 1911. Le poème est composé de 24 rhapsodies de 560 vers de quinze syllabes en tout, écrites en dialecte chypriote.",
+   "src_lang": "el",
+   "src_url": "https://el.wikipedia.org/wiki/%CE%97_9%CE%B7_%CE%99%CE%BF%CF%85%CE%BB%CE%AF%CE%BF%CF%85_%CF%84%CE%BF%CF%85_1821_%CE%B5%CE%BD_%CE%9B%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1_%CE%9A%CF%8D%CF%80%CF%81%CE%BF%CF%85",
+   "src_kind": "wikipedia",
+   "src_text": "«Η 9η Ιουλίου του 1821 εν Λευκωσία Κύπρου» είναι ποίημα του Κύπριου ποιητή, Βασίλη Μιχαηλίδη. Αναφέρεται στον απαγχονισμό του Αρχιεπισκόπου Κύπρου Κυπριανού στις 9 Ιουλίου 1821. Φαίνεται να γράφτηκε στα χρόνια 1884-1895 και εκδόθηκε για πρώτη φορά το 1911. Το ποίημα δομείται σε 24 ραψωδίες οι οποίες περιλαμβάνουν 560 δεκαπεντασύλλαβους στίχους και είναι γραμμένο στην κυπριακή διάλεκτο."
+  },
+  "book:EG": {
+   "fr": "La Trilogie est une grande œuvre littéraire de l’écrivain égyptien Naguib Mahfouz, prix Nobel de littérature. Elle est considérée comme le meilleur roman arabe de l’histoire de la littérature arabe, selon l’Union des écrivains arabes.",
+   "src_lang": "ar",
+   "src_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9_(%D9%86%D8%AC%D9%8A%D8%A8_%D9%85%D8%AD%D9%81%D9%88%D8%B8)",
+   "src_kind": "wikipedia",
+   "src_text": "الثلاثية روائع أدبية ألفها الأديب المصري نجيب محفوظ الحائز على جائزة نوبل للأدب. الثلاثية تعتبر أفضل رواية عربية في تاريخ الأدب العربي حسب اتحاد كتاب العرب."
+  },
+  "film:GN": {
+   "fr": "L’Absence est un film franco-sénégalo-guinéen réalisé par Mama Keïta, sorti en 2009. C’est le dernier film de Mouss Diouf.",
+   "src_lang": "fr",
+   "src_url": "https://fr.wikipedia.org/wiki/L'Absence_(film%2C_2009)",
+   "src_kind": "wikipedia",
+   "src_text": "L'Absence est un film franco-sénégalo-guinéen réalisé par Mama Keïta, sorti en 2009. C'est le dernier film de Mouss Diouf."
+  },
+  "series:KE": {
+   "fr": "Maria est une série télévisée kényane, une histoire d’amour réalisée par Julian S. Mwanzele, avec Yasmin Said dans le rôle principal, ainsi que Brian Ogana et Bridget Shighadi, dont c’est la première apparition à la télévision. Elle a été diffusée pour la première fois le 10 octobre 2019, et le dernier épisode a eu lieu le 18 mars 2021, après 374 épisodes en tout. Elle passait sur Citizen TV en semaine à 19 h 30, heure d’Afrique de l’Est, et sur la chaîne Viusasa.",
+   "src_lang": "sw",
+   "src_url": "https://sw.wikipedia.org/wiki/Maria_(kipindi)",
+   "src_kind": "wikipedia",
+   "src_text": "Maria ni kipindi cha televisheni nchini Kenya ya hadithi ya mapenzi iliyoelekezwa na Julian S. Mwanzele inayomshirikisha Yasmin Said kama mwigizaji mkuu, pamoja na Brian Ogana na Bridget Shighadi katika kipindi chao cha kwanza kwenye televisheni. Kilionyeshwa kwa mara ya kwanza Oktoba 10, 2019 na onyesho la mwisho likafanyika Machi 18, 2021, baada ya jumla ya maonyesho 374. Kipindi hiki kilionyeshwa katika runinga ya Citizen TV kila siku ya wiki saa 7:30 usiku saa za Afrika Mashariki na pia katika chaneli ya Viusasa.\nKipindi hiki ni kipindi kinachopendwa sana nchini Kenya."
+  },
+  "book:MD": {
+   "fr": "Povara bunătății noastre est un diptyque du prosateur moldave Ion Druță, formé de deux livres : Balade din cîmpie et Povara bunătății noastre. Les deux romans suivent le destin de la communauté rurale du village bessarabien de Ciutura, dans la plaine de Soroca, depuis les années d’avant la Première Guerre mondiale jusqu’en 1945, puis pendant les premières années du régime soviétique installé après la Seconde Guerre mondiale.",
+   "src_lang": "ro",
+   "src_url": "https://ro.wikipedia.org/wiki/Povara_bun%C4%83t%C4%83%C8%9Bii_noastre",
+   "src_kind": "wikipedia",
+   "src_text": "Povara bunătății noastre este o dilogie scrisă de prozatorul moldovean Ion Druță și formată din două cărți: Balade din cîmpie și Povara bunătății noastre. Cele două romane urmăresc destinul comunității rurale din satul basarabean Ciutura din Câmpia Sorocii în anii de dinainte de Primul Război Mondial și până în 1945, apoi în primii ani ai regimului sovietic instaurat după cel de-al Doilea Război Mondial."
+  },
+  "book:DO": {
+   "fr": "Enriquillo est un roman historique dominicain de Manuel de Jesús Galván, publié entre 1879 et 1882. Situé au XVIe siècle, il raconte le soulèvement du cacique taïno Enriquillo contre les Espagnols.",
+   "src_lang": "es",
+   "src_url": "https://es.wikipedia.org/wiki/Enriquillo_(novela)",
+   "src_kind": "wikipedia",
+   "src_text": "Enriquillo es una novela histórica dominicana escrita por Manuel de Jesús Galván y publicada entre 1879 y 1882. Ubicada en el siglo XVI, la novela narra el alzamiento del cacique taíno Enriquillo en contra de los españoles."
+  },
+  "series:RW": {
+   "fr": "Seburikoko est une série comique rwandaise créée par Misago Nelly Wilson, dont la production a commencé avec Afrifame Ltd avant de se poursuivre avec Zacu Entertainment Ltd. Elle est diffusée sur Rwanda Television (RTV) depuis mars 2015. Elle compte 31 saisons, coécrites par Mutiganda Janvier et Wilson.",
+   "src_lang": "en",
+   "src_url": "https://en.wikipedia.org/wiki/Seburikoko",
+   "src_kind": "wikipedia",
+   "src_text": "Seburikoko is a Rwandan comedy television series created by Misago Nelly Wilson, that started production through Afrifame Ltd and later continued its production under Zacu Entertainment Ltd. The series began airing on Rwanda Television (RTV) in March 2015.\nThe series consists of 31 seasons co-written by Mutiganda Janvier and Wilson. It was directed by Jones Kennedy Mazimpaka and many other directors with post production by Samples Studios."
+  },
+  "series:UG": {
+   "fr": "Sanyu est une série dramatique ougandaise lancée le 2 janvier 2020 sur Pearl Magic Prime, la chaîne premium de MultiChoice Uganda sur DStv Uganda. Catherine Namugenyi y tient le rôle de Sanyu, aux côtés d’Eleanor Nabwiso et de Housen Mushema. La série a été nommée dans la catégorie du meilleur drame télévisé aux 8es Uganda Film Festival Awards, et Tracy Kababiito pour la meilleure actrice dans un drame télévisé.",
+   "src_lang": "en",
+   "src_url": "https://en.wikipedia.org/wiki/Sanyu_(TV_series)",
+   "src_kind": "wikipedia",
+   "src_text": "Sanyu is a Ugandan drama television series that premiered on DStv Uganda's Pearl Magic Prime TV on 2 January 2020, at the premiere of MultiChoice Uganda's premium network, Pearl Magic Prime. The series stars Catherine Namugenyi in the lead role as Sanyu, along with Eleanor Nabwiso and Housen Mushema. Sanyu was nominated for Best Television Drama, and Tracy Kababiito was nominated for Best Actress in a Television Drama at the 8th Uganda Film Festival Awards."
+  },
+  "series:QA": {
+   "fr": "Flashat est une série qatarie dont la première partie a été diffusée en 2020. La deuxième l’a été en 2021 sous le titre Flashat 2021, et la troisième en 2022 sous le titre Flashat 2022.",
+   "src_lang": "ar",
+   "src_url": "https://ar.wikipedia.org/wiki/%D9%81%D9%84%D8%A7%D8%B4%D8%A7%D8%AA_(%D9%85%D8%B3%D9%84%D8%B3%D9%84)",
+   "src_kind": "wikipedia",
+   "src_text": "فلاشات، مسلسل قطري، عرض الجزء الأول في 2020. عرض الجزء الثاني في 2021 باسم فلاشات 2021، وعرض الجزء الثالث في 2022 باسم فلاشات 2022."
+  },
+  "series:TG": {
+   "fr": "Ahoé est une web-série togolaise créée par Angela Aquereburu Rabatel et Madie Foltek, réalisée par Julio Teko, produite par Yobo Studios et Vegon. Disponible d’abord gratuitement sur YouTube depuis le 1er décembre 2023, puis diffusée sur la Télévision togolaise (TVT) depuis juin 2024, elle a rencontré un fort succès populaire, avec plus de 6 millions de vues en octobre. C’est l’une des premières web-séries communautaires entièrement togolaises à atteindre une telle visibilité. En août 2025, les créatrices ont annoncé la fin prématurée de la série.",
+   "src_lang": "fr",
+   "src_url": "https://fr.wikipedia.org/wiki/Aho%C3%A9",
+   "src_kind": "wikipedia",
+   "src_text": "Ahoé est une web-série togolaise créée par Angela Aquereburu Rabatel et Madie Foltek, réalisée par Julio Teko. Produite par Yobo Studios et Vegon, Ahoé est initialement disponible gratuitement sur YouTube depuis le 1er décembre 2023 puis diffusée sur la Télévision nationale Togolaise (TVT) depuis juin 2024. Elle a rencontré un fort succès populaire, cumulant plus de 6 millions de vue en octobre. Il s'agit de l’une des premières web-séries communautaires entièrement togolaises à obtenir une telle visibilité et portée. Une deuxième saison était en projet, avec écriture et tournage prévus pour début 2025, toujours sous la même dynamique créative, thématique et linguistique. Cependant, en août 2025, les créatrices ont annoncé la fin prématurée de la série, sans poursuite prévue."
+  },
+  "book:NE": {
+   "fr": "Sarraounia, paru en 1980, est le roman le plus célèbre d’Abdoulaye Mamani, écrivain, poète, dramaturge et homme politique nigérien. Il reprend l’histoire d’une cheffe tribale qui s’était opposée à l’avancée de la mission Voulet-Chanoine, et dont il fait une héroïne de la lutte contre la colonisation.",
+   "src_lang": "fr",
+   "src_url": "https://fr.wikipedia.org/wiki/Abdoulaye_Mamani",
+   "src_kind": "wikipedia",
+   "src_text": "Abdoulaye Mamani est un écrivain, poète, dramaturge et homme politique nigérien. Il est né en 1932 à Zinder et mort le 3 juin 1993. Son roman le plus célèbre est Sarraounia, paru en 1980, qui reprend l'histoire d'une cheffe tribale qui s'était opposée à l'avancée de la mission Voulet-Chanoine, et dont il fait une héroïne de la lutte contre la colonisation."
+  }
+ },
+ "non_trouves": {
+  "book:AD": "Wikipédia (ca, es) ne décrit que l’auteur, pas Blau de Prússia",
+  "series:AM": "aucun article ni fiche trouvés",
+  "series:BJ": "aucun article ni fiche trouvés",
+  "book:BF": "aucun article ni sitelink trouvés",
+  "book:KM": "l’article de l’auteur ne décrit pas Mon Étincelle",
+  "book:KP": "aucune source trouvée dans la recherche ko",
+  "series:CR": "aucun article trouvé",
+  "series:CI": "aucun article sur cette série (Ma famille est une autre série)",
+  "series:ET": "aucun article trouvé (recherche am sans résultat)",
+  "series:GM": "aucune source trouvée",
+  "book:GH": "l’article de l’autrice cite la pièce sans la décrire",
+  "series:GH": "aucun article sur la série",
+  "book:KE": "l’article sw ne décrit que l’auteur",
+  "series:KG": "aucun article trouvé",
+  "book:XK": "l’article de l’auteur ne décrit pas le roman",
+  "book:LV": "l’article lv porte sur le recueil Ziemas pasakas et sur un film, pas sur ce conte",
+  "series:LR": "aucune source trouvée",
+  "book:MW": "l’article de l’auteur ne décrit pas le poème",
+  "series:MT": "aucun article trouvé (recherche mt renvoie du football)",
+  "film:MA": "aucune source trouvée (film de 2026, sans fiche)",
+  "series:MA": "aucun article trouvé",
+  "book:MR": "l’article de l’auteur ne décrit pas Barzakh",
+  "book:NA": "l’article de l’autrice cite le roman sans le décrire",
+  "series:NP": "fiche TMDB 7832 sans aucun synopsis traduit, pas d’article",
+  "book:PG": "aucun article sur le roman",
+  "series:PY": "aucun article trouvé",
+  "book:WS": "l’article de l’autrice ne décrit pas le roman",
+  "film:ST": "aucun article trouvé",
+  "book:SC": "l’article de l’auteur ne décrit pas l’œuvre",
+  "book:TO": "l’article de l’auteur cite la pièce sans la décrire",
+  "series:TT": "aucun article sur la série",
+  "book:TM": "l’article tk sur le poète ne décrit pas le poème",
+  "series:ZW": "aucun article sur la série"
+ }
+}

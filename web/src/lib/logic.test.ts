@@ -328,6 +328,9 @@ describe("pickOverview", () => {
     expect(pickOverview("Bonjour", "Hello", "fr", "Autre")).toEqual({ text: "Bonjour", lang: "fr", fallback: false, translated: false });
     expect(pickOverview("", "Hello", "en", "Bonjour (traduit)")).toEqual({ text: "Hello", lang: "en", fallback: false, translated: false });
   });
+  it("en anglais, sans texte anglais ni français, montre la traduction française en repli", () => {
+    expect(pickOverview("", "", "en", "Bonjour (traduit)")).toEqual({ text: "Bonjour (traduit)", lang: "fr", fallback: true, translated: true });
+  });
   it("ne donne rien si les deux manquent", () => {
     expect(pickOverview("", "", "fr")).toEqual({ text: "", lang: "fr", fallback: false, translated: false });
     expect(pickOverview(undefined, undefined, "en").text).toBe("");

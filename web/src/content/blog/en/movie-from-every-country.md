@@ -82,7 +82,7 @@ Their numbers are inflated by tickets bought in bulk by a church, and the press 
 
 Same question, same reliability scale, with criteria suited to each type. The site has 178 books and 126 series.
 
-For books, 31 are level A (sales in the country, a national reading survey, or a school curriculum classic named by a source), 69 are B and 78 are C. In France it is *The Little Prince*, over 12 million copies sold in the country according to Wikipedia. In Korea it is Han Kang's *Human Acts*, first of all books sold at Yes24 over ten years.
+For books, 31 are level A (sales in the country, a national reading survey, or a school curriculum classic named by a source), 69 are B, 77 are C and 1 is D. In France it is *The Little Prince*, over 12 million copies sold in the country according to Wikipedia. In Korea it is Han Kang's *Human Acts*, first of all books sold at Yes24 over ten years.
 
 For series, 41 are level A (audience measured in the country, or an explicit source), 64 are B and 21 are C. France's pick is *Dolmen* (2005, 12,879,360 viewers for the last episode per Médiamétrie). Korea's is *그대 그리고 나*, 66.9% of households in 1998. Twenty-one countries have no book and 73 have no series, mostly microstates. The site prefers a gap to an invention.
 

@@ -79,19 +79,33 @@ YT_PATH = ROOT / "data" / "trailers_youtube.json"
 YT_TRAILERS = json.loads(YT_PATH.read_text()) if YT_PATH.exists() else {}
 
 
-def translated_fr(key, overview_fr, overview_en):
-    """Traduction française de l'anglais, seulement si le résumé anglais n'a pas changé."""
+def translation(key, overview_fr, overview_en):
+    """Traduction française d'un résumé : (texte, langue source, URL source) ou None.
+
+    Traduction de l'anglais : seulement si le résumé anglais n'a pas changé.
+    Traduction d'une autre langue : seulement si l'œuvre n'a ni résumé français ni anglais."""
     t = TRANSLATED.get(key)
-    if overview_fr or not overview_en or not isinstance(t, dict) or t.get("en") != overview_en:
-        return ""
-    return t.get("fr", "")
+    if overview_fr or not isinstance(t, dict) or not t.get("fr"):
+        return None
+    if "en" in t:
+        return (t["fr"], "en", "") if overview_en and t["en"] == overview_en else None
+    return None if overview_en else (t["fr"], t.get("src_lang", ""), t.get("src_url", ""))
+
+
+def tr_fields(key, overview_fr, overview_en):
+    tr = translation(key, overview_fr, overview_en)
+    if not tr:
+        return {}
+    out = {"overview_fr_tr": tr[0]}
+    if tr[1] != "en":
+        out.update(overview_tr_lang=tr[1], overview_tr_src=tr[2])
+    return out
 
 
 def with_translation(work, key):
     if not work:
         return work
-    tr = translated_fr(key, work.get("overview_fr"), work.get("overview_en"))
-    return {**work, "overview_fr_tr": tr} if tr else work
+    return {**work, **tr_fields(key, work.get("overview_fr"), work.get("overview_en"))}
 
 
 def youtube_trailer(iso, title):
@@ -122,12 +136,12 @@ for r in rows:
         "video": video_text(r.get("video")), "note_fr": note_fr(r.get("note"), r.get("iso2", "")),
         "decade": decade(r.get("annee")),
         "ratings": {k: ratings_row.get(k) for k in ("imdb", "tmdb", "rt")},
-        "overview_fr_tr": translated_fr(f"film:{r['iso2']}", r.get("overview_fr"), r.get("overview_en")),
         "trailer": (ratings_row.get("trailer") or {}).get("key", "")
                    or youtube_trailer(r["iso2"], r.get("titre_original") or ""),
         "book": with_translation((BOOKS_SERIES.get(r["iso2"]) or {}).get("book"), f"book:{r['iso2']}"),
         "series": with_translation((BOOKS_SERIES.get(r["iso2"]) or {}).get("series"), f"series:{r['iso2']}"),
         "lb_best": LB_BEST.get(r["iso2"]),
+        **tr_fields(f"film:{r['iso2']}", r.get("overview_fr"), r.get("overview_en")),
     })
 
 out = {"updated": date.today().isoformat(), "name_to_iso": NAME_TO_ISO, "films": films}

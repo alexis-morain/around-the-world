@@ -600,5 +600,8 @@
  },
  "PG": {
   "book_level": "B"
+ },
+ "GD": {
+  "book_level": "D"
  }
 }

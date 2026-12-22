@@ -246,6 +246,7 @@ export function pickOverview(fr: string | undefined, en: string | undefined, lan
   if (lang === "fr" && frTr) return { text: frTr, lang, fallback: false, translated: true };
   const other: Lang = lang === "fr" ? "en" : "fr";
   const text = (other === "fr" ? fr : en) || "";
+  if (!text && other === "fr" && frTr) return { text: frTr, lang: "fr", fallback: true, translated: true };
   return { text, lang: text ? other : lang, fallback: !!text, translated: false };
 }
 

@@ -471,5 +471,22 @@
    "source_url": "",
    "note": "Candidat : Black Stone (1983), premier recueil de Grace Mera Molisa, poète ni-vanuataise (Q3113009), décrite par The Australian comme « a vanguard for Melanesian culture ». Aucune source ne le donne comme le plus lu ; pas de QID du recueil ; pas de traduction française."
   }
+ },
+ {
+  "iso2": "GD",
+  "book": {
+   "level": "A",
+   "weak": true,
+   "title_original": "Angel",
+   "title_fr": null,
+   "title_en": "Angel",
+   "author": "Merle Collins",
+   "year": 1987,
+   "language": "en",
+   "metric": "canon",
+   "value": "premier roman de Merle Collins, écrivaine grenadine : la vie de Grenadiens pendant la lutte pour l'indépendance, autour d'une jeune femme prise dans les bouleversements politiques",
+   "source_url": "https://en.wikipedia.org/wiki/Merle_Collins",
+   "note": "Arbitrage du 22/12 : remplace The Cole Protocol (Tobias Buckell, roman dérivé du jeu vidéo Halo), choix automatique sur 3 articles Wikipédia. Aucune source ne mesure la lecture à la Grenade : choix manuel, niveau D."
+  }
  }
 ]

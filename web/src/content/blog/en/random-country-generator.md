@@ -69,7 +69,7 @@ In practice you will land on a small country more often than on a giant, since t
 
 About six countries in ten have all three works, and the level varies a lot between types of work. Of 197 films, 82 are level A, 23 level B, 63 level C and 29 level D, a little over four in ten at A.
 
-For books, 31 of the 178 picked are A, 69 are B and 78 are C. For series, 41 of the 126 picked are A, 64 are B and 21 are C. So the draw lands more often on a solid film than on a solid book, and some countries have no book or no series. When the trio is incomplete, the page says "No series picked for this country" instead of inventing one. That is why the stamps matter: an A, A, A evening is possible, but it is not guaranteed.
+For books, 31 of the 178 picked are A, 69 are B, 77 are C and 1 is D. For series, 41 of the 126 picked are A, 64 are B and 21 are C. So the draw lands more often on a solid film than on a solid book, and some countries have no book or no series. When the trio is incomplete, the page says "No series picked for this country" instead of inventing one. That is why the stamps matter: an A, A, A evening is possible, but it is not guaranteed.
 
 ## What if you would rather choose than draw?
 

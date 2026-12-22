@@ -110,7 +110,10 @@
   "file": "/covers/Q5775984.jpg",
   "credit": "https://openlibrary.org/works/OL24689517W"
  },
- "Q579507": null,
+ "Q579507": {
+  "file": "/covers/Q579507.jpg",
+  "credit": "https://openlibrary.org/works/OL580014W"
+ },
  "Q3227639": {
   "file": "/covers/Q3227639.jpg",
   "credit": "https://openlibrary.org/works/OL954747W"
@@ -222,7 +225,10 @@
   "credit": "https://openlibrary.org/works/OL18196861W"
  },
  "Q8279": null,
- "Q205882": null,
+ "Q205882": {
+  "file": "/covers/Q205882.jpg",
+  "credit": "https://openlibrary.org/works/OL29648135W"
+ },
  "Q40185": {
   "file": "/covers/Q40185.jpg",
   "credit": "https://openlibrary.org/works/OL93082W"
@@ -326,7 +332,10 @@
   "file": "/covers/Q65173665.jpg",
   "credit": "https://openlibrary.org/works/OL19661009W"
  },
- "Q97655720": null,
+ "Q97655720": {
+  "file": "/covers/Q97655720.jpg",
+  "credit": "https://openlibrary.org/works/OL24388297W"
+ },
  "Q129730514": {
   "file": "/covers/Q129730514.jpg",
   "credit": "https://openlibrary.org/works/OL2242095W"
@@ -373,7 +382,10 @@
   "file": "/covers/Q4120154.jpg",
   "credit": "https://openlibrary.org/works/OL7989967W"
  },
- "Q137459255": null,
+ "Q137459255": {
+  "file": "/covers/Q137459255.jpg",
+  "credit": "https://openlibrary.org/works/OL91735W"
+ },
  "Q921128": {
   "file": "/covers/Q921128.jpg",
   "credit": "https://openlibrary.org/works/OL8114692W"
@@ -553,12 +565,18 @@
   "file": "/covers/Q212340.jpg",
   "credit": "https://openlibrary.org/works/OL3140822W"
  },
- "Q55607665": null,
+ "Q55607665": {
+  "file": "/covers/Q55607665.jpg",
+  "credit": "https://openlibrary.org/works/OL2412107W"
+ },
  "Q744859": {
   "file": "/covers/Q744859.jpg",
   "credit": "https://openlibrary.org/works/OL770671W"
  },
- "Q938975": null,
+ "Q938975": {
+  "file": "/covers/Q938975.jpg",
+  "credit": "https://openlibrary.org/works/OL17309071W"
+ },
  "Q2857818": null,
  "Q1758876": {
   "file": "/covers/Q1758876.jpg",
@@ -600,5 +618,13 @@
  "Q139373124": {
   "file": "/covers/Q139373124.jpg",
   "credit": "https://openlibrary.org/works/OL6378548W"
+ },
+ "Q139973163": {
+  "file": "/covers/Q139973163.jpg",
+  "credit": "https://openlibrary.org/works/OL4542632W"
+ },
+ "Q141609021": {
+  "file": "/covers/Q141609021.jpg",
+  "credit": "https://openlibrary.org/works/OL9361422W"
  }
 }

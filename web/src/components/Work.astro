@@ -50,11 +50,14 @@ const links: [string, string][] = kind === "film"
 
 const providers = Object.entries(f.providers_fr || {}).filter(([, l]) => l.length);
 const storyIn = kind === "film" ? pickOverview(f.overview_fr, f.overview_en, lang, f.overview_fr_tr) : pickOverview(w?.overview_fr, w?.overview_en, lang, w?.overview_fr_tr);
-// un extrait traduit vient de l'article anglais : le lien de crédit pointe dessus
+// un extrait traduit vient de l'article anglais, ou d'une page dans une autre langue (trSrc) : le crédit pointe dessus
+const tr = kind === "film" ? f : w;
+const trLang = storyIn.translated ? tr?.overview_tr_lang || "en" : "";
+const trSrc = storyIn.translated ? tr?.overview_tr_src || "" : "";
 const srcLang = storyIn.translated ? "en" : storyIn.lang;
 const story = storyIn.text;
 // l'extrait de livre vient de Wikipédia : crédit et lien vers l'article de la langue du texte
-const excerptUrl = book ? (srcLang === "fr" ? book.wiki_fr : book.wiki_en) || (book.qid ? wikiUrl(book.qid, srcLang) : "") : "";
+const excerptUrl = book ? trSrc || (srcLang === "fr" ? book.wiki_fr : book.wiki_en) || (book.qid ? wikiUrl(book.qid, srcLang) : "") : "";
 const alts = kind === "film" ? ([
   f.tmdb_top && f.level !== "B" && f.level !== "D" && [L.tmdbTop, f.tmdb_top],
   f.fatw && f.level !== "C" && [L.fatw, f.fatw],
@@ -89,7 +92,9 @@ const lbTitle = lb ? (lang === "fr" ? lb.fr : lb.en) || lb.orig : "";
           <Hs class="work-sub">{L.story}</Hs>
           <p class="work-ov" lang={storyIn.lang}>{story}</p>
           {storyIn.fallback && <p class="work-ov-note">{L.storyFallback}</p>}
-          {storyIn.translated && <p class="work-ov-note">{L.storyTranslated}</p>}
+          {storyIn.translated && !storyIn.fallback && trLang === "en" && <p class="work-ov-note">{L.storyTranslated}</p>}
+          {storyIn.translated && trLang !== "en" && trLang !== "fr" && <p class="work-ov-note">{L.storyTranslatedFrom(langName(trLang, lang))}{trSrc && kind !== "book" && <> (<a href={trSrc} target="_blank" rel="noopener">{L.storySource}</a>)</>}.</p>}
+          {storyIn.translated && trLang === "fr" && trSrc && kind !== "book" && <p class="work-ov-note"><a href={trSrc} target="_blank" rel="noopener">{L.excerptWiki}</a></p>}
           {kind === "book" && <p class="work-ov-note">{excerptUrl ? <a href={excerptUrl} target="_blank" rel="noopener">{L.excerptWiki}</a> : L.excerptWiki}</p>}
         </section>
       )}
