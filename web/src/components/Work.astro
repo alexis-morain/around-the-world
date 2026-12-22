@@ -8,7 +8,7 @@ import Visa from "./Visa.astro";
 import Icon from "./Icon.astro";
 import { imgHtml, esc } from "../lib/cards";
 import { LANG_FIX, bookAuthor, cardData, fmtValue, langName, metaLine, type Film } from "../lib/films";
-import { byAuthor, pickOverview, wikiUrl, workLinks, workTitle, type Kind, type Lang } from "../lib/logic";
+import { byAuthor, coverCredit, pickOverview, storyCredits, wikiUrl, workLinks, workTitle, type Kind, type Lang } from "../lib/logic";
 import { figureText, href, t } from "../lib/i18n";
 
 interface Props { film: Film; kind: Kind; lang: Lang; level: 1 | 2 }
@@ -54,10 +54,12 @@ const storyIn = kind === "film" ? pickOverview(f.overview_fr, f.overview_en, lan
 const tr = kind === "film" ? f : w;
 const trLang = storyIn.translated ? tr?.overview_tr_lang || "en" : "";
 const trSrc = storyIn.translated ? tr?.overview_tr_src || "" : "";
+const trKind = storyIn.translated ? tr?.overview_tr_kind || "" : "";
 const srcLang = storyIn.translated ? "en" : storyIn.lang;
 const story = storyIn.text;
 // l'extrait de livre vient de Wikipédia : crédit et lien vers l'article de la langue du texte
 const excerptUrl = book ? trSrc || (srcLang === "fr" ? book.wiki_fr : book.wiki_en) || (book.qid ? wikiUrl(book.qid, srcLang) : "") : "";
+const credits = storyCredits({ kind, fallback: storyIn.fallback, translated: storyIn.translated, trLang, trKind, trSrc, excerptUrl });
 const alts = kind === "film" ? ([
   f.tmdb_top && f.level !== "B" && f.level !== "D" && [L.tmdbTop, f.tmdb_top],
   f.fatw && f.level !== "C" && [L.fatw, f.fatw],
@@ -65,7 +67,7 @@ const alts = kind === "film" ? ([
 ].filter(Boolean) as [string, string][]) : [];
 const linkify = (s: string) => esc(s).replace(/(https?:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
 const note = kind === "film" ? f.note_fr : w?.research_note || "";
-const cover = kind === "book" && book?.cover ? book.cover_credit : "";
+const cover = kind === "book" && book?.cover ? coverCredit(book.cover_credit, book.cover_note) : null;
 // en regard du plus vu : le mieux noté du pays sur Letterboxd, s'il est différent
 const lb = kind === "film" ? f.lb_best : null;
 const colon = lang === "fr" ? " : " : ": ";
@@ -76,7 +78,10 @@ const lbTitle = lb ? (lang === "fr" ? lb.fr : lb.en) || lb.orig : "";
     <div class="work-art">
       <span class="card-img" set:html={imgHtml(d, lang, { label: true, eager: kind === "film" })} />
       {kind === "film" && f.poster_credit && <p class="credit">{L.posterBy} <a href={f.poster_credit} target="_blank" rel="noopener">Films Around the World</a></p>}
-      {cover && <p class="credit">{L.coverBy} {cover.startsWith("http") ? <a href={cover} target="_blank" rel="noopener">{L.linkOpenLibrary}</a> : L.linkOpenLibrary}</p>}
+      {cover && (() => {
+        const label = cover.source === "commons" ? L.linkCommons : L.linkOpenLibrary;
+        return <p class="credit">{cover.source === "commons" ? L.imageBy : L.coverBy} {cover.url ? <a href={cover.url} target="_blank" rel="noopener">{label}</a> : label}{cover.note && ` (${cover.note})`}</p>;
+      })()}
     </div>
     <div class="work-main">
       <div class="work-head">
@@ -91,11 +96,15 @@ const lbTitle = lb ? (lang === "fr" ? lb.fr : lb.en) || lb.orig : "";
         <section class="work-part work-story">
           <Hs class="work-sub">{L.story}</Hs>
           <p class="work-ov" lang={storyIn.lang}>{story}</p>
-          {storyIn.fallback && <p class="work-ov-note">{L.storyFallback}</p>}
-          {storyIn.translated && !storyIn.fallback && trLang === "en" && <p class="work-ov-note">{L.storyTranslated}</p>}
-          {storyIn.translated && trLang !== "en" && trLang !== "fr" && <p class="work-ov-note">{L.storyTranslatedFrom(langName(trLang, lang))}{trSrc && kind !== "book" && <> (<a href={trSrc} target="_blank" rel="noopener">{L.storySource}</a>)</>}.</p>}
-          {storyIn.translated && trLang === "fr" && trSrc && kind !== "book" && <p class="work-ov-note"><a href={trSrc} target="_blank" rel="noopener">{L.excerptWiki}</a></p>}
-          {kind === "book" && <p class="work-ov-note">{excerptUrl ? <a href={excerptUrl} target="_blank" rel="noopener">{L.excerptWiki}</a> : L.excerptWiki}</p>}
+          {credits.map((c) => (
+            <p class="work-ov-note">
+              {c.type === "fallback" && L.storyFallback}
+              {c.type === "translatedEn" && (c.url ? <>{L.storyTranslated.replace(/\.$/, "")} (<a href={c.url} target="_blank" rel="noopener">{L.storySource}</a>).</> : L.storyTranslated)}
+              {c.type === "translatedFrom" && <>{L.storyTranslatedFrom(langName(c.lang || "", lang))}{c.url && <> (<a href={c.url} target="_blank" rel="noopener">{L.storySource}</a>)</>}.</>}
+              {c.type === "basedOn" && <>{L.storyBasedOn} <a href={c.url} target="_blank" rel="noopener">{L.storyBasedOnLink}</a>.</>}
+              {c.type === "wiki" && (c.url ? <a href={c.url} target="_blank" rel="noopener">{L.excerptWiki}</a> : L.excerptWiki)}
+            </p>
+          ))}
         </section>
       )}
 

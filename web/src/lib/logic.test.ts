@@ -115,7 +115,7 @@ describe("titleLen", () => {
   it("compte les caractères, pas les octets", () => expect(titleLen("劇場版「鬼滅の刃」無限列車編")).toBe("s"));
 });
 
-import { workTitle, wikiUrl, isThin, SORTS, workKey, loadTracking, mapState, completedCountries, countrySlug, legacySlug, yearOf, coverSeed, workLinks, nameLen, pickOverview, type Kind } from "./logic";
+import { workTitle, wikiUrl, isThin, SORTS, workKey, loadTracking, mapState, completedCountries, countrySlug, legacySlug, yearOf, coverSeed, workLinks, nameLen, pickOverview, storyCredits, coverCredit, type Kind } from "./logic";
 
 describe("workTitle", () => {
   const w = { orig: "Cien años de soledad", fr: "Cent ans de solitude", en: "One Hundred Years of Solitude" };
@@ -334,6 +334,48 @@ describe("pickOverview", () => {
   it("ne donne rien si les deux manquent", () => {
     expect(pickOverview("", "", "fr")).toEqual({ text: "", lang: "fr", fallback: false, translated: false });
     expect(pickOverview(undefined, undefined, "en").text).toBe("");
+  });
+});
+
+describe("coverCredit", () => {
+  it("Open Library par défaut, avec ou sans lien", () => {
+    expect(coverCredit("https://openlibrary.org/works/OL1W")).toEqual({ source: "openlibrary", url: "https://openlibrary.org/works/OL1W", note: "" });
+    expect(coverCredit("")).toEqual({ source: "openlibrary", url: "", note: "" });
+  });
+  it("Wikimedia Commons : lien vers la page du fichier, auteur et licence", () => {
+    expect(coverCredit("https://commons.wikimedia.org/wiki/File:X.jpg", "Rimantas Lazdynas, CC BY-SA 3.0"))
+      .toEqual({ source: "commons", url: "https://commons.wikimedia.org/wiki/File:X.jpg", note: "Rimantas Lazdynas, CC BY-SA 3.0" });
+  });
+});
+
+describe("storyCredits", () => {
+  const base = { kind: "film" as Kind, fallback: false, translated: true, trLang: "en", trKind: "", trSrc: "", excerptUrl: "" };
+  it("traduction de l'anglais : une seule mention, avec lien si la source est connue", () => {
+    expect(storyCredits(base)).toEqual([{ type: "translatedEn", url: "" }]);
+    expect(storyCredits({ ...base, kind: "series", trSrc: "https://en.wikipedia.org/wiki/Betoch" })).toEqual([{ type: "translatedEn", url: "https://en.wikipedia.org/wiki/Betoch" }]);
+    expect(storyCredits({ ...base, kind: "book", trSrc: "https://w", excerptUrl: "https://w" })).toEqual([{ type: "translatedEn", url: "" }, { type: "wiki", url: "https://w" }]);
+  });
+  it("traduction d'une autre langue : langue et lien, sauf pour un livre", () => {
+    expect(storyCredits({ ...base, trLang: "es", trSrc: "https://x" })).toEqual([{ type: "translatedFrom", lang: "es", url: "https://x" }]);
+    expect(storyCredits({ ...base, kind: "book", trLang: "es", trSrc: "https://x", excerptUrl: "https://x" }))
+      .toEqual([{ type: "translatedFrom", lang: "es", url: "" }, { type: "wiki", url: "https://x" }]);
+  });
+  it("texte rédigé d'après une source (presse, éditeur) : crédit vers la source, jamais « Wikipédia »", () => {
+    expect(storyCredits({ ...base, kind: "book", trLang: "fr", trKind: "redige", trSrc: "https://presse", excerptUrl: "https://presse" }))
+      .toEqual([{ type: "basedOn", url: "https://presse" }]);
+    expect(storyCredits({ ...base, kind: "series", trLang: "en", trKind: "redige", trSrc: "https://deadline" }))
+      .toEqual([{ type: "basedOn", url: "https://deadline" }]);
+  });
+  it("repli de la fiche anglaise sur la traduction française rédigée : mention du repli et source", () => {
+    expect(storyCredits({ ...base, fallback: true, trLang: "en", trKind: "redige", trSrc: "https://s" }))
+      .toEqual([{ type: "fallback" }, { type: "basedOn", url: "https://s" }]);
+  });
+  it("texte français venu de Wikipédia : extrait crédité", () => {
+    expect(storyCredits({ ...base, trLang: "fr", trSrc: "https://fr.wikipedia.org/x" })).toEqual([{ type: "wiki", url: "https://fr.wikipedia.org/x" }]);
+  });
+  it("résumé d'origine : rien pour un film, l'extrait Wikipédia pour un livre", () => {
+    expect(storyCredits({ ...base, translated: false, trLang: "" })).toEqual([]);
+    expect(storyCredits({ ...base, kind: "book", translated: false, trLang: "", excerptUrl: "https://w" })).toEqual([{ type: "wiki", url: "https://w" }]);
   });
 });
 

@@ -250,6 +250,28 @@ export function pickOverview(fr: string | undefined, en: string | undefined, lan
   return { text, lang: text ? other : lang, fallback: !!text, translated: false };
 }
 
+/** Crédit de l'image d'un livre : Open Library (couverture) ou Wikimedia Commons
+ *  (manuscrit ou page de titre, avec auteur et licence dans `note`). */
+export interface CoverCredit { source: "openlibrary" | "commons"; url: string; note: string }
+export function coverCredit(credit: string, note = ""): CoverCredit {
+  const url = credit.startsWith("http") ? credit : "";
+  return { source: url.includes("commons.wikimedia.org") ? "commons" : "openlibrary", url, note: url.includes("commons.wikimedia.org") ? note : "" };
+}
+
+/** Mentions sous le résumé. `trKind` = "redige" : texte écrit par le site d'après une page de presse
+ *  ou d'éditeur (`trSrc`), crédité vers cette page et jamais comme extrait de Wikipédia. */
+export interface StoryCredit { type: "fallback" | "translatedEn" | "translatedFrom" | "wiki" | "basedOn"; lang?: string; url?: string }
+export function storyCredits(o: { kind: Kind; fallback: boolean; translated: boolean; trLang: string; trKind: string; trSrc: string; excerptUrl: string }): StoryCredit[] {
+  const out: StoryCredit[] = [];
+  if (o.fallback) out.push({ type: "fallback" });
+  if (o.translated && o.trKind === "redige") return [...out, { type: "basedOn", url: o.trSrc }];
+  if (o.translated && !o.fallback && o.trLang === "en") out.push({ type: "translatedEn", url: o.kind === "book" ? "" : o.trSrc });
+  if (o.translated && o.trLang && o.trLang !== "en" && o.trLang !== "fr") out.push({ type: "translatedFrom", lang: o.trLang, url: o.kind === "book" ? "" : o.trSrc });
+  if (o.kind === "book") out.push({ type: "wiki", url: o.excerptUrl });
+  else if (o.translated && o.trLang === "fr" && o.trSrc) out.push({ type: "wiki", url: o.trSrc });
+  return out;
+}
+
 export type Box = [number, number, number, number];
 const union = (bs: Box[]): Box => bs.reduce((u, b) => [Math.min(u[0], b[0]), Math.min(u[1], b[1]), Math.max(u[2], b[2]), Math.max(u[3], b[3])]);
 const surf = (bs: Box[]) => bs.reduce((s, b) => s + (b[2] - b[0]) * (b[3] - b[1]), 0);

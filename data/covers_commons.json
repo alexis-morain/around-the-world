@@ -1,0 +1,10 @@
+{
+ "_doc": "Images Wikimedia Commons choisies à la main pour des livres sans couverture Open Library (22/12/2026) : image P18 de l'œuvre sur Wikidata, gardée seulement si elle montre le texte lui-même (manuscrit, page de titre) et si la licence est libre. Écartées : BA (photo du pont de Višegrad), AZ (affiche d'une mise en scène), CV (couverture de la revue Claridade), ME (illustration moderne), JP (bandeau d'une édition encore protégée). Lu par `book_covers.py --commons`.",
+ "Q204208": {"iso": "GE", "file": "RustaveliManuscript.jpg", "author": "", "license": "domaine public"},
+ "Q517225": {"iso": "MT", "file": "Peter Caxaro - Cantilena.jpg", "author": "", "license": "domaine public"},
+ "Q2658157": {"iso": "UA", "file": "1840 - Kobzar - page 3 - page 1 (Title) -.jpg", "author": "", "license": "CC BY-SA 4.0"},
+ "Q5688116": {"iso": "AF", "file": "Hadiqat al Haqiqa de Hakim Sanai, Manuscrito persa de 1894.jpg", "author": "", "license": "domaine public"},
+ "Q7762870": {"iso": "LT", "file": "First page of the Donelaitis' Metai manuscript.jpg", "author": "Rimantas Lazdynas", "license": "CC BY-SA 3.0"},
+ "Q53265697": {"iso": "SI", "file": "Zdravica-št4-rokopis1.jpg", "author": "", "license": "domaine public"},
+ "Q61359161": {"iso": "LU", "file": "E' Schrek op de Lezeburger Parnassus vum A. Meyer. Lezeburg bei J. Lamort ob der Place-D'Aarem, 1829.jpg", "author": "", "license": "domaine public"}
+}

@@ -4,7 +4,11 @@
   "credit": "https://openlibrary.org/works/OL34780544W"
  },
  "Q12218217": null,
- "Q5688116": null,
+ "Q5688116": {
+  "file": "/covers/Q5688116.jpg",
+  "credit": "https://commons.wikimedia.org/wiki/File:Hadiqat_al_Haqiqa_de_Hakim_Sanai,_Manuscrito_persa_de_1894.jpg",
+  "note": "domaine public"
+ },
  "Q7882447": {
   "file": "/covers/Q7882447.jpg",
   "credit": "https://openlibrary.org/works/OL5850883W"
@@ -170,7 +174,11 @@
   "file": "/covers/Q1770619.jpg",
   "credit": "https://openlibrary.org/works/OL5825653W"
  },
- "Q204208": null,
+ "Q204208": {
+  "file": "/covers/Q204208.jpg",
+  "credit": "https://commons.wikimedia.org/wiki/File:RustaveliManuscript.jpg",
+  "note": "domaine public"
+ },
  "Q30600501": {
   "file": "/covers/Q30600501.jpg",
   "credit": "https://openlibrary.org/works/OL17795349W"
@@ -276,8 +284,16 @@
   "file": "/covers/Q1120822.jpg",
   "credit": "https://openlibrary.org/works/OL4386869W"
  },
- "Q7762870": null,
- "Q61359161": null,
+ "Q7762870": {
+  "file": "/covers/Q7762870.jpg",
+  "credit": "https://commons.wikimedia.org/wiki/File:First_page_of_the_Donelaitis%27_Metai_manuscript.jpg",
+  "note": "Rimantas Lazdynas, CC BY-SA 3.0"
+ },
+ "Q61359161": {
+  "file": "/covers/Q61359161.jpg",
+  "credit": "https://commons.wikimedia.org/wiki/File:E%27_Schrek_op_de_Lezeburger_Parnassus_vum_A._Meyer._Lezeburg_bei_J._Lamort_ob_der_Place-D%27Aarem,_1829.jpg",
+  "note": "domaine public"
+ },
  "Q77030707": {
   "file": "/covers/Q77030707.jpg",
   "credit": "https://openlibrary.org/works/OL22300603W"
@@ -302,7 +318,11 @@
   "credit": "https://openlibrary.org/works/OL34944402W"
  },
  "Q5580905": null,
- "Q517225": null,
+ "Q517225": {
+  "file": "/covers/Q517225.jpg",
+  "credit": "https://commons.wikimedia.org/wiki/File:Peter_Caxaro_-_Cantilena.jpg",
+  "note": "domaine public"
+ },
  "Q3225981": {
   "file": "/covers/Q3225981.jpg",
   "credit": "https://openlibrary.org/works/OL1728017W"
@@ -398,7 +418,11 @@
   "file": "/covers/Q21427286.jpg",
   "credit": "https://openlibrary.org/works/OL17924837W"
  },
- "Q53265697": null,
+ "Q53265697": {
+  "file": "/covers/Q53265697.jpg",
+  "credit": "https://commons.wikimedia.org/wiki/File:Zdravica-%C5%A1t4-rokopis1.jpg",
+  "note": "domaine public"
+ },
  "Q3850635": null,
  "Q109127304": {
   "file": "/covers/Q109127304.jpg",
@@ -449,7 +473,11 @@
   "file": "/covers/Q20875782.jpg",
   "credit": "https://openlibrary.org/works/OL3958403W"
  },
- "Q2658157": null,
+ "Q2658157": {
+  "file": "/covers/Q2658157.jpg",
+  "credit": "https://commons.wikimedia.org/wiki/File:1840_-_Kobzar_-_page_3_-_page_1_(Title)_-.jpg",
+  "note": "CC BY-SA 4.0"
+ },
  "Q1809068": null,
  "Q26505": {
   "file": "/covers/Q26505.jpg",

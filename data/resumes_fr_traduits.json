@@ -1,5 +1,5 @@
 {
- "_doc": "Résumés français traduits. Entrée avec `en` : traduction du résumé anglais (TMDB ou Wikipédia EN), appliquée si ce texte anglais n'a pas changé. Entrée avec `src_lang` : traduction (ou texte français) d'une page dans une autre langue, appliquée seulement si l'œuvre n'a ni résumé français ni anglais ; la fiche dit « Résumé traduit d'un texte en … » avec un lien vers `src_url`, ou « Source : Wikipédia » si le texte est déjà en français. 22/12/2026.",
+ "_doc": "Résumés français traduits. Entrée avec `en` : traduction du résumé anglais (TMDB ou Wikipédia EN), appliquée si ce texte anglais n'a pas changé. Entrée avec `src_lang` : traduction (ou texte français) d'une page dans une autre langue, appliquée seulement si l'œuvre n'a ni résumé français ni anglais ; la fiche dit « Résumé traduit d'un texte en … » avec un lien vers `src_url`, ou « Source : Wikipédia » si le texte est déjà en français. 22/12/2026. `src_kind` = « redige » : texte écrit par le site d’après une page de presse, d’éditeur ou de base de données (src_url) ; la fiche dit « Résumé rédigé par le site d’après cette source ».",
  "book:AE": {
   "en": "Shahenda is the first Emirati novel by the Emirati writer Rashid Abdullah Al Nuaimi.",
   "fr": "Shahenda est le premier roman émirati, écrit par l’écrivain émirati Rashid Abdullah Al Nuaimi."
@@ -1103,5 +1103,167 @@
   "src_url": "https://en.wikipedia.org/wiki/Merle_Collins",
   "src_kind": "wikipedia",
   "fr": "Angel suit des Grenadiens dans leur lutte pour l’indépendance, et plus précisément une jeune femme prise dans les bouleversements politiques que traverse alors la Grenade."
+ },
+ "book:AD": {
+  "src_lang": "ca",
+  "src_url": "https://www.casadellibro.com/libro-blau-de-prussia/9788499309996/2992392",
+  "src_kind": "redige",
+  "fr": "Andreu Boix, que l’on surnomme « Andreu le veuf », est officier de la police judiciaire andorrane. Il tente de surmonter la culpabilité qui le ronge depuis l’accident de voiture qui a coûté la vie à sa femme, trois ans plus tôt. Prix Carlemany 2006."
+ },
+ "series:BJ": {
+  "src_lang": "fr",
+  "src_url": "https://hirisproduction.com/serie-apparences-benin/",
+  "src_kind": "redige",
+  "fr": "Ouéfa Oni-Béka revient au Bénin et se retrouve à la tête de la Oni Corporation, un empire textile familial miné par les rivalités et les luttes de pouvoir. Face à une belle-mère pour qui seul l’héritier masculin doit diriger, à un meurtre qui bouleverse la famille et à des alliances fragiles, elle se bat pour garder son héritage et sa place."
+ },
+ "book:BF": {
+  "src_lang": "fr",
+  "src_url": "https://www.presenceafricaine.com/romans-litterature-africaine-caraibes/742-crepuscule-des-temps-anciens-9782708705760.html",
+  "src_kind": "redige",
+  "fr": "Plus chronique que roman, le livre retrace trois siècles d’histoire du Bwamu jusqu’aux débuts de la colonisation. Nazi Boni s’y met à l’écoute des hommes qu’il décrit."
+ },
+ "book:KM": {
+  "src_lang": "fr",
+  "src_url": "https://www.comoresinfos.net/lesprit-petillant-dali-zamir/",
+  "src_kind": "redige",
+  "fr": "Étincelle, la narratrice, est à bord d’un avion qui s’écrase. Elle rend hommage à ceux qu’elle laisse derrière elle, sa mère, son île natale et ses habitants hauts en couleur, dans une suite de récits enchâssés. C’est l’amour qui l’a lancée dans cette traversée de l’océan."
+ },
+ "book:KP": {
+  "src_lang": "ko",
+  "src_url": "https://www.joongang.co.kr/article/371095",
+  "src_kind": "redige",
+  "fr": "Hwang Jin-i naît à Songdo (Kaesong) dans une famille de l’aristocratie. Quand le secret de sa naissance est révélé, ses fiançailles sont rompues et elle choisit de devenir gisaeng, fréquentant les hommes des grandes familles. En parallèle se noue un amour tragique avec Nomi, un serviteur de la maison qui a partagé son enfance. Publié en Corée du Nord en 2002, le roman a reçu le prix Manhae en Corée du Sud."
+ },
+ "series:CR": {
+  "src_lang": "es",
+  "src_url": "https://es.wikipedia.org/wiki/La_pensi%C3%B3n",
+  "src_kind": "wikipedia",
+  "fr": "La pension est une maison d’hôtes tenue par doña Teresa Fernández dans un quartier de classe moyenne de la capitale. Autrefois cossue, la grande demeure menace de s’effondrer faute d’argent, et sa propriétaire se bat pour la garder debout. Doña Tere et ses locataires partagent leurs passions, leurs échecs, leurs succès, la télévision et les repas."
+ },
+ "series:ET": {
+  "src_lang": "en",
+  "src_url": "https://en.wikipedia.org/wiki/Betoch",
+  "src_kind": "wikipedia",
+  "fr": "Première sitcom de l’histoire de la télévision éthiopienne, diffusée le samedi sur EBC depuis 2013. Zeru, le père, mène toute la famille et tente de la sortir des problèmes d’argent et des crises ; sa femme Azalu, qui connaît le droit, traite leurs quatre enfants avec équité. Sous le ton comique, la série aborde parfois des sujets graves comme la corruption."
+ },
+ "book:GH": {
+  "src_lang": "en",
+  "src_url": "https://eyohetim.com/2023/11/an-analysis-summary-of-efua-t-sutherlands-the-marriage-of-anansewa/",
+  "src_kind": "redige",
+  "fr": "Ananse est trop pauvre pour payer l’école de sa fille, la belle Anansewa. Il fait faire des photos d’elle et la propose par lettre à quatre chefs riches, qui envoient chacun de l’argent en se croyant le seul prétendant. Quand tous annoncent leur venue pour demander sa main, Ananse fait passer sa fille pour morte, aidé de Christie, et reçoit les messagers venus présenter leurs condoléances et leurs cadeaux."
+ },
+ "series:GH": {
+  "src_lang": "en",
+  "src_url": "https://deadline.com/2023/02/african-streamer-showmax-ghanian-drama-series-the-billionaires-wife-1235266050/",
+  "src_kind": "redige",
+  "fr": "Adepa, 19 ans, venue des quartiers pauvres d’Ashaiman, épouse un vieux milliardaire pour changer de vie, et découvre qu’être la femme d’un milliardaire est l’épreuve la plus dure qu’elle ait connue. Dix épisodes produits pour Showmax, dans le monde des riches d’Accra."
+ },
+ "book:KE": {
+  "src_lang": "en",
+  "src_url": "https://literatureafrica.wordpress.com/2012/08/18/riwaya-ya-kidagaa-kimemwozea-na-ken-walibora/",
+  "src_kind": "redige",
+  "fr": "Imani et Amani quittent leur foyer pour chercher du travail à Sokomoko. En chemin, ils boivent l’eau de la rivière Kiberenge, que les habitants fuient parce qu’ils l’associent à la mort. À Sokomoko, ils travaillent pour deux frères : Nasaba Bora, qui accapare les terres des pauvres, et Majisifu, universitaire qui pille les manuscrits des autres. Les deux jeunes gens finissent par mener le peuple pour reprendre la terre."
+ },
+ "series:KG": {
+  "src_lang": "ky",
+  "src_url": "https://www.azattyk.org/a/tasma-serial-internet-koruuchu/31047857.html",
+  "src_kind": "redige",
+  "fr": "La série raconte la vie de voisins dans un quartier de ville. Tournée à partir de 2019 par la société 1.1TV et diffusée sur YouTube, elle compte parmi les séries kirghizes les plus regardées en ligne ; une deuxième saison est sortie en 2020."
+ },
+ "book:XK": {
+  "src_lang": "sq",
+  "src_url": "https://sq.wikibooks.org/wiki/Tet%C3%AB_dekadat_e_Adem_Dema%C3%A7it",
+  "src_kind": "redige",
+  "fr": "Premier roman d’Adem Demaçi, publié en 1958, d’abord en feuilleton dans la revue Jeta e Re. Il s’attaque à la vendetta et aux meurtres entre proches dans le Kosovo rural ; à la fin, Mustafa, adversaire résolu de ces coutumes, prend la parole après l’affrontement de deux familles. Le livre a été interdit après l’emprisonnement de l’auteur."
+ },
+ "book:LV": {
+  "src_lang": "lv",
+  "src_url": "https://www.zvaigzne.lv/kakisa-dzirnavas.html",
+  "src_kind": "redige",
+  "fr": "Un des contes les plus connus de Kārlis Skalbe, écrit en 1913. L’auteur y défend la force de l’esprit pour changer le monde et refuse la haine et la violence. La réponse du petit chat au roi est restée célèbre : « Pourquoi multiplier la douleur ? Que la joie se multiplie plutôt. »"
+ },
+ "series:LR": {
+  "src_lang": "en",
+  "src_url": "https://www.thenewdawnliberia.com/new-hope-for-malawala-balawala/",
+  "src_kind": "redige",
+  "fr": "Série dramatique tournée au Liberia et diffusée le week-end par ELTV, la télévision nationale, au milieu des années 1980. Ses personnages, Balawala, Karmon Soko, Ma Garmai et le vieux Gondah, réunissaient des milliers de téléspectateurs, enfants compris. La guerre civile a interrompu la série et poussé son créateur à l’exil."
+ },
+ "book:MW": {
+  "src_lang": "en",
+  "src_url": "https://www.encyclopedia.com/arts/culture-magazines/chipasula-frank-mkalawile",
+  "src_kind": "redige",
+  "fr": "Frank Chipasula a écrit l’essentiel de sa poésie en exil, sous le régime autoritaire de Hastings Banda. Dans ce poème, il affirme son amour pour sa terre natale, le Malawi."
+ },
+ "series:MT": {
+  "src_lang": "en",
+  "src_url": "https://www.imdb.com/title/tt6184212/",
+  "src_kind": "redige",
+  "fr": "Deux frères arabes font circuler dans tout Malte du cannabis déguisé en savon. La série suit aussi la vie des détenues d’une prison pour femmes, dont la plupart sont enfermées à tort."
+ },
+ "series:MA": {
+  "src_lang": "ar",
+  "src_url": "https://www.hespress.com/%D8%A8%D9%86%D8%A7%D8%AA-%D9%84%D8%A7%D9%84%D9%91%D8%A9-%D9%85%D9%86%D9%91%D8%A7%D9%86%D8%A9-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A3%D8%AF%D8%AE%D9%84%D9%8E%D8%AA-%D8%A7%D9%84%D9%85%D8%BA-97855.html",
+  "src_kind": "redige",
+  "fr": "Quatre sœurs dévoilent leurs secrets et leurs ambitions face à une mère autoritaire, entre désir de liberté et attente d’un homme « sauveur ». Comédie dramatique tournée à Chefchaouen et inspirée de La Maison de Bernarda Alba de García Lorca, elle prolonge une pièce de la troupe féminine Takoon jouée depuis 2005. La première saison, 30 épisodes, a été diffusée sur 2M pendant le ramadan 2012."
+ },
+ "book:MR": {
+  "src_lang": "en",
+  "src_url": "https://www.themodernnovel.org/africa/other-africa/mauritania/ebnou/barzakh/",
+  "src_kind": "redige",
+  "fr": "Dans un futur lointain, des chercheurs exhument dix-sept squelettes dans le désert. Mille ans plus tôt, Gara, adolescent de l’actuelle Mauritanie, vole du sel à un marchand, est pris et devient son esclave. Il suit la caravane à travers le désert jusqu’à Aoudaghost, où il est vendu à un musulman pieux, apprend l’arabe et le Coran et devient réputé pour son savoir religieux. Le barzakh est, en théologie musulmane, l’entre-deux de la mort et de la résurrection."
+ },
+ "book:NA": {
+  "src_lang": "en",
+  "src_url": "https://readingafricablog.wordpress.com/2019/04/04/namibia/",
+  "src_kind": "redige",
+  "fr": "Le mari de Kauna meurt dans des circonstances mystérieuses. Le roman raconte ce qui précède sa mort et ce qui la suit, vus par Ali, la meilleure amie de Kauna."
+ },
+ "series:NP": {
+  "src_lang": "en",
+  "src_url": "https://en.wikipedia.org/wiki/Meri_Bassai",
+  "src_kind": "wikipedia",
+  "fr": "Sitcom népalaise diffusée sur Nepal Television depuis 2006, la plus longue de l’histoire de la télévision du pays, avec plus de 900 épisodes. Écrite par Sitaram Kattel, qui y joue aussi plusieurs rôles, elle suit une galerie de personnages récurrents, dont Magne Budho, Dhurmuse et sa femme Suntali."
+ },
+ "book:PG": {
+  "src_lang": "en",
+  "src_url": "https://www.goodreads.com/en/book/show/2397104.The_Crocodile",
+  "src_kind": "redige",
+  "fr": "Premier roman écrit par un Papou-Néo-Guinéen, publié en 1970. Il suit Hoiri de l’enfance à l’âge adulte, en Papouasie, jusqu’aux années de la Seconde Guerre mondiale ; sa femme est emportée par un crocodile à la demande d’un sorcier."
+ },
+ "series:PY": {
+  "src_lang": "es",
+  "src_url": "https://www.ultimahora.com/nuestros-fantasmas-llega-hoy-las-pantallas-npy-n2884367",
+  "src_kind": "redige",
+  "fr": "Première fiction télévisée paraguayenne à puiser dans les mythes et légendes du pays, diffusée pendant dix ans sans interruption. Chaque épisode raconte une histoire, comme La noche de Luisón, La tormenta ou Macabra obsesión. Créée par Clotilde Cabral."
+ },
+ "book:WS": {
+  "src_lang": "en",
+  "src_url": "https://teachaapi.org/resource/where-we-once-belonged/",
+  "src_kind": "redige",
+  "fr": "Racontée en épisodes liés, selon la forme narrative samoane du su’ifefiloi, l’histoire suit Alofa Filiga, treize ans, qui se heurte aux mœurs et aux interdits de son village et cherche sa propre identité. Premier roman d’une Samoane publié aux États-Unis, prix du premier livre des écrivains du Commonwealth."
+ },
+ "film:ST": {
+  "src_lang": "en",
+  "src_url": "https://en.wikipedia.org/wiki/Little_Fruit_from_the_Equator",
+  "src_kind": "wikipedia",
+  "fr": "Une vieille femme mourante appelle son fils parti au loin. Ses appels prennent la forme d’un fruit à pain géant qui tombe du ciel devant chez lui. Comprenant le message, le fils part la retrouver avec le fruit. À travers l’île, il croise des gens que ce fruit étrange amuse ou inquiète, et d’autres qui y voient la réponse à leurs désirs. Premier long métrage produit à São Tomé-et-Principe."
+ },
+ "series:TT": {
+  "src_lang": "en",
+  "src_url": "https://www.caribbean-beat.com/issue-61/westwood-park-lights-camera-bacchanal",
+  "src_kind": "redige",
+  "fr": "Feuilleton du soir trinidadien produit par Earth TV pour TV6 : chantage, meurtre, adultère et travestissement chez les riches. Dès la première saison, un personnage principal se révèle être un homme déguisé. En 2003, à sa cinquième saison, Caribbean Beat le décrit comme la série caribéenne la plus suivie."
+ },
+ "book:TM": {
+  "src_lang": "tk",
+  "src_url": "https://elkitap.com/books/2342",
+  "src_kind": "redige",
+  "fr": "Dessan classique turkmène : l’amour de Zöhre et Tahyr résiste à tous les obstacles. Le poème met au premier plan la fidélité, la patience et la force de l’amour vrai."
+ },
+ "series:ZW": {
+  "src_lang": "en",
+  "src_url": "https://media-development.comminit.com/content/studio-263",
+  "src_kind": "redige",
+  "fr": "Premier feuilleton du Zimbabwe, diffusé cinq soirs par semaine ; son titre reprend l’indicatif téléphonique du pays. Créé par Population Services International, il parle d’amour, de couple, de famille et du VIH : les personnages vivent ce que vivent les jeunes Zimbabwéens, comme le choix de l’abstinence ou le dépistage."
  }
 }

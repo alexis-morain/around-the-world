@@ -9,7 +9,7 @@ export interface Film {
   title: string; title_fr: string; title_en: string; year: string; lang: string; animation: boolean;
   runtime: number | null; metric: string; value: string; source: string; runner_up: string;
   tmdb_id: number | null; imdb_id: string; poster: string | null; poster_url: string; poster_credit: string;
-  backdrop: string | null; overview_fr: string; overview_en: string; overview_fr_tr?: string; overview_tr_lang?: string; overview_tr_src?: string;
+  backdrop: string | null; overview_fr: string; overview_en: string; overview_fr_tr?: string; overview_tr_lang?: string; overview_tr_src?: string; overview_tr_kind?: string;
   providers_fr: Record<string, string[]>; justwatch_fr: string;
   tmdb_top: string; fatw: string; video: string; note_fr: string;
   ratings?: { imdb: Rating | null; tmdb: Rating | null; rt: Rating | null };
@@ -20,9 +20,9 @@ export interface Film {
   lb_best?: { tmdb_id: number; slug: string; year: string; orig: string; fr: string; en: string } | null;
 }
 /** Champs communs au livre et à la série après la fusion de la recherche (scripts/books_series.py). */
-interface WorkMeta { overview_fr?: string; overview_en?: string; overview_fr_tr?: string; overview_tr_lang?: string; overview_tr_src?: string; level: string; metric: string; value: string; source_url: string; research_note?: string }
+interface WorkMeta { overview_fr?: string; overview_en?: string; overview_fr_tr?: string; overview_tr_lang?: string; overview_tr_src?: string; overview_tr_kind?: string; level: string; metric: string; value: string; source_url: string; research_note?: string }
 /** Le livre du pays. qid peut être vide (absent de Wikidata), cover vide ou null (couverture typographique). */
-export interface Book extends WorkMeta { orig: string; fr: string; en: string; author: string; author_en: string; year: string; qid: string; wiki_fr?: string; wiki_en?: string; links: number; cover: string | null; cover_credit: string }
+export interface Book extends WorkMeta { orig: string; fr: string; en: string; author: string; author_en: string; year: string; qid: string; wiki_fr?: string; wiki_en?: string; links: number; cover: string | null; cover_credit: string; cover_note?: string }
 /** La série du pays. tmdb_id et poster peuvent être null (série absente de TMDB). */
 export interface Series extends WorkMeta { orig: string; fr: string; en: string; year: string; tmdb_id: number | null; poster: string | null; votes: number; lang: string }
 

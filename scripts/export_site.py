@@ -88,16 +88,22 @@ def translation(key, overview_fr, overview_en):
     if overview_fr or not isinstance(t, dict) or not t.get("fr"):
         return None
     if "en" in t:
-        return (t["fr"], "en", "") if overview_en and t["en"] == overview_en else None
-    return None if overview_en else (t["fr"], t.get("src_lang", ""), t.get("src_url", ""))
+        return (t["fr"], "en", "", "") if overview_en and t["en"] == overview_en else None
+    if overview_en:
+        return None
+    return (t["fr"], t.get("src_lang", ""), t.get("src_url", ""), t.get("src_kind", ""))
 
 
 def tr_fields(key, overview_fr, overview_en):
+    """Champs du site. `src_kind` = "redige" : résumé écrit par nous d'après une page de presse ou
+    d'éditeur ; la fiche le crédite « rédigé d'après cette source », quelle que soit la langue."""
     tr = translation(key, overview_fr, overview_en)
     if not tr:
         return {}
     out = {"overview_fr_tr": tr[0]}
-    if tr[1] != "en":
+    if tr[3] == "redige":
+        out.update(overview_tr_lang=tr[1], overview_tr_src=tr[2], overview_tr_kind="redige")
+    elif tr[1] != "en" or tr[2]:  # autre langue, ou anglais venu d'une page précise (lien de crédit)
         out.update(overview_tr_lang=tr[1], overview_tr_src=tr[2])
     return out
 

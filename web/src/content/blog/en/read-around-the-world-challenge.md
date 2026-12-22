@@ -8,7 +8,7 @@ keyword: "read around the world challenge"
 countries: ["US", "GB", "JP", "SN", "VN", "ZA", "FR"]
 faq:
   - q: "How do you do a read around the world challenge?"
-    a: "Pick one country a month and read the book its own readers read most, not a novel chosen for quality. On Around the World, 32 books are level A (sales, national poll or school syllabus, each sourced). A twelve-country route, one per month, covers four continents."
+    a: "Pick one country a month and read the book its own readers read most, not a novel chosen for quality. On Around the World, 31 books are level A (sales, national poll or school syllabus, each sourced). A twelve-country route, one per month, covers four continents."
   - q: "What book should I read for each country?"
     a: "The site gives one book per country: To Kill a Mockingbird for the United States, The Lord of the Rings for the United Kingdom, Norwegian Wood for Japan, So Long a Letter for Senegal. Each choice carries a reliability level from A to D and its source."
   - q: "How many countries have a book on the site?"

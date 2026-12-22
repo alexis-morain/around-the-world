@@ -8,7 +8,7 @@ keyword: "défi lecture"
 countries: ["FR", "JP", "SN", "US", "VN", "ZA", "GB"]
 faq:
   - q: "Comment faire un défi lecture tour du monde ?"
-    a: "Choisissez un pays par mois et lisez le livre que ses habitants lisent le plus, pas un roman choisi pour sa qualité. Sur Around the World, 32 livres sont de niveau A (ventes, sondage national ou programme scolaire sourcés). Un parcours de douze pays, un par mois, couvre quatre continents."
+    a: "Choisissez un pays par mois et lisez le livre que ses habitants lisent le plus, pas un roman choisi pour sa qualité. Sur Around the World, 31 livres sont de niveau A (ventes, sondage national ou programme scolaire sourcés). Un parcours de douze pays, un par mois, couvre quatre continents."
   - q: "Quel livre lire pour chaque pays ?"
     a: "Le site donne un livre par pays : Le Petit Prince pour la France, La Ballade de l'impossible pour le Japon, Une si longue lettre pour le Sénégal, Ne tirez pas sur l'oiseau moqueur pour les États-Unis. Chaque choix a un niveau de fiabilité de A à D et sa source."
   - q: "Combien de pays ont un livre sur le site ?"

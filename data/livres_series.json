@@ -76,12 +76,13 @@
    "metric": "wikipedia",
    "value": "6",
    "source_url": "https://www.wikidata.org/wiki/Q5688116",
-   "cover": null,
-   "cover_credit": "",
+   "cover": "/covers/Q5688116.jpg",
+   "cover_credit": "https://commons.wikimedia.org/wiki/File:Hadiqat_al_Haqiqa_de_Hakim_Sanai,_Manuscrito_persa_de_1894.jpg",
    "overview_fr": "",
    "overview_en": "The mathnawi Hadiqat al-Haqiqa va Shari'at al-Tariqa or Elahi-Nameh is an early Sufi book of poetry written in the Persian language, composed by Sanai Ghaznavi, with an Irfan theme. Sanai started composing it in the year 1130 AD and finished it in the year 1131 AD. The book has ten thousand verses in ten chapters; The subjects of this book, in addition to praising Allah, the Last Prophet of Islam, his family and companions, are about intellect, knowledge, wisdom and love.",
    "wiki_fr": "",
-   "wiki_en": "https://en.wikipedia.org/wiki/Hadiqat_al-Haqiqa"
+   "wiki_en": "https://en.wikipedia.org/wiki/Hadiqat_al-Haqiqa",
+   "cover_note": "domaine public"
   },
   "series": null,
   "note": "Livre : Le traité de Navoï porte sur les langues ; le Jardin clos de la vérité de Sanaï, poème en persan, le suit."
@@ -2085,12 +2086,13 @@
    "metric": "wikipedia",
    "value": "50",
    "source_url": "https://www.wikidata.org/wiki/Q204208",
-   "cover": null,
-   "cover_credit": "",
+   "cover": "/covers/Q204208.jpg",
+   "cover_credit": "https://commons.wikimedia.org/wiki/File:RustaveliManuscript.jpg",
    "overview_fr": "Le Chevalier à la peau de panthère ou L'Homme à la peau de tigre est un poème géorgien d'environ six mille vers écrit par Chota Roustavéli à la fin du XIIe et au début du XIIIe siècle. Il est considéré comme « le sommet de la littérature géorgienne » et tient depuis des siècles une place éminente dans le cœur des Géorgiens : la majorité d'entre eux est capable de citer de mémoire des strophes entières du poème et, jusqu'au début du XXe siècle, un exemplaire faisait partie de la dot de toute jeune mariée.",
    "overview_en": "The Knight in the Panther's Skin is a Georgian medieval epic poem, written in the 12th or 13th century by Georgia's national poet Shota Rustaveli. A definitive work of the Georgian Golden Age, the poem consists of over 1600 Rustavelian Quatrains and is considered to be a \"masterpiece of Georgian literature\". Until the early 20th century, a copy of this poem was part of the dowry of every bride.",
    "wiki_fr": "https://fr.wikipedia.org/wiki/Le_Chevalier_%C3%A0_la_peau_de_panth%C3%A8re",
-   "wiki_en": "https://en.wikipedia.org/wiki/The_Knight_in_the_Panther's_Skin"
+   "wiki_en": "https://en.wikipedia.org/wiki/The_Knight_in_the_Panther's_Skin",
+   "cover_note": "domaine public"
   },
   "series": {
    "orig": "ჩემი ცოლის დაქალები",
@@ -2327,12 +2329,12 @@
  },
  "GY": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "The Murderer",
+   "fr": "L’Assassin",
    "en": "The Murderer",
    "author": "Roy Heath",
    "author_en": "Roy Heath",
-   "year": "",
+   "year": "1978",
    "qid": "Q111729403",
    "links": 1,
    "level": "C",
@@ -2347,7 +2349,7 @@
    "wiki_en": "https://en.wikipedia.org/wiki/The_Murderer_(novel)"
   },
   "series": null,
-  "note": ""
+  "note": "Livre : titre français confirmé par la BnF (Éditions caribéennes, 1988, trad. Hélène Devaux-Minié, notice cb34997025c, titre original The Murderer), 22/12/2026."
  },
  "HK": {
   "book": {
@@ -3503,12 +3505,13 @@
    "metric": "wikipedia",
    "value": "9",
    "source_url": "https://www.wikidata.org/wiki/Q7762870",
-   "cover": null,
-   "cover_credit": "",
+   "cover": "/covers/Q7762870.jpg",
+   "cover_credit": "https://commons.wikimedia.org/wiki/File:First_page_of_the_Donelaitis%27_Metai_manuscript.jpg",
    "overview_fr": "Metai est un poème de Kristijonas Donelaitis écrit entre 1765 et 1775 et qui a paru en 1818 dans le journal Das Jahr à Königsberg. L'œuvre fut écrite dans le village de Tollmingkehmen, où il était pasteur dans l'église du village, et où aujourd'hui se trouve un musée dédié au poète.",
    "overview_en": "",
    "wiki_fr": "https://fr.wikipedia.org/wiki/Metai",
-   "wiki_en": ""
+   "wiki_en": "",
+   "cover_note": "Rimantas Lazdynas, CC BY-SA 3.0"
   },
   "series": {
    "orig": "Moterys meluoja geriau",
@@ -3543,12 +3546,13 @@
    "metric": "wikipedia",
    "value": "2",
    "source_url": "https://www.wikidata.org/wiki/Q61359161",
-   "cover": null,
-   "cover_credit": "",
+   "cover": "/covers/Q61359161.jpg",
+   "cover_credit": "https://commons.wikimedia.org/wiki/File:E%27_Schrek_op_de_Lezeburger_Parnassus_vum_A._Meyer._Lezeburg_bei_J._Lamort_ob_der_Place-D%27Aarem,_1829.jpg",
    "overview_fr": "",
    "overview_en": "",
    "wiki_fr": "",
-   "wiki_en": ""
+   "wiki_en": "",
+   "cover_note": "domaine public"
   },
   "series": {
    "orig": "Capitani",
@@ -3952,12 +3956,13 @@
    "metric": "wikipedia",
    "value": "13",
    "source_url": "https://www.wikidata.org/wiki/Q517225",
-   "cover": null,
-   "cover_credit": "",
+   "cover": "/covers/Q517225.jpg",
+   "cover_credit": "https://commons.wikimedia.org/wiki/File:Peter_Caxaro_-_Cantilena.jpg",
    "overview_fr": "Il-Kantilena est un texte poétique qui est le plus ancien texte littéraire connu en langue maltaise. Il est attribué à Pietru Caxaro, écrit en maltais ancien à la dernière page d'un registre notarial de son neveu Brandano, registre daté de décembre 1533 à mai 1563. Il est daté d'avant 1485, année de la mort de Caxaro, probablement même de 1470.",
    "overview_en": "Il-Kantilena is the oldest known literary text in the Maltese language. It dates from the 15th century, but was not found until 1966 by the historian Mikiel Fsadni. The poem is attributed to Pietru Caxaro, and was recorded by Caxaro's nephew, Brandano, in his notarial register. It is preserved at the Notarial Archives in Valletta. In April 2025, Il-Kantilena was added to UNESCO's Memory of the World Register.",
    "wiki_fr": "https://fr.wikipedia.org/wiki/Il-Kantilena",
-   "wiki_en": "https://en.wikipedia.org/wiki/Il-Kantilena"
+   "wiki_en": "https://en.wikipedia.org/wiki/Il-Kantilena",
+   "cover_note": "domaine public"
   },
   "series": {
    "orig": "Division 7",
@@ -5183,12 +5188,13 @@
    "metric": "wikipedia",
    "value": "24",
    "source_url": "https://www.wikidata.org/wiki/Q53265697",
-   "cover": null,
-   "cover_credit": "",
+   "cover": "/covers/Q53265697.jpg",
+   "cover_credit": "https://commons.wikimedia.org/wiki/File:Zdravica-%C5%A1t4-rokopis1.jpg",
    "overview_fr": "",
    "overview_en": "\"Zdravljica\" is a carmen figuratum poem by the 19th-century Romantic Slovene poet France Prešeren, inspired by the ideals of Liberté, égalité, fraternité. It was written in 1844 and published with some changes in 1848. Four years after it was written, Slovenes living within Habsburg Empire interpreted the poem in spirit of the 1848 March Revolution as political promotion of the idea of a united Slovenia. In it, the poet also declares his belief in a free-thinking Slovene and Slavic political awareness. In 1989, it was adopted as the regional anthem of Slovenia, becoming the national anthem upon independence in 1991. Zdravljica was awarded the European Heritage Label in 2020.",
    "wiki_fr": "",
-   "wiki_en": "https://en.wikipedia.org/wiki/Zdravljica"
+   "wiki_en": "https://en.wikipedia.org/wiki/Zdravljica",
+   "cover_note": "domaine public"
   },
   "series": {
    "orig": "Ena žlahtna štorija",
@@ -5613,12 +5619,12 @@
  },
  "TL": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "Crónica de uma travessia",
+   "fr": "Une île au loin",
    "en": "The Crossing",
    "author": "Luís Cardoso",
    "author_en": "Luís Cardoso",
-   "year": "2000",
+   "year": "1997",
    "qid": "Q7728184",
    "links": 1,
    "level": "C",
@@ -5633,7 +5639,7 @@
    "wiki_en": "https://en.wikipedia.org/wiki/The_Crossing_(Cardoso_memoir)"
   },
   "series": null,
-  "note": ""
+  "note": "Livre : The Crossing (Granta) traduit Crónica de uma travessia (1997), d’après la notice Open Library ; la BnF donne Une île au loin (Métailié, 2000, trad. Jacques Parsi, notice cb37094435x) pour le même original, 22/12/2026."
  },
  "TM": {
   "book": {
@@ -5900,12 +5906,13 @@
    "metric": "wikipedia",
    "value": "20",
    "source_url": "https://www.wikidata.org/wiki/Q2658157",
-   "cover": null,
-   "cover_credit": "",
+   "cover": "/covers/Q2658157.jpg",
+   "cover_credit": "https://commons.wikimedia.org/wiki/File:1840_-_Kobzar_-_page_3_-_page_1_(Title)_-.jpg",
    "overview_fr": "Le Kobzar est un recueil de poèmes de Taras Chevtchenko publié pour la première fois en 1840.",
    "overview_en": "",
    "wiki_fr": "https://fr.wikipedia.org/wiki/Kobzar_(livre)",
-   "wiki_en": ""
+   "wiki_en": "",
+   "cover_note": "CC BY-SA 4.0"
   },
   "series": {
    "orig": "Слуга народу",

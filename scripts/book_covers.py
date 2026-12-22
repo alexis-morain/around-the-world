@@ -5,6 +5,13 @@ Pour chaque livre de data/livres_series.json : recherche Open Library par titre
 identique qui a le plus d'éditions, télécharge sa couverture. Le cache
 data/covers.json (clé = QID Wikidata) évite de refaire les livres déjà vus ;
 `python3 -I scripts/book_covers.py --retry` retente ceux restés sans couverture.
+
+Seconde source, `--commons` : images Wikimedia Commons choisies à la main dans
+data/covers_commons.json (image P18 de l'œuvre sur Wikidata, licence libre, montrant
+le texte lui-même : manuscrit ou page de titre). Vignette de 600 px téléchargée dans
+web/public/covers/<qid>.jpg ; le cache garde le lien de la page du fichier (`credit`)
+et l'auteur et la licence (`note`), affichés sous l'image. Une entrée Open Library
+existante n'est jamais remplacée.
 """
 import json
 import re
@@ -18,6 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 BOOKS = ROOT / "data" / "livres_series.json"
 CACHE = ROOT / "data" / "covers.json"
+COMMONS = ROOT / "data" / "covers_commons.json"
 OUT_DIR = ROOT / "web" / "public" / "covers"
 UA = {"User-Agent": "around-the-world-site/0.1 (personal project)"}
 
@@ -82,7 +90,33 @@ def find(book):
     return None
 
 
+def commons():
+    """Télécharge les images Commons choisies (data/covers_commons.json) pour les livres encore sans couverture."""
+    picks = {k: v for k, v in json.loads(COMMONS.read_text()).items() if not k.startswith("_")}
+    cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    for qid, p in picks.items():
+        if cache.get(qid):
+            continue
+        q = urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "url",
+                                    "iiurlwidth": 600, "titles": "File:" + p["file"]})
+        pages = (get(f"https://commons.wikimedia.org/w/api.php?{q}") or {}).get("query", {}).get("pages", {})
+        info = next(iter(pages.values()), {}).get("imageinfo", [{}])[0]
+        img = get(info["thumburl"], binary=True) if info.get("thumburl") else None
+        if not img or len(img) < 2000:
+            print(p["iso"], qid, "-", flush=True)
+            continue
+        (OUT_DIR / f"{qid}.jpg").write_bytes(img)
+        note = ", ".join(x for x in (p.get("author"), p.get("license")) if x)
+        cache[qid] = {"file": f"/covers/{qid}.jpg", "credit": info["descriptionurl"], "note": note}
+        CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
+        print(p["iso"], qid, "ok", flush=True)
+        time.sleep(1)
+
+
 def main():
+    if "--commons" in sys.argv:
+        return commons()
     retry = "--retry" in sys.argv
     books = {iso: e["book"] for iso, e in json.loads(BOOKS.read_text()).items() if e.get("book")}
     cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}

@@ -313,6 +313,8 @@ def main():
                 book["en"] = o["book_en"]
             if o.get("book_orig"):
                 book["orig"] = o["book_orig"]
+            if o.get("book_year"):
+                book["year"] = str(o["book_year"])
             if o.get("book_level"):
                 book["level"] = o["book_level"]
             sm = summaries.get(book["qid"], {}) if book["qid"] else {}
@@ -323,6 +325,8 @@ def main():
             c = covers.get(book["qid"]) if book["qid"] else None
             if c:
                 book["cover"], book["cover_credit"] = c["file"], c["credit"]
+                if c.get("note"):
+                    book["cover_note"] = c["note"]
         series = None
         if series_id:
             s = {**(s or {}), **tmdb_tv(series_id, key)}

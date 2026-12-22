@@ -199,6 +199,12 @@
   "book_en": "Eterna Paixão",
   "note": "Livre : aucune traduction française ou anglaise trouvée, titre portugais d'origine."
  },
+ "GY": {
+  "book_fr": "L’Assassin",
+  "book_orig": "The Murderer",
+  "book_year": "1978",
+  "note": "Livre : titre français confirmé par la BnF (Éditions caribéennes, 1988, trad. Hélène Devaux-Minié, notice cb34997025c, titre original The Murderer), 22/12/2026."
+ },
  "HK": {
   "series_level": "B",
   "note": "Livre : niveau B, ventes connues pour l'auteur seulement (recherche du 27/11). Série : niveau B, chiffres de TVB repris par Wikipédia.",
@@ -475,6 +481,12 @@
   "series_level": "B",
   "note": "Série : niveau B, record annoncé par le diffuseur.",
   "book_orig": "คู่กรรม"
+ },
+ "TL": {
+  "book_fr": "Une île au loin",
+  "book_orig": "Crónica de uma travessia",
+  "book_year": "1997",
+  "note": "Livre : The Crossing (Granta) traduit Crónica de uma travessia (1997), d’après la notice Open Library ; la BnF donne Une île au loin (Métailié, 2000, trad. Jacques Parsi, notice cb37094435x) pour le même original, 22/12/2026."
  },
  "TM": {
   "book": null,

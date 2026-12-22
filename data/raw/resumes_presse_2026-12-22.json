@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-22",
+ "methode": "recherche Google (treg, crawl4ai) puis lecture d’une page par œuvre (treg web.extract) ; résumé rédigé en français d’après la page lue, rien d’ajouté de mémoire",
+ "resumes": {
+  "book:AD": {
+   "src_lang": "ca",
+   "src_url": "https://www.casadellibro.com/libro-blau-de-prussia/9788499309996/2992392",
+   "src_kind": "redige"
+  },
+  "series:BJ": {
+   "src_lang": "fr",
+   "src_url": "https://hirisproduction.com/serie-apparences-benin/",
+   "src_kind": "redige"
+  },
+  "book:BF": {
+   "src_lang": "fr",
+   "src_url": "https://www.presenceafricaine.com/romans-litterature-africaine-caraibes/742-crepuscule-des-temps-anciens-9782708705760.html",
+   "src_kind": "redige"
+  },
+  "book:KM": {
+   "src_lang": "fr",
+   "src_url": "https://www.comoresinfos.net/lesprit-petillant-dali-zamir/",
+   "src_kind": "redige"
+  },
+  "book:KP": {
+   "src_lang": "ko",
+   "src_url": "https://www.joongang.co.kr/article/371095",
+   "src_kind": "redige"
+  },
+  "series:CR": {
+   "src_lang": "es",
+   "src_url": "https://es.wikipedia.org/wiki/La_pensi%C3%B3n",
+   "src_kind": "wikipedia"
+  },
+  "series:ET": {
+   "src_lang": "en",
+   "src_url": "https://en.wikipedia.org/wiki/Betoch",
+   "src_kind": "wikipedia"
+  },
+  "book:GH": {
+   "src_lang": "en",
+   "src_url": "https://eyohetim.com/2023/11/an-analysis-summary-of-efua-t-sutherlands-the-marriage-of-anansewa/",
+   "src_kind": "redige"
+  },
+  "series:GH": {
+   "src_lang": "en",
+   "src_url": "https://deadline.com/2023/02/african-streamer-showmax-ghanian-drama-series-the-billionaires-wife-1235266050/",
+   "src_kind": "redige"
+  },
+  "book:KE": {
+   "src_lang": "en",
+   "src_url": "https://literatureafrica.wordpress.com/2012/08/18/riwaya-ya-kidagaa-kimemwozea-na-ken-walibora/",
+   "src_kind": "redige"
+  },
+  "series:KG": {
+   "src_lang": "ky",
+   "src_url": "https://www.azattyk.org/a/tasma-serial-internet-koruuchu/31047857.html",
+   "src_kind": "redige"
+  },
+  "book:XK": {
+   "src_lang": "sq",
+   "src_url": "https://sq.wikibooks.org/wiki/Tet%C3%AB_dekadat_e_Adem_Dema%C3%A7it",
+   "src_kind": "redige"
+  },
+  "book:LV": {
+   "src_lang": "lv",
+   "src_url": "https://www.zvaigzne.lv/kakisa-dzirnavas.html",
+   "src_kind": "redige"
+  },
+  "series:LR": {
+   "src_lang": "en",
+   "src_url": "https://www.thenewdawnliberia.com/new-hope-for-malawala-balawala/",
+   "src_kind": "redige"
+  },
+  "book:MW": {
+   "src_lang": "en",
+   "src_url": "https://www.encyclopedia.com/arts/culture-magazines/chipasula-frank-mkalawile",
+   "src_kind": "redige"
+  },
+  "series:MT": {
+   "src_lang": "en",
+   "src_url": "https://www.imdb.com/title/tt6184212/",
+   "src_kind": "redige"
+  },
+  "series:MA": {
+   "src_lang": "ar",
+   "src_url": "https://www.hespress.com/%D8%A8%D9%86%D8%A7%D8%AA-%D9%84%D8%A7%D9%84%D9%91%D8%A9-%D9%85%D9%86%D9%91%D8%A7%D9%86%D8%A9-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A3%D8%AF%D8%AE%D9%84%D9%8E%D8%AA-%D8%A7%D9%84%D9%85%D8%BA-97855.html",
+   "src_kind": "redige"
+  },
+  "book:MR": {
+   "src_lang": "en",
+   "src_url": "https://www.themodernnovel.org/africa/other-africa/mauritania/ebnou/barzakh/",
+   "src_kind": "redige"
+  },
+  "book:NA": {
+   "src_lang": "en",
+   "src_url": "https://readingafricablog.wordpress.com/2019/04/04/namibia/",
+   "src_kind": "redige"
+  },
+  "series:NP": {
+   "src_lang": "en",
+   "src_url": "https://en.wikipedia.org/wiki/Meri_Bassai",
+   "src_kind": "wikipedia"
+  },
+  "book:PG": {
+   "src_lang": "en",
+   "src_url": "https://www.goodreads.com/en/book/show/2397104.The_Crocodile",
+   "src_kind": "redige"
+  },
+  "series:PY": {
+   "src_lang": "es",
+   "src_url": "https://www.ultimahora.com/nuestros-fantasmas-llega-hoy-las-pantallas-npy-n2884367",
+   "src_kind": "redige"
+  },
+  "book:WS": {
+   "src_lang": "en",
+   "src_url": "https://teachaapi.org/resource/where-we-once-belonged/",
+   "src_kind": "redige"
+  },
+  "film:ST": {
+   "src_lang": "en",
+   "src_url": "https://en.wikipedia.org/wiki/Little_Fruit_from_the_Equator",
+   "src_kind": "wikipedia"
+  },
+  "series:TT": {
+   "src_lang": "en",
+   "src_url": "https://www.caribbean-beat.com/issue-61/westwood-park-lights-camera-bacchanal",
+   "src_kind": "redige"
+  },
+  "book:TM": {
+   "src_lang": "tk",
+   "src_url": "https://elkitap.com/books/2342",
+   "src_kind": "redige"
+  },
+  "series:ZW": {
+   "src_lang": "en",
+   "src_url": "https://media-development.comminit.com/content/studio-263",
+   "src_kind": "redige"
+  }
+ },
+ "non_trouves": {
+  "series:AM": "seules des pages de classement d’audience et une amende de la régulation (media.am) ; aucun synopsis",
+  "series:CI": "Pulse CI ne donne que l’audience ; aucun synopsis trouvé",
+  "series:GM": "seules des publications Facebook de QTV ; allafrica refuse l’accès (403)",
+  "film:MA": "presse marocaine (lodj.ma) : « humour et drame social », sans intrigue",
+  "book:SC": "seules des notices bibliographiques",
+  "book:TO": "pièce citée dans les biographies de l’auteur, jamais décrite"
+ }
+}
