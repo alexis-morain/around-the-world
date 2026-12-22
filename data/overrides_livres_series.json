@@ -121,7 +121,8 @@
  "CY": {
   "book": null,
   "note": "Livre : Aucune œuvre de Chypre n'a d'article Wikipédia. Série : Котики, вперёд! est en russe : Όνειρο ήταν..., en grec, retenu.",
-  "series": 54395
+  "series": 54395,
+  "book_level": "B"
  },
  "DK": {
   "book": "Q11859",
@@ -156,7 +157,8 @@
  },
  "ET": {
   "series_level": "B",
-  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11)."
+  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
+  "book_level": "B"
  },
  "FI": {
   "series_level": "B",
@@ -260,7 +262,8 @@
  },
  "KP": {
   "book": null,
-  "note": "Livre : Seuls candidats : des écrits de Kim Il-sung et Kim Jong-il."
+  "note": "Livre : Seuls candidats : des écrits de Kim Il-sung et Kim Jong-il.",
+  "book_level": "B"
  },
  "KR": {
   "series_fr": "You and I",
@@ -286,7 +289,8 @@
  },
  "LR": {
   "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11).",
-  "book_level": "B"
+  "book_level": "B",
+  "series_level": "B"
  },
  "LT": {
   "book": "Q7762870",
@@ -338,7 +342,8 @@
  },
  "MR": {
   "book": null,
-  "note": "Livre : Pas d'œuvre mauritanienne assez documentée."
+  "note": "Livre : Pas d'œuvre mauritanienne assez documentée.",
+  "book_level": "B"
  },
  "MT": {
   "book": "Q517225",
@@ -350,7 +355,8 @@
  },
  "NA": {
   "book": null,
-  "note": "Livre : Seul candidat : les mémoires de Sam Nujoma."
+  "note": "Livre : Seul candidat : les mémoires de Sam Nujoma.",
+  "book_level": "B"
  },
  "NE": {
   "note": "Livre : niveau C, classique sans chiffre de lecture (recherche du 27/11).",
@@ -374,7 +380,8 @@
  },
  "NZ": {
   "series": 71577,
-  "note": "Série : The Beatles: Get Back est un documentaire : la fiction suivante est retenue."
+  "note": "Série : The Beatles: Get Back est un documentaire : la fiction suivante est retenue.",
+  "series_level": "B"
  },
  "PA": {
   "series_level": "B",
@@ -471,7 +478,8 @@
  },
  "TM": {
   "book": null,
-  "note": "Livre : Le Ruhnama est un texte de propagande de Niazov ; aucun autre candidat littéraire."
+  "note": "Livre : Le Ruhnama est un texte de propagande de Niazov ; aucun autre candidat littéraire.",
+  "book_level": "B"
  },
  "TO": {
   "series": null,
@@ -516,7 +524,8 @@
  },
  "XK": {
   "book": null,
-  "note": "Livre : Ismaïl Kadaré est albanais, déjà retenu pour l'Albanie."
+  "note": "Livre : Ismaïl Kadaré est albanais, déjà retenu pour l'Albanie.",
+  "book_level": "B"
  },
  "YE": {
   "series_level": "B",
@@ -556,7 +565,8 @@
   "book_orig": "In Times Like These"
  },
  "GM": {
-  "book_orig": "Chaff on the Wind"
+  "book_orig": "Chaff on the Wind",
+  "series_level": "B"
  },
  "KW": {
   "book_orig": "ساق البامبو"
@@ -581,5 +591,14 @@
  },
  "WS": {
   "book_orig": "Where We Once Belonged"
+ },
+ "BR": {
+  "series_level": "B"
+ },
+ "ZM": {
+  "series_level": "B"
+ },
+ "PG": {
+  "book_level": "B"
  }
 }

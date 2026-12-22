@@ -200,19 +200,7 @@
       "source_url": "https://www.instagram.com/p/CMwWTPkImq8/?hl=en",
       "note": "Pas de source nationale solide trouvée (ventes au Brésil non isolées) ; la source citée est un post Instagram, trop faible : level none. Le titre original est portugais (O Alquimista), pas anglais comme dans le choix automatique. Candidats sérieux à vérifier : Dom Casmurro / canon scolaire."
     },
-    "series": {
-      "level": "A",
-      "title_original": "Avenida Brasil",
-      "title_fr": "Avenida Brasil",
-      "title_en": "Brazil Avenue",
-      "year": 2012,
-      "language": "pt",
-      "tmdb_id": 45815,
-      "metric": "ratings",
-      "value": "dernier épisode : 50,9 points d'audience Ibope, pic 53,8, 72 % de part (19/10/2012), plus forte audience TV de l'année",
-      "source_url": "https://televisao.uol.com.br/noticias/redacao/2012/10/19/ultimo-capitulo-de-avenida-brasil-tem-509-de-ibope-e-e-maior-audiencia-da-tv-no-ano.htm",
-      "note": "Source : audience de l'année 2012, pas un record historique absolu ; des telenovelas plus anciennes (Roque Santeiro 1985, Vale Tudo 1988) ont pu faire plus, non vérifié. Plus forte audience récente mesurée Ibope."
-    }
+    "series": {"level": "A", "title_original": "Avenida Brasil", "title_fr": "Avenida Brasil", "title_en": "Brazil Avenue", "year": 2012, "language": "pt", "tmdb_id": 45815, "metric": "ratings", "value": "Plus forte audience de la télévision brésilienne en 2012 : 50,9 points Ibope au dernier épisode (pic 53,8, 72 % de part)", "source_url": "https://televisao.uol.com.br/noticias/redacao/2012/10/19/ultimo-capitulo-de-avenida-brasil-tem-509-de-ibope-e-e-maior-audiencia-da-tv-no-ano.htm", "note": "Contrôle du 22/12 : ce n'est pas un record historique. Roque Santeiro (Globo, 1985-1986) a la plus forte moyenne connue, 74 points (Ibope, Grande São Paulo), d'après des listes vues en extrait (pt.wikipedia, Folha, O Povo) ; A Favorita a fini à 55 points en 2009. Avenida Brasil est gardée en B, faute d'avoir pu ouvrir la liste. Source : audience de l'année 2012, pas un record historique absolu ; des telenovelas plus anciennes (Roque Santeiro 1985, Vale Tudo 1988) ont pu faire plus, non vérifié. Plus forte audience récente mesurée Ibope."}
   },
   {
     "iso2": "CA",
@@ -553,20 +541,7 @@
   },
   {
     "iso2": "HT",
-    "book": {
-      "level": "A",
-      "title_original": "Gouverneurs de la rosée",
-      "title_fr": "Gouverneurs de la rosée",
-      "title_en": "Masters of the Dew",
-      "author": "Jacques Roumain",
-      "year": 1944,
-      "language": "fr",
-      "wikidata": "Q3112741",
-      "metric": "canon",
-      "value": "« le livre le plus lu de la littérature haïtienne », roman haïtien le plus diffusé à l'international",
-      "source_url": "https://www.amazon.co.uk/Gouverneurs-ros%C3%A9e-Classiques-dHa%C3%AFti-French-ebook/dp/B00XYTNUVK",
-      "note": "Mention d'éditeur, sans chiffre : source moyenne. Confirme l'arbitrage existant."
-    },
+    "book": {"level": "A", "title_original": "Gouverneurs de la rosée", "title_fr": "Gouverneurs de la rosée", "title_en": "Masters of the Dew", "author": "Jacques Roumain", "year": 1944, "language": "fr", "wikidata": "Q3112741", "metric": "canon", "value": "Gouverneurs de la rosée : « sans doute l'écrivain haïtien le plus lu et le plus connu » (éditeur Mémoire d'encrier) ; traduit en plus d'une vingtaine de langues (Mémoire d'encrier), au moins 19 selon l'étude de traductions d'Elisabeth Bladh", "source_url": "https://memoiredencrier.com/catalogue/gouverneurs-de-la-rosee/", "note": "Extrait de recherche seulement. Meilleure source que la fiche Amazon : l'éditeur haïtiano-québécois et une étude universitaire (https://usv.ro/fisiere_utilizator/file/atelierdetraduction/arhive/AT/AT%20NUMEROS/AT%2015/15_113-132_Elisabeth%20Bladh%20(Su%C3%A8de)%20-%20Gouverneurs%20de%20la%20ros%C3%A9e%20de%20Jacques....pdf). Aucun chiffre de ventes, aucun programme scolaire haïtien trouvé qui le nomme : reste B. Wikipédia fr (page ouverte) n'a pas de phrase du type « le plus lu »."},
     "series": {
       "level": "none",
       "title_original": "",
@@ -954,20 +929,7 @@
   },
   {
     "iso2": "SR",
-    "book": {
-      "level": "A",
-      "title_original": "Hoe duur was de suiker?",
-      "title_fr": "",
-      "title_en": "The Cost of Sugar",
-      "author": "Cynthia McLeod",
-      "year": 1987,
-      "language": "nl",
-      "wikidata": "Q87725165",
-      "metric": "sales",
-      "value": "12 000 exemplaires vendus au Suriname",
-      "source_url": "https://www.amazon.co.uk/hoe-duur-was-suiker-Dutch-ebook/dp/B07NSBRN34",
-      "note": "Confirme le choix automatique. Chiffre tiré de la présentation d'éditeur (Amazon) ; première édition épuisée en quelques semaines selon nl.wikipedia."
-    },
+    "book": {"level": "A", "title_original": "Hoe duur was de suiker?", "title_fr": "", "title_en": "The Cost of Sugar", "author": "Cynthia McLeod", "year": 1987, "language": "nl", "wikidata": "Q87725165", "metric": "sales", "value": "Hoe duur was de suiker ? (McLeod) : plus de 12 000 exemplaires vendus à Paramaribo peu après 1987 (recension Conserve) ; l'autrice cite plus de 100 000 exemplaires vendus au Suriname, « le livre le plus vendu de tous les temps » (Waterkant, 2013)", "source_url": "https://www.conserve.nl/conserves-leessite/hoe-duur-was-de-suiker", "note": "Extraits de recherche seulement (waterkant.net renvoie 403 au téléchargement direct). Chiffres divergents selon la source : 12 000 (début), 20 000 (étude de 1999), 50 000 (ANP 2011), 100 000 (autrice, 2013), 150 000 et « lecture obligatoire dans les écoles » (embassynews.info, 2025, source faible). Waterkant : https://www.waterkant.net/suriname/2013/09/17/hoe-duur-was-de-suiker-van-boek-tot-film-hoe-gaat-dat. Passerait en A si l'on accepte le chiffre de l'autrice rapporté par la presse et qu'on ouvre la page ; sinon rester B avec la fourchette. Le chiffre d'Amazon n'est plus nécessaire."},
     "series": {
       "level": "none",
       "title_original": "",

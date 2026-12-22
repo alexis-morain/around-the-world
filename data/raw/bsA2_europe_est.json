@@ -5,19 +5,7 @@
    "level": "none",
    "note": "Candidat : Moromeții (Preda) cité comme classique par une librairie, sans chiffre ni sondage ; Luceafărul (Eminescu) est le choix actuel. Recherche d'un « Marele Roman / Big Read » roumain : rien trouvé."
   },
-  "series": {
-   "title_original": "Las Fierbinți",
-   "title_fr": "Las Fierbinți",
-   "title_en": "Las Fierbinți",
-   "year": 2012,
-   "language": "ro",
-   "tmdb_id": 46917,
-   "metric": "ratings",
-   "value": "record d'audience du premier : près de 3 millions de téléspectateurs à la minute de pointe (12 octobre 2012), 11,3 points de rating sur l'ensemble de la population ; « série roumaine la plus regardée depuis l'introduction du peoplemeter » sur la cible de Pro TV",
-   "source_url": "https://www.zf.ro/media-advertising/record-de-audienta-las-fierbinti-circa-3-milioane-de-romani-au-stat-cu-ochii-pe-serialul-pro-tv-10202090",
-   "note": "Page ouverte (Ziarul Financiar, 2012). Le superlatif porte sur la cible commerciale de Pro TV, et la source date de 2012 : des saisons postérieures ont pu faire mieux (radardemedia.ro : pic de 2,2 M plus tard, extrait seulement).",
-   "level": "A"
-  }
+  "series": {"title_original": "Las Fierbinți", "title_fr": "Las Fierbinți", "title_en": "Las Fierbinți", "year": 2012, "language": "ro", "tmdb_id": 46917, "metric": "ratings", "value": "Las Fierbinți : programme le plus regardé du premier trimestre 2024 en Roumanie, 12,9 points de rating et 28,3 % de part au niveau national, plus de 2,2 millions de spectateurs par minute (Pro TV) ; record 2012 : près de 3 millions à la minute de pointe", "source_url": "https://www.protv.ro/articol/99504-grupul-pro-cea-mai-mare-cota-de-piata-trimestriala-din-ultimii-10-ani-aleksandras-cesnavicius-ceo-pro-tv-aproape-15-milioane-de-romani-au-urmarit-cel-putin-o-ora-programele-grupului", "note": "Page Ziarul Financiar 2012 déjà ouverte : le superlatif est borné à « cible de Pro TV depuis l'introduction du peoplemeter », comme écrit dans la fiche. Source plus récente (extrait de recherche protv.ro, 22/04/2024) : la série est le programme le plus regardé du trimestre sur la cible commerciale et sur l'ensemble du pays. Autre page Pro TV 2012 : https://www.protv.ro/emisiuni/las-fierbinti/articol/20577-record-de-audienta-pentru-las-fierbinti-aproape-3-milioane-de-romani-au-stat-cu-ochii-pe-experimentul. Toutes sont des communiqués de la chaîne qui diffuse la série (non indépendants). A maintenu, avec la mention que les chiffres viennent de Pro TV.", "level": "A"}
  },
  {
   "iso2": "RS",
@@ -249,19 +237,7 @@
    "level": "none",
    "note": "Lalka (Prus) classée n°1 des meilleurs livres polonais par un classement de lecteurs Goodreads relayé par Elle.pl, donc pas un sondage national ; Pan Tadeusz et Quo vadis ont eu le Narodowe Czytanie (opération de lecture publique, pas un classement). Aucun sondage de lecteurs ni chiffre de ventes polonais trouvé (recherches Wielkie Czytanie / plébiscites : Lubimyczytać ne porte que sur les livres de l'année)."
   },
-  "series": {
-   "title_original": "Ranczo",
-   "title_fr": "Ranczo",
-   "title_en": "Ranczo",
-   "year": 2006,
-   "language": "pl",
-   "tmdb_id": 33587,
-   "metric": "ratings",
-   "value": "4e saison : 8,28 millions de téléspectateurs en moyenne (AGB Nielsen), 8,7 millions après trois épisodes ; 7,3 millions pour la 6e saison",
-   "source_url": "https://www.press.pl/tresc/16615,czwarta-seria-rancza-w-tvp-1-ma-srednio-8_7-mln-widzow",
-   "note": "Titre de press.pl lu sur la page ouverte (8,7 M, AGB Nielsen) ; 8,28 M (Onet) tiré d'un extrait de recherche. Pas un record absolu de toute l'histoire : Polskie drogi (1977) aurait attiré jusqu'à 18 millions selon des documents de presse non mesurés (Radio ZET), Czterej pancerni i pies (choix précédent) n'a pas de chiffre.",
-   "level": "A"
-  }
+  "series": {"title_original": "Ranczo", "title_fr": "Ranczo", "title_en": "Ranczo", "year": 2006, "language": "pl", "tmdb_id": 33587, "metric": "ratings", "value": "Ranczo : 8,7 millions de téléspectateurs en moyenne après trois épisodes de la 4e saison (AGB Nielsen, TVP 1, 47,74 % de part, mars 2009)", "source_url": "https://www.press.pl/tresc/16615,czwarta-seria-rancza-w-tvp-1-ma-srednio-8_7-mln-widzow", "note": "Page press.pl ouverte : 8,7 M, AGB Nielsen, 47,74 % de part, confirmés. La page ne dit pas que c'est la série la plus regardée de tous les temps ; le chiffre vaut pour l'ère de mesure Nielsen. Le chiffre de 8,28 M de moyenne de saison et 7,3 M (6e saison) viennent de recherche, non rouverts. Les séries d'avant la mesure (Polskie drogi, Czterej pancerni) n'ont pas de chiffre comparable : formuler « plus forte audience mesurée connue ».", "level": "A"}
  },
  {
   "iso2": "AM",

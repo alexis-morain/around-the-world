@@ -38,7 +38,7 @@ Les 55 pays sont regroupés par niveau : A (box-office sourcé), B (le plus not�
 | [Maurice](/pays/mu/) | *Le Rythme de la Jungle* | 2020 | 127 votes TMDB | B |
 | [Tunisie](/pays/tn/) | *La Voix de Hind Rajab* | 2025 | 385 votes TMDB | B |
 | [Algérie](/pays/dz/) | *La Bataille d'Alger* | 1966 | choix éditorial | C |
-| [Angola](/pays/ao/) | *Sambizanga* | 1972 | choix éditorial | C |
+| [Angola](/pays/ao/) | *Mutu Mbi* | 2022 | annoncé comme le plus vu, sans chiffre | C |
 | [Bénin](/pays/bj/) | *Sous le signe du vaudou* | 1974 | choix éditorial | C |
 | [Botswana](/pays/bw/) | *Ngaka* | 1976 | choix éditorial | C |
 | [Burkina Faso](/pays/bf/) | *Wend Kuuni, le don de Dieu* | 1982 | choix éditorial | C |
@@ -99,7 +99,7 @@ Enfin, quand un organisme publie un suivi, il est jeune. En Côte d'Ivoire, l'ON
 
 Non, un C veut dire qu'aucune donnée d'audience n'existe, pas que le film est faible. Pour ces pays, nous choisissons un film reconnu et nous l'affichons comme tel : choix éditorial.
 
-C'est le cas du *Yeelen* malien (1987), de *Sambizanga* (Angola, 1972), de *Wend Kuuni* au Burkina Faso (1982) ou de *Viva Riva!* en RD Congo (2010). Ces films sont souvent les plus connus à l'étranger, ce qui introduit un biais : on choisit ce qui s'exporte plutôt que ce que le pays a vu. Le site le dit sur chaque fiche.
+C'est le cas du *Yeelen* malien (1987), de *La Bataille d'Alger* (Algérie, 1966), de *Wend Kuuni* au Burkina Faso (1982) ou de *Viva Riva!* en RD Congo (2010). Ces films sont souvent les plus connus à l'étranger, ce qui introduit un biais : on choisit ce qui s'exporte plutôt que ce que le pays a vu. Le site le dit sur chaque fiche.
 
 La différence avec un D est nette. Un D est un dernier recours : une fiche TMDB avec presque aucun vote (de zéro à vingt et un dans nos cas, comme *Congo Boy* en Centrafrique), donc à peine un choix. Si vous connaissez mieux, c'est un pays où nous sommes preneurs d'une correction.
 

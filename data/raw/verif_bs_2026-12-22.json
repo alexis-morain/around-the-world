@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-22",
+ "livres": {
+  "ES": {
+   "verdict": "A",
+   "value": "La catedral del mar (Falcones) : 2e livre préféré des lecteurs espagnols, derrière la saga Les Piliers de la terre (Follett, britannique, écarté) ; Don Quichotte 4e (Barómetro de Hábitos de Lectura y Compra de Libros 2019, FGEE)",
+   "source_url": "https://www.gremieditors.cat/wp-content/uploads/2020/02/200221PRE-FGEE-Ha%CC%81bitos-lectura-presentacio%CC%81n.pdf",
+   "page_ouverte": true,
+   "note": "Le PDF de la FGEE (diaporama des résultats 2019) est ouvert : classement « Libros favoritos de todos los que ha leído en su vida » 1 Pilares de la tierra, 2 La catedral del mar, 3 Harry Potter, 4 Don Quijote. La page HuffPost renvoie 403, mais WMagazín et El Independiente donnent le même classement. Réserve : sur les livres LUS en 2019, La catedral del mar n'est que 7e (Patria d'Aramburu 1er) ; le critère retenu reste le « préféré de toute une vie »."
+  },
+  "VN": {
+   "verdict": "A",
+   "value": "Truyện Kiều (Nguyễn Du) figure parmi les 6 « tác phẩm bắt buộc » du programme national de Ngữ văn (Thông tư 32/2018/TT-BGDĐT)",
+   "source_url": "https://luatvietnam.vn/giao-duc/thong-tu-32-2018-tt-bgddt-ban-hanh-chuong-trinh-giao-duc-pho-thong-moi-169745-d1.html",
+   "page_ouverte": true,
+   "note": "Texte du programme ouvert : liste des œuvres obligatoires (Nam quốc sơn hà, Hịch tướng sĩ, Bình Ngô đại cáo, Truyện Kiều, Văn tế nghĩa sĩ Cần Giuộc, Tuyên ngôn Độc lập). L'ancienne source thuvienphapluat.vn renvoie 403 ; remplacer par celle-ci. Critère canon, pas de ventes. Truyện Kiều est un poème narratif : accepté (poésie)."
+  },
+  "KH": {
+   "verdict": "A",
+   "value": "Tum Teav : partie obligatoire du programme national du secondaire cambodgien depuis les années 1950",
+   "source_url": "https://en.wikipedia.org/wiki/Tum_Teav",
+   "page_ouverte": true,
+   "note": "Page Wikipédia ouverte, phrase confirmée mot pour mot (« compulsory part of the Cambodian secondary national curriculum since the 1950s »). Wikipédia reste une source secondaire : aucune source ministérielle trouvée. A acceptable, ou B si l'on exige une source primaire."
+  },
+  "CI": {
+   "verdict": "A",
+   "value": "Les Soleils des indépendances (Kourouma) : œuvre intégrale au programme de français du second cycle ivoirien (liste des manuels agréés 2023-2024 du ministère de l'Éducation nationale de Côte d'Ivoire, littérature africaine) ; fiche pédagogique officielle « Étude de l'œuvre intégrale » de la Coordination nationale de français (Terminale)",
+   "source_url": "https://www.fomesoutra.com/les-livres/tres-important-info-education/textes-officiels-2024-2025/18414-liste-manuels-agrees-et-recommandes-by-tehua/file",
+   "page_ouverte": true,
+   "note": "PDF ouvert : le titre figure sous « Œuvres intégrales, 1. Littérature africaine » (éditions du Seuil), sous en-tête République de Côte d'Ivoire, ministère de l'Éducation nationale. Remplace la source « programmes d'Afrique » (numilog), qui ne vaut pas pour la Côte d'Ivoire. Complément : article universitaire (cpp.numerev.com, 2076) parle d'une « longévité inégalée au programme de français des lycées en Côte d'Ivoire » (extrait de recherche seulement). Le tirage de 60 000 exemplaires est français et ne doit plus servir de valeur. Le site fomesoutra republie des documents officiels, il n'est pas lui-même le ministère."
+  },
+  "HT": {
+   "verdict": "B",
+   "value": "Gouverneurs de la rosée : « sans doute l'écrivain haïtien le plus lu et le plus connu » (éditeur Mémoire d'encrier) ; traduit en plus d'une vingtaine de langues (Mémoire d'encrier), au moins 19 selon l'étude de traductions d'Elisabeth Bladh",
+   "source_url": "https://memoiredencrier.com/catalogue/gouverneurs-de-la-rosee/",
+   "page_ouverte": false,
+   "note": "Extrait de recherche seulement. Meilleure source que la fiche Amazon : l'éditeur haïtiano-québécois et une étude universitaire (https://usv.ro/fisiere_utilizator/file/atelierdetraduction/arhive/AT/AT%20NUMEROS/AT%2015/15_113-132_Elisabeth%20Bladh%20(Su%C3%A8de)%20-%20Gouverneurs%20de%20la%20ros%C3%A9e%20de%20Jacques....pdf). Aucun chiffre de ventes, aucun programme scolaire haïtien trouvé qui le nomme : reste B. Wikipédia fr (page ouverte) n'a pas de phrase du type « le plus lu »."
+  },
+  "SR": {
+   "verdict": "B",
+   "value": "Hoe duur was de suiker ? (McLeod) : plus de 12 000 exemplaires vendus à Paramaribo peu après 1987 (recension Conserve) ; l'autrice cite plus de 100 000 exemplaires vendus au Suriname, « le livre le plus vendu de tous les temps » (Waterkant, 2013)",
+   "source_url": "https://www.conserve.nl/conserves-leessite/hoe-duur-was-de-suiker",
+   "page_ouverte": false,
+   "note": "Extraits de recherche seulement (waterkant.net renvoie 403 au téléchargement direct). Chiffres divergents selon la source : 12 000 (début), 20 000 (étude de 1999), 50 000 (ANP 2011), 100 000 (autrice, 2013), 150 000 et « lecture obligatoire dans les écoles » (embassynews.info, 2025, source faible). Waterkant : https://www.waterkant.net/suriname/2013/09/17/hoe-duur-was-de-suiker-van-boek-tot-film-hoe-gaat-dat. Passerait en A si l'on accepte le chiffre de l'autrice rapporté par la presse et qu'on ouvre la page ; sinon rester B avec la fourchette. Le chiffre d'Amazon n'est plus nécessaire."
+  },
+  "ET": {
+   "verdict": "A",
+   "value": "Fikir Eske Mekabir (Haddis Alemayehu) : placé 1er des livres préférés de tous les temps (43 % des citations, 29 % selon le texte) dans une enquête de lecteurs à Bahir Dar ; onze éditions ; au programme de littérature amharique du secondaire",
+   "source_url": "https://ejol.aau.edu.et/index.php/EJOLL/article/download/1152/922/1778",
+   "page_ouverte": false,
+   "note": "Extrait de recherche seulement (OCR bruité : « 43 readers, 29 % of the ratings ») ; l'échantillon est local (Bahir Dar, groupes lettrés), donc ce n'est pas un sondage national : à présenter comme canon + indice de lecture, pas comme sondage. Autres sources : thèse AAU (https://etd.aau.edu.et/server/api/core/bitstreams/33fa0d55-8931-4f17-9e0a-323b8e3db938/content, « only Ethiopian novel published eleven times »), Fortune/Addis Tibeb (https://abiy.wordpress.com/2017/05/14/fikir-eske-mekabir-hit-book-sale-record-following-release-of-teddy-afros-album : 10 000 exemplaires mis sur le marché en 2017). Le blog Addis Journal dit « utilisé comme texte au programme depuis peu après sa parution » mais reste un blog. Verdict prudent : B si l'on veut une source ministérielle (aucune trouvée)."
+  }
+ },
+ "series": {
+  "ID": {
+   "verdict": "A",
+   "value": "Ikatan Cinta : rating 14,8 et audience share 51,5 % le 23/02/2021 (Nielsen, chiffres de MNC Pictures) ; « sinetron au plus haut rating depuis 2005 » ; record MURI (share supérieur à 40 % pendant 100 jours)",
+   "source_url": "https://mncpictures.com/detail-blog/Sukses-Menghibur-dan-Berprestasi,-Serial-Ikatan-Cinta-Raih-Rekor-MURI",
+   "page_ouverte": false,
+   "note": "Page katadata OUVERTE mais elle ne donne pas 14,8 : elle dit rating 12,0 en 2021 (moyenne annuelle, Nielsen via MNC) et 5,2 pour le 2e (Amanah Wali 4). Le 14,8 / 51,5 % vient de MNC Pictures (producteur) et de la presse (Riau Pos, Sindonews, Tribun, extraits de recherche). Le superlatif est limité à « depuis 2005 » : ne pas écrire « record absolu ». Chiffre du producteur, donc A avec réserve ; à noter dans la valeur : source MNC. Autre indication : 12,0 de moyenne 2021 (https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/cf50406d670ea40/termasuk-ikatan-cinta-ini-5-sinetron-yang-memperoleh-rating-tertinggi-di-indonesia)."
+  },
+  "NO": {
+   "verdict": "A",
+   "value": "Kampen om tungtvannet : 1 346 000 téléspectateurs en moyenne par épisode, 1,6 à 1,7 million avec enregistrement et web ; « la série la plus regardée de ce millénaire » (analyste en chef de NRK, Kristian Tolonen)",
+   "source_url": "https://www.aftenposten.no/kultur/i/ly2y/tungtvannet-mest-sette-tv-serie-i-vaart-aartusen",
+   "page_ouverte": true,
+   "note": "Page Aftenposten (02/02/2015) ouverte, citations confirmées. Réserves : « programserie » (pas seulement fiction) depuis l'an 2000, le dernier épisode dépasse 1,3 million ; Aftenposten dit que Tande P (début des années 1990, divertissement) avait fait mieux. Le chiffre est de la mesure NRK (TNS Gallup). Coproduction : choix déjà arbitré."
+  },
+  "NZ": {
+   "verdict": "B",
+   "value": "Outrageous Fortune : finale vue par 724 980 personnes (18,1 % des 5 ans et plus, Nielsen), 40,8 % de part ; record de la série, battant le précédent (première de la dernière saison) de plus de 10 000 spectateurs",
+   "source_url": "https://www.stuff.co.nz/the-press/news/4327291/Outrageous-finale",
+   "page_ouverte": true,
+   "note": "Page Stuff (09/11/2010, Will Harvie) ouverte via la recherche : le chiffre 724 980 et 18,1 % sont exacts, mais l'article ne dit PAS « émission néo-zélandaise la plus regardée par une large marge » ; il cite seulement un fondateur de Throng pour « the biggest rating show in NZ ». Cette expression est à retirer de la valeur. Le téléchargement direct ne rend qu'un titre (page à script). Autres sources : Wikipédia (liste des épisodes, 724,98 milliers), stoppress.co.nz (24,8 de rating sur 18-49, 51,5 % de part). Le texte de The Spinoff dit que la série fut la 3e émission la plus vue de 2007 derrière la Coupe du monde de rugby et CSI. Pas de classement national tous genres : B pour le superlatif, le chiffre reste solide."
+  },
+  "PL": {
+   "verdict": "A",
+   "value": "Ranczo : 8,7 millions de téléspectateurs en moyenne après trois épisodes de la 4e saison (AGB Nielsen, TVP 1, 47,74 % de part, mars 2009)",
+   "source_url": "https://www.press.pl/tresc/16615,czwarta-seria-rancza-w-tvp-1-ma-srednio-8_7-mln-widzow",
+   "page_ouverte": true,
+   "note": "Page press.pl ouverte : 8,7 M, AGB Nielsen, 47,74 % de part, confirmés. La page ne dit pas que c'est la série la plus regardée de tous les temps ; le chiffre vaut pour l'ère de mesure Nielsen. Le chiffre de 8,28 M de moyenne de saison et 7,3 M (6e saison) viennent de recherche, non rouverts. Les séries d'avant la mesure (Polskie drogi, Czterej pancerni) n'ont pas de chiffre comparable : formuler « plus forte audience mesurée connue »."
+  },
+  "BR": {
+   "verdict": "changer",
+   "value": "Roque Santeiro (Globo, 1985-1986) : 74 points d'audience en moyenne (Ibope, Grande São Paulo), plus forte audience de l'histoire des telenovelas ; le dernier épisode aurait atteint 96 points (Boni) ; Avenida Brasil (2012) : 50,9 points au dernier épisode",
+   "source_url": "https://pt.wikipedia.org/wiki/Lista_de_telenovelas_brasileiras_com_maior_audi%C3%AAncia",
+   "page_ouverte": false,
+   "note": "Page UOL (19/10/2012) ouverte : Avenida Brasil, 50,9 points, pic 53,8, 72 % de part, « maior audiência da TV no ano », sans affirmer un record historique. Les listes trouvées (extraits de recherche : pt.wikipedia, Folha https://www1.folha.uol.com.br/webstories/entretenimento/2025/01/saiba-quais-sao-as-novelas-de-maior-audiencia-da-tv-brasileira, O Povo) placent Roque Santeiro en tête (74 points de moyenne), puis Tieta (65) et Top Model (64), Vale Tudo ayant 81 points au dernier épisode ; Avenida Brasil n'est pas dans le haut du classement. Chiffres discutés selon la source (Aguinaldo Silva : 67 de moyenne ; Boni : 96 au final, pics de 100 %). Œuvre nationale, en portugais, TMDB id non cherché. Demande à rouvrir la page pt.wikipedia avant de basculer. Alternative sans conflit : garder Avenida Brasil en B avec la mention « plus forte audience de l'année 2012 »."
+  },
+  "RO": {
+   "verdict": "A",
+   "value": "Las Fierbinți : programme le plus regardé du premier trimestre 2024 en Roumanie, 12,9 points de rating et 28,3 % de part au niveau national, plus de 2,2 millions de spectateurs par minute (Pro TV) ; record 2012 : près de 3 millions à la minute de pointe",
+   "source_url": "https://www.protv.ro/articol/99504-grupul-pro-cea-mai-mare-cota-de-piata-trimestriala-din-ultimii-10-ani-aleksandras-cesnavicius-ceo-pro-tv-aproape-15-milioane-de-romani-au-urmarit-cel-putin-o-ora-programele-grupului",
+   "page_ouverte": false,
+   "note": "Page Ziarul Financiar 2012 déjà ouverte : le superlatif est borné à « cible de Pro TV depuis l'introduction du peoplemeter », comme écrit dans la fiche. Source plus récente (extrait de recherche protv.ro, 22/04/2024) : la série est le programme le plus regardé du trimestre sur la cible commerciale et sur l'ensemble du pays. Autre page Pro TV 2012 : https://www.protv.ro/emisiuni/las-fierbinti/articol/20577-record-de-audienta-pentru-las-fierbinti-aproape-3-milioane-de-romani-au-stat-cu-ochii-pe-experimentul. Toutes sont des communiqués de la chaîne qui diffuse la série (non indépendants). A maintenu, avec la mention que les chiffres viennent de Pro TV."
+  }
+ }
+}

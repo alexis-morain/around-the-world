@@ -315,19 +315,7 @@
       "level": "none",
       "note": "The Bone People : environ 250 000 exemplaires (Scoop, 2009), mais aucune source ne le donne comme le plus vendu ; Heather Morris sans chiffre néo-zélandais."
     },
-    "series": {
-      "level": "A",
-      "title_original": "Outrageous Fortune",
-      "title_fr": "Outrageous Fortune",
-      "title_en": "Outrageous Fortune",
-      "year": 2005,
-      "language": "en",
-      "tmdb_id": 1799,
-      "metric": "ratings",
-      "value": "finale vue par 724 980 personnes (18,1 % de la population de 5 ans et plus, Nielsen) ; émission néo-zélandaise la plus regardée par une large marge",
-      "source_url": "https://www.stuff.co.nz/the-press/news/4327291/Outrageous-finale",
-      "note": "Chiffre lu dans l'extrait de recherche Stuff (la page ne s'est pas chargée) ; second article cité : theragblog (700 000 vues)."
-    }
+    "series": {"level": "A", "title_original": "Outrageous Fortune", "title_fr": "Outrageous Fortune", "title_en": "Outrageous Fortune", "year": 2005, "language": "en", "tmdb_id": 1799, "metric": "ratings", "value": "Outrageous Fortune : finale vue par 724 980 personnes (18,1 % des 5 ans et plus, Nielsen), 40,8 % de part ; record de la série, battant le précédent (première de la dernière saison) de plus de 10 000 spectateurs", "source_url": "https://www.stuff.co.nz/the-press/news/4327291/Outrageous-finale", "note": "Page Stuff (09/11/2010, Will Harvie) ouverte via la recherche : le chiffre 724 980 et 18,1 % sont exacts, mais l'article ne dit PAS « émission néo-zélandaise la plus regardée par une large marge » ; il cite seulement un fondateur de Throng pour « the biggest rating show in NZ ». Cette expression est à retirer de la valeur. Le téléchargement direct ne rend qu'un titre (page à script). Autres sources : Wikipédia (liste des épisodes, 724,98 milliers), stoppress.co.nz (24,8 de rating sur 18-49, 51,5 % de part). Le texte de The Spinoff dit que la série fut la 3e émission la plus vue de 2007 derrière la Coupe du monde de rugby et CSI. Pas de classement national tous genres : B pour le superlatif, le chiffre reste solide."}
   },
   {
     "iso2": "PW",

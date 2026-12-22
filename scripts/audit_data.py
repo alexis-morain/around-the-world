@@ -139,7 +139,7 @@ def main():
                 add("film_annee_vide", iso)
             if not (x["poster"] or x["poster_url"]):
                 add("film_sans_affiche", iso)
-            if not x["overview_fr"]:
+            if not (x["overview_fr"] or x.get("overview_fr_tr")):
                 add("film_sans_resume_fr", iso)
             if not x["overview_en"]:
                 add("film_sans_resume_en", iso)
@@ -186,7 +186,7 @@ def main():
                 add("livre_annee_vide", iso)
             if not b["cover"]:
                 add("livre_sans_couverture", iso)
-            if not b.get("overview_fr"):
+            if not (b.get("overview_fr") or b.get("overview_fr_tr")):
                 add("livre_sans_resume_fr", iso)
             if not b.get("overview_en"):
                 add("livre_sans_resume_en", iso)
@@ -219,7 +219,7 @@ def main():
                 add("serie_sans_affiche", iso)
             if not s.get("tmdb_id"):
                 add("serie_sans_tmdb_id", iso)
-            if not s.get("overview_fr"):
+            if not (s.get("overview_fr") or s.get("overview_fr_tr")):
                 add("serie_sans_resume_fr", iso)
             if not s.get("overview_en"):
                 add("serie_sans_resume_en", iso)

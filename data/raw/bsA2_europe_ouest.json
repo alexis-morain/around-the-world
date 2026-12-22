@@ -1,20 +1,7 @@
 [
   {
     "iso2": "ES",
-    "book": {
-      "level": "A",
-      "title_original": "La catedral del mar",
-      "title_fr": "La Cathédrale de la mer",
-      "title_en": "Cathedral of the Sea",
-      "author": "Ildefonso Falcones",
-      "year": 2006,
-      "language": "es",
-      "wikidata": "Q2081254",
-      "metric": "survey",
-      "value": "2e livre préféré des lecteurs espagnols (Barómetro de Hábitos de Lectura y Compra de Libros en España 2019, 5 022 entretiens), juste derrière Los pilares de la tierra de Ken Follett (auteur britannique, écarté) ; Don Quichotte est 4e",
-      "source_url": "https://www.huffingtonpost.es/entry/los-diez-libros-favoritos-de-los-lectores-espanoles-segun-adultos-y-ninos-ganan-los-bestsellers_es_5e559cf8c5b6fc7a9e367c31.html",
-      "note": "Extrait de résultat de recherche seulement (la page n'a pas pu être rechargée). Le baromètre est celui de la Federación de Gremios de Editores de España. Œuvre espagnole la mieux classée du sondage ; Don Quichotte reste le candidat canon."
-    }
+    "book": {"level": "A", "title_original": "La catedral del mar", "title_fr": "La Cathédrale de la mer", "title_en": "Cathedral of the Sea", "author": "Ildefonso Falcones", "year": 2006, "language": "es", "wikidata": "Q2081254", "metric": "survey", "value": "La catedral del mar (Falcones) : 2e livre préféré des lecteurs espagnols, derrière la saga Les Piliers de la terre (Follett, britannique, écarté) ; Don Quichotte 4e (Barómetro de Hábitos de Lectura y Compra de Libros 2019, FGEE)", "source_url": "https://www.gremieditors.cat/wp-content/uploads/2020/02/200221PRE-FGEE-Ha%CC%81bitos-lectura-presentacio%CC%81n.pdf", "note": "Le PDF de la FGEE (diaporama des résultats 2019) est ouvert : classement « Libros favoritos de todos los que ha leído en su vida » 1 Pilares de la tierra, 2 La catedral del mar, 3 Harry Potter, 4 Don Quijote. La page HuffPost renvoie 403, mais WMagazín et El Independiente donnent le même classement. Réserve : sur les livres LUS en 2019, La catedral del mar n'est que 7e (Patria d'Aramburu 1er) ; le critère retenu reste le « préféré de toute une vie »."}
   },
   {
     "iso2": "IT",
@@ -160,19 +147,7 @@
       "source_url": "https://www.nrk.no/kultur/her-er-vinneren-1.2583119",
       "note": "Page NRK ouverte (classement complet). Écart de quelques dizaines de voix avec Markens Grøde ; l'auteur lui-même juge la consultation peu sérieuse. Remplace Sofies verden (chiffre mondial)."
     },
-    "series": {
-      "level": "A",
-      "title_original": "Kampen om tungtvannet",
-      "title_fr": "Opération Eau lourde",
-      "title_en": "The Heavy Water War",
-      "year": 2015,
-      "language": "no",
-      "tmdb_id": null,
-      "metric": "ratings",
-      "value": "1,346 million de téléspectateurs en moyenne par épisode en direct, 1,6 à 1,7 million avec enregistrement et web ; « série la plus regardée de ce millénaire » selon l'analyste en chef de NRK (TNS Gallup)",
-      "source_url": "https://www.aftenposten.no/kultur/i/ly2y/tungtvannet-mest-sette-tv-serie-i-vaart-aartusen",
-      "note": "Page Aftenposten (02/02/2015) vue en extrait de recherche ; le chiffre 1,7 M est confirmé par le rapport annuel NRK 2015 (TNS Gallup). La série Tande på programmet (2 M, 1992) est un divertissement, pas une fiction. Série coproduite (NRK, Norvège/Danemark/Royaume-Uni), tournée en norvégien, allemand et anglais. Id TMDB non trouvé."
-    }
+    "series": {"level": "A", "title_original": "Kampen om tungtvannet", "title_fr": "Opération Eau lourde", "title_en": "The Heavy Water War", "year": 2015, "language": "no", "tmdb_id": null, "metric": "ratings", "value": "Kampen om tungtvannet : 1 346 000 téléspectateurs en moyenne par épisode, 1,6 à 1,7 million avec enregistrement et web ; « la série la plus regardée de ce millénaire » (analyste en chef de NRK, Kristian Tolonen)", "source_url": "https://www.aftenposten.no/kultur/i/ly2y/tungtvannet-mest-sette-tv-serie-i-vaart-aartusen", "note": "Page Aftenposten (02/02/2015) ouverte, citations confirmées. Réserves : « programserie » (pas seulement fiction) depuis l'an 2000, le dernier épisode dépasse 1,3 million ; Aftenposten dit que Tande P (début des années 1990, divertissement) avait fait mieux. Le chiffre est de la mesure NRK (TNS Gallup). Coproduction : choix déjà arbitré."}
   },
   {
     "iso2": "IE",

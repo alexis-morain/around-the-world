@@ -93,14 +93,7 @@
   },
   {
     "iso2": "CI",
-    "book": {
-      "level": "A", "title_original": "Les Soleils des indépendances", "title_fr": "Les Soleils des indépendances", "title_en": "The Suns of Independence",
-      "author": "Ahmadou Kourouma", "year": 1968, "language": "fr", "wikidata": "",
-      "metric": "canon",
-      "value": "inscrit au programme des lycées d'Afrique ; plus de 60 000 exemplaires tirés en France de 1970 à 1984",
-      "source_url": "https://excerpts.numilog.com/books/9782850493157.pdf",
-      "note": "Programme d'Afrique en général (pas une liste ivoirienne), ventes françaises. Afrique-sur7 (2026) dit que ses romans sont aux programmes scolaires. Remplace Dadié (choix automatique). Publié à Montréal en 1968, Seuil 1970. QID non vérifié."
-    },
+    "book": {"level": "A", "title_original": "Les Soleils des indépendances", "title_fr": "Les Soleils des indépendances", "title_en": "The Suns of Independence", "author": "Ahmadou Kourouma", "year": 1968, "language": "fr", "wikidata": "", "metric": "canon", "value": "Les Soleils des indépendances (Kourouma) : œuvre intégrale au programme de français du second cycle ivoirien (liste des manuels agréés 2023-2024 du ministère de l'Éducation nationale de Côte d'Ivoire, littérature africaine) ; fiche pédagogique officielle « Étude de l'œuvre intégrale » de la Coordination nationale de français (Terminale)", "source_url": "https://www.fomesoutra.com/les-livres/tres-important-info-education/textes-officiels-2024-2025/18414-liste-manuels-agrees-et-recommandes-by-tehua/file", "note": "PDF ouvert : le titre figure sous « Œuvres intégrales, 1. Littérature africaine » (éditions du Seuil), sous en-tête République de Côte d'Ivoire, ministère de l'Éducation nationale. Remplace la source « programmes d'Afrique » (numilog), qui ne vaut pas pour la Côte d'Ivoire. Complément : article universitaire (cpp.numerev.com, 2076) parle d'une « longévité inégalée au programme de français des lycées en Côte d'Ivoire » (extrait de recherche seulement). Le tirage de 60 000 exemplaires est français et ne doit plus servir de valeur. Le site fomesoutra republie des documents officiels, il n'est pas lui-même le ministère."},
     "series": {"level": "none", "title_original": "", "title_fr": "", "title_en": "", "year": null, "language": "", "tmdb_id": null, "metric": "", "value": "", "source_url": "", "note": "Invisibles (Canal+, 2018) est la plus primée mais aucune audience n'est publiée. Pas de source de classement."}
   },
   {

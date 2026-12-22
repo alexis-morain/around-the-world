@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-22",
+  "pays": {
+    "DE": {
+      "decision": "ajuster",
+      "title_original": "Die Trapp-Familie",
+      "year": 1956,
+      "metric": "admissions",
+      "value": "26 841 777 (Allemagne de l'Ouest, cumul de toutes les exploitations)",
+      "source_url": "https://www.insidekino.com/DJahr/DAlltimeDeutsch50.htm",
+      "runner_up": "08/15 (1954), 14 590 136 ; Der Hauptmann von Köpenick (1956), 14 567 029",
+      "page_ouverte": true,
+      "note": "Chiffre exact de la liste InsideKino (rang 1), repris par Filmstarts (26,84 M de billets, 2e plus gros succès de l'histoire de la RFA derrière Le Livre de la jungle). Le total est un chiffre d'époque marqué d'une étoile dans la source (sens de l'étoile non lu), donc à présenter comme un cumul de référence, pas un relevé officiel. Der Schuh des Manitu (2001) : 11 723 118 entrées, record depuis 1990. Film de RFA ; Die Geschichte vom kleinen Muck (RDA, 1953) non comparé."
+    },
+    "US": {
+      "decision": "ajuster",
+      "title_original": "Gone with the Wind",
+      "year": 1939,
+      "metric": "admissions",
+      "value": "202 286 200 (estimation Box Office Mojo, États-Unis et Canada, toutes ressorties cumulées)",
+      "source_url": "https://www.boxofficemojo.com/chart/top_lifetime_gross_adjusted/?adjust_gross_to=2022",
+      "runner_up": "Star Wars : Episode IV (1977), 178 119 500 entrées estimées ; en recettes ajustées (dollars de 2022) : 1,895 Md $ contre 1,669 Md $",
+      "page_ouverte": true,
+      "note": "Page Box Office Mojo des recettes ajustées ouverte : rang 1 Autant en emporte le vent, 202 286 200 entrées estimées, 200,9 M$ de recettes brutes cumulées, 1,895 Md$ ajustés. Le 2e film (Star Wars 1977) vient du même tableau. Le chiffre est une estimation de Box Office Mojo à partir du prix moyen du billet, pas un décompte officiel ; il couvre États-Unis et Canada. Film en anglais, pays anglophone : accepté."
+    },
+    "NO": {
+      "decision": "garder",
+      "title_original": "Flåklypa Grand Prix",
+      "year": 1975,
+      "metric": "admissions",
+      "value": "entre 3,5 M et 5,5 M selon les sources (aucune statistique officielle)",
+      "source_url": "https://no.wikipedia.org/wiki/Bestselgende_norske_filmer",
+      "runner_up": "Operasjon Løvsprett (1962), 1 630 000 ; puis Støv på hjernen (1959), 1 500 000",
+      "page_ouverte": true,
+      "note": "Wikipédia norvégienne (liste, page ouverte) : 3 500 000 billets, d'après une analyse de VG de 2009, en précisant qu'il n'existe pas de statistique officielle pour le XXe siècle. La page du film dit « environ 5 millions » (antatt), norskfilm.org et Odeon 5,5 millions (extraits de recherche, pages non ouvertes). Aucun chiffre ne peut être tranché : afficher « plus de 3,5 M, selon les sources jusqu'à 5,5 M ». Dans tous les cas le film est loin devant le 2e (1,63 M). Depuis 2001, les chiffres exacts viennent de Film & Kino ; Max Manus (2008) a dépassé 1 M."
+    },
+    "CM": {
+      "decision": "ajuster",
+      "title_original": "Paris à tout prix",
+      "year": 2007,
+      "metric": "admissions",
+      "value": "70 000 (Coulon, 2011) ; Africiné : 48 000 en deux mois dont 26 000 en deux semaines",
+      "source_url": "https://shs.cairn.info/revue-afrique-contemporaine1-2011-2-page-91",
+      "runner_up": "non trouvé",
+      "page_ouverte": true,
+      "note": "Africiné (page ouverte) : « bat le record des entrées au cinéma au Cameroun », 48 000 entrées en deux mois. Coulon, Afrique contemporaine 2011 (extrait de recherche) : 70 000 entrées, dont 25 000 en deux semaines à Douala, Yaoundé et Bafoussam ; Wikipédia FR : 70 000 en 2008. Les deux chiffres ne sont pas contradictoires (durées différentes) mais aucun n'est un relevé officiel : le pays n'a aucun suivi du box-office. Ne plus écrire « environ 70 000 (estimation) » sans citer la source de chaque chiffre. Pas de 2e film chiffré."
+    },
+    "PH": {
+      "decision": "ajuster",
+      "title_original": "Hello, Love, Again",
+      "year": 2024,
+      "metric": "gross",
+      "value": "plus d'1 Md ₱ en salles aux Philippines (franchi début décembre 2024) ; total final non trouvé",
+      "source_url": "https://philnews.ph/2024/12/02/kathden-movie-hello-love-again-gross-and-achievements",
+      "runner_up": "Rewind (2023), 848 M ₱ (Philstar : 815 M ₱)",
+      "page_ouverte": false,
+      "note": "Plus besoin de déduire du mondial : PhilNews (2 déc. 2024, extrait de recherche) écrit que le film « a franchi 1 Md ₱ au box-office local » et 1,4 Md ₱ dans le monde ; Inquirer (page ouverte, 17 nov. 2024) donne 1,06 Md ₱ en local, mais ce chiffre est incohérent avec ABS-CBN (566 M ₱ le 19 nov.) et Philstar (930 M ₱ le 23 nov.), donc écarté. Le total local final n'est pas publié à ma connaissance. Écrire « plus d'1 Md ₱ ». Le 1,6 Md ₱ de Wikipédia est mondial."
+    },
+    "AZ": {
+      "decision": "garder",
+      "title_original": "Tağıyev",
+      "year": 2024,
+      "metric": "admissions",
+      "value": "plus de 200 000 (les quatre films cumulés)",
+      "source_url": "https://report.az/medeniyyet-siyaseti/tagiyev-kinoteatrlarda-en-cox-baxilan-azerbaycan-filmi-olub",
+      "runner_up": "Thyme (150 000 à 180 000 selon kinoyazar.az, non revérifié)",
+      "page_ouverte": false,
+      "note": "Report.az, Yeni Sabah, Tan.az, Azertag et Oxu.az (4 août 2026, extraits de recherche) répètent le même communiqué : « plus de 200 000 spectateurs », « film azerbaïdjanais le plus vu », statistique des salles. Aucun chiffre ne sépare les quatre parties. Rien de plus précis trouvé : garder « plus de 200 000 », avec la mention tétralogie."
+    },
+    "LV": {
+      "decision": "ajuster",
+      "title_original": "Straume",
+      "year": 2024,
+      "metric": "admissions",
+      "value": "377 577 (173 538 en 2024 + 204 039 en 2025)",
+      "source_url": "https://nkc.gov.lv/lv/skatitakas-filmas-kinoteatros",
+      "runner_up": "Dvēseļu putenis (2019), 255 541 entrées",
+      "page_ouverte": true,
+      "note": "Page du Centre national du cinéma (NKC) ouverte : Straume 173 538 entrées en 2024 et 204 039 en 2025 ; la somme (377 577) est mon calcul et coïncide avec le total du fil Box Office Theory (377 577 / 2 082 943 €). Wikipédia anglaise dit « plus de 306 000 » (chiffre plus ancien). Le 2e, Dvēseļu putenis (2019) : 255 541 entrées d'après le fil Box Office Theory (extrait, non vérifié sur le NKC) ; Satori donnait 207 892 en cinq semaines. Film sans dialogue, coproduction Lettonie, France, Belgique, réalisateur letton : conservé."
+    },
+    "MK": {
+      "decision": "garder",
+      "title_original": "Бал-Кан-Кан",
+      "year": 2005,
+      "metric": "admissions",
+      "value": "plus de 100 000",
+      "source_url": "https://filmneweurope.com/news/macedonia-news/item/127776-box-office-the-wedding-becomes-one-of-north-macedonia-s-most-watched-films-of-all-time",
+      "runner_up": "non trouvé",
+      "page_ouverte": true,
+      "note": "FilmNewEurope (2 avril 2026, page ouverte) : Bal-Can-Can « reste le film national le plus vu de tous les temps, avec plus de 100 000 entrées ». Aucun total plus précis ni 2e film national trouvé ; The Wedding (Svadba, 2026, 59 802 entrées au 18 mars) est un film croate distribué en Macédoine, pas un film macédonien. Bal-Can-Can est une coproduction avec l'Italie, réalisateur macédonien."
+    },
+    "MD": {
+      "decision": "garder",
+      "title_original": "Carbon",
+      "year": 2022,
+      "metric": "admissions",
+      "value": "plus de 150 000 (chiffre des producteurs)",
+      "source_url": "https://diez.md/2024/11/18/carbon-a-facut-istorie-cea-mai-mare-premiera-online-a-unui-film-moldovenesc-a-fost-vizionata-de-aproximativ-100-000-de-oameni",
+      "runner_up": "non trouvé",
+      "page_ouverte": false,
+      "note": "Wikipédia (ro, en), diez.md, nordnews.md : « plus de 150 000 spectateurs », record depuis l'indépendance, 24 mois en salles, plus de 1 500 projections. Jurnal.md donnait 67 000 après trois mois. Source du total : les producteurs, pas un registre. Aucun autre film moldave chiffré, donc pas de 2e film."
+    },
+    "PA": {
+      "decision": "garder",
+      "title_original": "Chance",
+      "year": 2009,
+      "metric": "admissions",
+      "value": "plus de 140 000 (130 000 relevés par La Prensa en cours d'exploitation)",
+      "source_url": "https://es.wikipedia.org/wiki/Abner_Benaim",
+      "runner_up": "non trouvé",
+      "page_ouverte": false,
+      "note": "Wikipédia ES : « plus de 140 000 spectateurs dans les salles panaméennes et plus d'un demi-million dans la région ». La Prensa (« Los avances de Chance », extrait) : 130 000 spectateurs à ce moment. Pas de registre officiel trouvé ; pas de 2e film panaméen chiffré. Coproduction Panama, Colombie, réalisateur panaméen."
+    },
+    "RS": {
+      "decision": "changer",
+      "title_original": "Зона Замфирова",
+      "year": 2002,
+      "metric": "admissions",
+      "value": "1 080 857",
+      "source_url": "https://n1info.rs/kultura/10-najgledanijih-domacih-filmova-u-bioskopima-u-ovom-veku",
+      "runner_up": "Toma (2021), 675 319 ; Mi nismo anđeli 2, 657 143 ; Južni vetar, 618 415 ; Ivkova slava, 617 553 ; Munje, 571 341 ; Montevideo, Bog te video (2010), 516 124",
+      "page_ouverte": true,
+      "note": "N1 (2 janvier 2024, page ouverte), d'après le Centre du film de Serbie (FCS) : Zona Zamfirova est le film national le plus vu en salles depuis 2000, avec 1 080 857 spectateurs. Montevideo, Bog te video n'est que 7e (516 124 ; le chiffre de 520 000 de Wikipédia est proche). Nedelja (2024) : 347 622 à 347 541 selon les sources. Film en serbe de Zdravko Šotra, comédie historique. Les films de l'ère yougoslave ne sont pas comparés (liste FCS limitée à 2000-2023). À renseigner côté titre FR : Zona Zamfirova."
+    },
+    "UY": {
+      "decision": "garder",
+      "title_original": "En la puta vida",
+      "year": 2001,
+      "metric": "admissions",
+      "value": "environ 140 000 à 150 000 selon les sources",
+      "source_url": "https://elpais.com.uy/domingo/el-cine-adquiere-fuerza",
+      "runner_up": "El baño del Papa (2007), environ 68 000",
+      "page_ouverte": false,
+      "note": "El País Uruguay : « la película uruguaya más taquillera de todos los tiempos, 140 000 spectateurs » (extrait) ; un autre article d'El País : « jamais plus un film uruguayen n'a réuni les 150 000 spectateurs d'En la puta vida » (extrait). Cinemateca, 2026 : « la plus vue du cinéma uruguayen ». Pas de total plus précis trouvé ; garder la fourchette."
+    },
+    "SK": {
+      "decision": "ajuster",
+      "title_original": "Sviňa",
+      "year": 2020,
+      "metric": "admissions",
+      "value": "396 009",
+      "source_url": "https://sfu.sk/prezentacia/statistiky-a-fakty-2022",
+      "runner_up": "Fontána pre Zuzanu 2 (1993), 343 206 ; Bathory (2008), 432 300 exclu (coproduction tournée en anglais)",
+      "page_ouverte": true,
+      "note": "Institut du film slovaque (page ouverte) : Sviňa 396 009 entrées pour 2 528 529 €, 2e du top 10 des films slovaques 1993-2022 derrière Bathory (432 300). Rapport CED Slovakia 2020 (extrait) : 395 604 en 2020 seulement. Prendre 396 009, total cumulé SFÚ. Le 2e film en langue slovaque, hors Bathory, est Fontána pre Zuzanu 2 (343 206), puis Všetko alebo nič (2017, 341 016)."
+    },
+    "BE": {
+      "decision": "garder",
+      "title_original": "Loft",
+      "year": 2008,
+      "metric": "admissions",
+      "value": "1 194 434",
+      "source_url": "https://vaf.be/nieuws/loft-meest-succesvolle-belgische-bioscoopfilm-ooit",
+      "runner_up": "Koko Flanel (1990), 1 082 000 ; puis Hector (1987), 933 000",
+      "page_ouverte": false,
+      "note": "VAF (titre de l'article : « Loft, film belge le plus réussi de tous les temps », extrait) et HLN (liste du VAF : 1. Loft 1 194 434 ; 2. Koko Flanel 1 082 000 ; 3. Hector 933 000). Le VAF donne 1 082 480 pour Koko Flanel en 2008 (GVA). Aucun film francophone belge n'approche ces chiffres dans les listes lues. L'URL de source Wikipédia peut être remplacée par celle du VAF."
+    },
+    "BG": {
+      "decision": "garder",
+      "title_original": "Гунди – легенда за любовта",
+      "year": 2024,
+      "metric": "admissions",
+      "value": "733 270 (fin janvier 2025)",
+      "source_url": "https://en.wikipedia.org/wiki/Gundi:_Legend_of_Love",
+      "runner_up": "Мисия Лондон (2010), 376 809",
+      "page_ouverte": false,
+      "note": "Le 2e film vient de la note déjà dans films.json (contrôle du 27/11, blagoevgrad24.bg et Mediapool), non revérifié aujourd'hui. Les films d'avant 1989 n'ont pas de chiffres comparables."
+    },
+    "IE": {
+      "decision": "ajuster",
+      "title_original": "The Guard",
+      "year": 2011,
+      "metric": "gross",
+      "value": "4,13 M€ au box-office irlandais (Element Pictures, sept. 2011)",
+      "source_url": "https://thejournal.ie/the-guard-is-the-biggest-independent-irish-film-of-all-time-222089-Sep2011",
+      "runner_up": "Mrs Brown's Boys: D'Movie (2014), 3,80 M€ en République d'Irlande (3 801 785 € au 29 août 2014, RTÉ)",
+      "page_ouverte": true,
+      "note": "TheJournal.ie (page ouverte) : 4,13 M€, plus gros succès irlandais indépendant, devant The Wind That Shakes the Barley, In Bruges, Veronica Guerin. Irish Times : « plus de 4 M€ au total ». RTÉ (page ouverte, 30 déc. 2014) : D'Movie « plus de 3,8 M€ en 2014, le film le plus rentable de l'année en Irlande ». Donc The Guard reste devant, de peu (écart d'environ 0,3 M€ : le total final de D'Movie, ressorties comprises, n'est pas publié). Le 4,13 M€ date de septembre 2011 : le total final de The Guard est un peu plus haut. Critère recettes, pas entrées. Coproduction Irlande, Royaume-Uni, réalisateur irlandais, en anglais (pays anglophone). The Commitments (1991) non chiffré."
+    },
+    "LT": {
+      "decision": "ajuster",
+      "title_original": "Pietinia kronikas",
+      "year": 2025,
+      "metric": "admissions",
+      "value": "412 521 (3 144 187 €)",
+      "source_url": "https://lkc.lt/registras-ir-statistika/faktai-ir-statistika",
+      "runner_up": "Tadas Blinda. Pradžia (2011), 303 027 entrées (1 089 031 €)",
+      "page_ouverte": true,
+      "note": "Centre du cinéma lituanien (page ouverte, mise à jour du 12/02/2026) : 1er du top 2025 et du top de tous les temps, 412 521 entrées, 3 144 187 €. Le 2e film national : Tadas Blinda. Pradžia (2011), 303 027 ; viennent ensuite Redirected / Už Lietuvą ! (2014, Lituanie et Royaume-Uni, 292 654) et Tarp pilkų debesų (2018, Lituanie et États-Unis, 262 513). Le « 260 775 sur le 3e week-end » du fichier est donc à retirer."
+    },
+    "CH": {
+      "decision": "garder",
+      "title_original": "Die Schweizermacher",
+      "year": 1978,
+      "metric": "admissions",
+      "value": "942 110 (OFS)",
+      "source_url": "https://linth24.ch/articles/237137-beliebteste-schweizer-filme",
+      "runner_up": "Die Herbstzeitlosen (2006), 596 367 ; Mein Name ist Eugen (2005), 580 870",
+      "page_ouverte": false,
+      "note": "Les deux seconds figurent déjà dans la note de films.json (contrôle du 27/11) ; non revérifiés aujourd'hui. Film en dialecte suisse alémanique."
+    },
+    "SN": {
+      "decision": "garder",
+      "title_original": "Une si longue lettre",
+      "year": 2025,
+      "metric": "press",
+      "value": "record historique d'entrées au Sénégal, sans chiffre : 3 000 billets en quatre jours à la sortie (4 juillet 2025)",
+      "source_url": "https://walf-groupe.com/blog/2025/07/09/avec-3-000-billets-vendus-en-quatre-jours-une-si-longue-lettre-dangele-diabang-se-classe-en-tete-des-nouvelles-sorties-de-films/",
+      "runner_up": "non trouvé",
+      "page_ouverte": false,
+      "note": "Walf (extrait) : 3 000 entrées en quatre jours. France 24, Le Monde, TV5 Monde, Africa Radio (extraits) : en tête du box-office de Dakar tout l'été 2025 devant Jurassic World, Superman, « des milliers de spectateurs », sans total. Aucun total, aucun classement officiel, aucun 2e film sénégalais chiffré trouvé. Reste fragile (A à relire)."
+    },
+    "AR": {
+      "decision": "garder",
+      "title_original": "Relatos salvajes",
+      "year": 2014,
+      "metric": "admissions",
+      "value": "3 945 000 (Ultracine) ; 3 986 372 (INCAA, selon culturageek)",
+      "source_url": "https://otroscines.com/post/ranking-las-20-peliculas-argentinas-mas-vistas-de-los-ultimos-20-anos-en-los-cines",
+      "runner_up": "El clan (2015), 2 610 000 (2 655 000 dans la mise à jour d'otroscines) ; El secreto de sus ojos (2009), 2 470 000",
+      "page_ouverte": true,
+      "note": "Otroscines (page ouverte, classement 2002-2022, source Ultracine) : 1. Relatos salvajes 3 945 000, 2. El clan 2 610 000, 3. El secreto de sus ojos 2 470 000, 4. Metegol 2 115 000. Culturageek (extrait) cite 3 986 372 spectateurs selon l'INCAA. Le total à retenir : environ 3,95 M. Avant 1997 aucun registre fiable (Nazareno Cruz y el lobo, 1975, non comparé)."
+    },
+    "CO": {
+      "decision": "garder",
+      "title_original": "El paseo 4",
+      "year": 2016,
+      "metric": "admissions",
+      "value": "1 652 722",
+      "source_url": "https://elespectador.com/entretenimiento/cine-y-tv/el-paseo-4-la-pelicula-colombiana-mas-taquillera-de-la-historia-article-676144",
+      "runner_up": "Uno al año no hace daño (2014), 1 634 000 ; El paseo (2010), 1 501 806 ; El paseo 2 (2012), 1 431 818",
+      "page_ouverte": true,
+      "note": "El Espectador (page ouverte, début 2017) : El paseo 4 devient le film colombien le plus vu avec 1 652 722 spectateurs, devant Uno al año no hace daño (1 634 000). L'article exclut Colombia magia salvaje (documentaire, 1 654 929 selon Eje 360, jamais classé comme film de salle officiel). Chiffre daté de janvier 2017 : le total final d'El paseo 4 peut être un peu plus haut ; non retrouvé sur Proimágenes."
+    }
+  }
+}

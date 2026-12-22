@@ -1,0 +1,475 @@
+[
+ {
+  "iso2": "BS",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucune œuvre sourcée. Seul candidat connu, l'autobiographie de Sidney Poitier, est exclu (mémoires). La page Wikipédia « Bahamian literature » ne cite que des ouvrages d'histoire et des contes (An Evening in Guanima, de Patricia Glinton-Meicholas), sans signal de popularité."
+  }
+ },
+ {
+  "iso2": "BT",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Candidat : The Circle of Karma (2005) de Kunzang Choden, premier roman en anglais d'une Bhoutanaise, traduit en français (Le Cercle du karma, trad. Sophie Bastide-Foltz, vérifié au catalogue BnF). Wikipédia ne le donne pas comme classique ni livre le plus lu, et la page de l'œuvre n'existe pas ; pas de QID d'œuvre (auteure Q2564291). Source ouverte vue : Wikipédia (auteure), page lue."
+  }
+ },
+ {
+  "iso2": "MM",
+  "book": {
+   "level": "none",
+   "note": "Écarté le 22/12 : titre birman donné de mémoire, traduction française non confirmée. Proposition : {\"title_original\": \"မုန်းလို့မဟုတ်ပါ\", \"title_en\": \"Not Out of Hate\", \"author\": \"Ma Ma Lay\", \"year\": 1955}. Wikipédia (page lue) liste Mone Ywa Mahu (Not Out of Hate, 1955) parmi ses œuvres célèbres et dit que ses pairs la jugent géniale pour des livres « lisibles ». Pas de chiffre de ventes. Traduit en anglais (Margaret Aung-Thwin, éd. Ohio, noté au catalogue BnF) ; pas de traduction française vérifiée sous ce titre (le catalogue BnF liste d'elle Thway : le sang et La mal-aimée, trad. Khin Lay Myint et Jean-Claude Augé, sans confirmer que La mal-aimée en soit la version : à contrôler). Titre birman écrit de mémoire, à vérifier. Pas de QID d'œuvre trouvé (auteure Q6273845)."
+  }
+ },
+ {
+  "iso2": "BN",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Candidat entrevu : Syair Awang Semaun (épopée bruneienne). Pas de page Wikipédia anglaise, aucune source ouverte qui la présente comme classique national, pas de QID."
+  }
+ },
+ {
+  "iso2": "CY",
+  "book": {
+   "level": "A",
+   "title_original": "Η 9η Ιουλίου 1821",
+   "title_fr": "",
+   "title_en": "The 9th of July 1821",
+   "author": "Vasilis Michaelides",
+   "year": 1895,
+   "language": "el",
+   "wikidata": null,
+   "metric": "canon",
+   "value": "œuvre la plus célèbre de Vasilis Michaelides, « considéré par beaucoup comme le poète national de Chypre »",
+   "source_url": "https://en.wikipedia.org/wiki/Vasilis_Michaelides",
+   "note": "Wikipédia (page lue) : « his most famous work, The 9th of July 1821 », poème en dialecte chypriote sur l'exécution des notables chypriotes en 1821. La source dit poète national pour l'auteur, pas pour le poème ; pas de chiffre. Pas de QID d'œuvre trouvé (auteur Q331256). Pas de traduction française au catalogue BnF. Date : composé 1893-1895 selon les notes précédentes, à confirmer.",
+   "weak": true
+  }
+ },
+ {
+  "iso2": "VA",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Seuls textes disponibles : textes pontificaux ou religieux, exclus. Aucune œuvre littéraire."
+  }
+ },
+ {
+  "iso2": "KP",
+  "book": {
+   "level": "A",
+   "title_original": "황진이",
+   "title_fr": "Hwang Jin-i",
+   "title_en": "Hwang Jin-i",
+   "author": "Hong Sok-jung",
+   "year": 2002,
+   "language": "ko",
+   "wikidata": null,
+   "metric": "canon",
+   "value": "roman couronné du prix sud-coréen Manhae en 2005, premier écrivain nord-coréen primé",
+   "source_url": "https://en.wikipedia.org/wiki/Hong_Sok-jung",
+   "note": "Wikipédia (page lue). Roman historique de l'écrivain nord-coréen Hong Sok-jung (né à Séoul en 1941, installé au Nord), distingué hors du pays ; aucun chiffre de lecture en Corée du Nord. Choix fragile, à défaut. Les « classiques » officiels du Nord sont de la propagande, exclue. Pas de QID d'œuvre trouvé (Hwang Jini Q464510 est le personnage historique ; auteur Q3140101). Pas de traduction française vérifiée.",
+   "weak": true
+  }
+ },
+ {
+  "iso2": "ER",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Candidat : A Story of a Conscript (Ghebreyesus Hailu, rédigé en 1927, publié 1949-1950), premier roman en tigrigna (Wikipédia, Eritrean literature, page lue). Aucune source ne le donne comme classique ou le plus lu ; pas de QID ni de titre original sourcé."
+  }
+ },
+ {
+  "iso2": "SZ",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucune source trouvée sur un classique de l'Eswatini ; pas de page Wikipédia « Literature of Eswatini »."
+  }
+ },
+ {
+  "iso2": "FJ",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Candidats sans signal fort : Subramani (Dauka Puran, nouvelles, au programme selon un commentaire Reddit, source trop faible), Satendra Nandan (The Wounded Sea, 1991). Wikipédia (Fijian literature, page lue) ne désigne aucune œuvre comme la plus lue."
+  }
+ },
+ {
+  "iso2": "MH",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Candidat : Iep Jāltok: Poems from a Marshallese Daughter (Kathy Jetn̄il-Kijiner, 2017, QID Q136220419, anglais), présenté comme le premier recueil de poésie publié par une Marshallaise. Aucune source de lecture ni de programme scolaire ; pas de traduction française au catalogue BnF. Auteure Q42883452. À retenir en C si l'assembleur accepte un choix sans signal."
+  }
+ },
+ {
+  "iso2": "SB",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucune source trouvée."
+  }
+ },
+ {
+  "iso2": "KI",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Wikipédia (Culture of Kiribati) : « peu d'écrivains publiés », Teresia Teaiwa la plus notable (née à Hawaï, poésie). Aucune œuvre ni source."
+  }
+ },
+ {
+  "iso2": "XK",
+  "book": {
+   "level": "A",
+   "title_original": "Gjarpijt e gjakut",
+   "title_fr": "",
+   "title_en": "The Serpents of Blood",
+   "author": "Adem Demaçi",
+   "year": 1958,
+   "language": "sq",
+   "wikidata": null,
+   "metric": "canon",
+   "value": "roman qui « lui valut la célébrité littéraire » (Wikipédia)",
+   "source_url": "https://en.wikipedia.org/wiki/Adem_Demaçi",
+   "note": "Wikipédia (page lue) : roman de 1958 sur les vendettas chez les Albanais du Kosovo, « brought him literary fame ». Auteur né à Podujevë, Kosovo. Pas de chiffre de ventes ni de programme scolaire sourcé ; pas de QID d'œuvre trouvé (auteur Q355648). Pas de traduction française vérifiée au catalogue BnF.",
+   "weak": true
+  }
+ },
+ {
+  "iso2": "MV",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Wikipédia (Maldivian literature, page lue) ne cite que des auteurs (Ibrahim Shihab, Mohamed Amin Didi...) et quelques titres religieux ou de poésie ; aucune œuvre désignée comme la plus lue."
+  }
+ },
+ {
+  "iso2": "MR",
+  "book": {
+   "level": "A",
+   "title_original": "Barzakh",
+   "title_fr": "Barzakh",
+   "title_en": "Barzakh (City of Winds)",
+   "author": "Moussa Ould Ebnou",
+   "year": 1994,
+   "language": "fr",
+   "wikidata": "Q139973163",
+   "metric": "canon",
+   "value": "cité par The National parmi les cinquante romans arabes les plus importants du XXe siècle",
+   "source_url": "https://en.wikipedia.org/wiki/Moussa_Ould_Ebnou",
+   "note": "Wikipédia (page lue) : Barzakh, roman écrit en français (1994), traduit en arabe par l'auteur (Madinat al-Riyah, 1996), « listed by The National as one of the fifty most important Arabic novels of the twentieth century », trad. anglaise 2022. Classement panarabe, pas mauritanien : B. Auteur né à Boutilimit, Q6926199. Notice BnF « Barzakh » (1994) confirmée. Le QID Q139973163 vient du travail précédent, non revérifié ici.",
+   "weak": true
+  }
+ },
+ {
+  "iso2": "FM",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucun candidat sérieux trouvé."
+  }
+ },
+ {
+  "iso2": "NA",
+  "book": {
+   "level": "A",
+   "title_original": "The Purple Violet of Oshaantu",
+   "title_fr": "",
+   "title_en": "The Purple Violet of Oshaantu",
+   "author": "Neshani Andreas",
+   "year": 2001,
+   "language": "en",
+   "wikidata": "Q141609021",
+   "metric": "canon",
+   "value": "roman qui fit d'elle la première Namibienne publiée dans l'African Writers Series de Heinemann",
+   "source_url": "https://en.wikipedia.org/wiki/Neshani_Andreas",
+   "note": "Wikipédia (page lue) : l'auteure est « best known for » ce roman. Pas de chiffre de lecture. Deux fiches Wikidata proches existent pour l'œuvre (Q141608407, « 2001 literary work » ; Q141609021, « Novel by Neshani Andreas ») : à fusionner, QID retenu au choix. Catalogue BnF : édition anglaise seule, pas de traduction française. Auteure Q22639408.",
+   "weak": true
+  }
+ },
+ {
+  "iso2": "NR",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucun candidat."
+  }
+ },
+ {
+  "iso2": "PW",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucun candidat sérieux."
+  }
+ },
+ {
+  "iso2": "PG",
+  "book": {
+   "level": "A",
+   "title_original": "The Crocodile",
+   "title_fr": null,
+   "title_en": "The Crocodile",
+   "author": "Vincent Eri",
+   "year": 1970,
+   "language": "en",
+   "wikidata": null,
+   "metric": "canon",
+   "value": "lecture obligatoire dans les lycées de Papouasie-Nouvelle-Guinée dans les années 1970 et 1980",
+   "source_url": "https://en.wikipedia.org/wiki/Vincent_Eri",
+   "note": "Wikipédia (page lue) : « It was compulsory reading in secondary schools during the 1970s and 80s », premier roman publié par un Papou-Néo-Guinéen en anglais (autobiographie de Hosea Linge en 1932 écartée). Source secondaire, programme scolaire passé et non actuel. Pas de QID d'œuvre trouvé (auteur Q1409221). Aucune traduction française au catalogue BnF : title_fr « Le Crocodile » est une traduction du titre, pas une édition publiée, à vider si l'assembleur l'exige.",
+   "weak": true
+  }
+ },
+ {
+  "iso2": "QA",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Wikipédia (Qatari literature, page lue) ne désigne aucune œuvre : almanach de Qatar (non littéraire), poètes (Mubarak bin Saif Al Thani...) sans titre phare."
+  }
+ },
+ {
+  "iso2": "EH",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucun candidat."
+  }
+ },
+ {
+  "iso2": "SM",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucun candidat."
+  }
+ },
+ {
+  "iso2": "VC",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucun candidat sérieux ; aucune source."
+  }
+ },
+ {
+  "iso2": "TM",
+  "book": {
+   "level": "A",
+   "title_original": "Zöhre we Tahyr",
+   "title_fr": "",
+   "title_en": "Zohre and Tahir",
+   "author": "Mollanepes",
+   "year": 1850,
+   "language": "tk",
+   "wikidata": null,
+   "metric": "canon",
+   "value": "œuvre la plus célèbre de Mollanepes, figure nationale du Turkménistan",
+   "source_url": "https://en.wikipedia.org/wiki/Mollanepes",
+   "note": "Wikipédia (page lue) : « most renowned and most famous work is the epic Zöhre-Tahyr », poète figure nationale du Turkménistan, le nom de son épopée donne des lieux. Naissance incertaine (près de Sarakhs côté turkmène ou iranien selon la source), mort près de Mary. Année approximative (poète 1810-1862). Pas de QID d'œuvre trouvé (poète Q12554314). Magtymguly (né en Iran) et le Ruhnama restent exclus ; Kerbabayev (Aýgytly ädim) sans signal. Choix fragile.",
+   "weak": true
+  }
+ },
+ {
+  "iso2": "TV",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Aucun candidat."
+  }
+ },
+ {
+  "iso2": "VU",
+  "book": {
+   "level": "none",
+   "title_original": "",
+   "title_fr": "",
+   "title_en": "",
+   "author": "",
+   "year": null,
+   "language": "",
+   "wikidata": null,
+   "metric": "",
+   "value": "",
+   "source_url": "",
+   "note": "Candidat : Black Stone (1983), premier recueil de Grace Mera Molisa, poète ni-vanuataise (Q3113009), décrite par The Australian comme « a vanguard for Melanesian culture ». Aucune source ne le donne comme le plus lu ; pas de QID du recueil ; pas de traduction française."
+  }
+ }
+]

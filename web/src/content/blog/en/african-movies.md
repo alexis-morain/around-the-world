@@ -38,7 +38,7 @@ All 55 are grouped by level: A (sourced box office), B (best rated on TMDB), C (
 | [Mauritius](/en/country/mu/) | *Jungle Beat: The Movie* | 2020 | 127 TMDB votes | B |
 | [Tunisia](/en/country/tn/) | *The Voice of Hind Rajab* | 2025 | 385 TMDB votes | B |
 | [Algeria](/en/country/dz/) | *The Battle of Algiers* | 1966 | editorial pick | C |
-| [Angola](/en/country/ao/) | *Sambizanga* | 1972 | editorial pick | C |
+| [Angola](/en/country/ao/) | *Mutu Mbi* | 2022 | claimed as most seen, no figure | C |
 | [Benin](/en/country/bj/) | *Under the Sign of Voodoo* | 1974 | editorial pick | C |
 | [Botswana](/en/country/bw/) | *Ngaka* | 1976 | editorial pick | C |
 | [Burkina Faso](/en/country/bf/) | *God's Gift* | 1982 | editorial pick | C |
@@ -99,7 +99,7 @@ Third, when a body does track the box office, it is young. In Côte d'Ivoire, ON
 
 No. A C means no audience data exists, not that the film is weak. For these countries we pick a recognized film and label it for what it is: an editorial choice.
 
-That covers Mali's *Yeelen* (1987), Angola's *Sambizanga* (1972), Burkina Faso's *Wend Kuuni* (1982) or DR Congo's *Viva Riva!* (2010). These are often the best known abroad, which introduces a bias: we pick what travels rather than what the country saw. The site says so on every card.
+That covers Mali's *Yeelen* (1987), Algeria's *The Battle of Algiers* (1966), Burkina Faso's *Wend Kuuni* (1982) or DR Congo's *Viva Riva!* (2010). These are often the best known abroad, which introduces a bias: we pick what travels rather than what the country saw. The site says so on every card.
 
 The gap with a D is clear. A D is a last resort: a TMDB entry with almost no votes (zero to 21 in our cases, like *Congo Boy* for the Central African Republic), so barely a choice at all. If you know better, we want the correction.
 

@@ -269,20 +269,7 @@
   },
   {
     "iso2": "KH",
-    "book": {
-      "level": "A",
-      "title_original": "ទុំទាវ",
-      "title_fr": "Tum Teav",
-      "title_en": "Tum Teav",
-      "author": "Preah Botumthera Som (version de 1915, d'après un récit du XIXe s.)",
-      "year": 1915,
-      "language": "km",
-      "wikidata": "Q7852455",
-      "metric": "canon",
-      "value": "Partie obligatoire du programme national du secondaire cambodgien depuis les années 1950",
-      "source_url": "https://en.wikipedia.org/wiki/Tum_Teav",
-      "note": "Page Wikipédia ouverte : 'compulsory part of the Cambodian secondary national curriculum since the 1950s' (note [1] de la page non ouverte). Un diaporama indique une intégration depuis 1957 (extrait de recherche). Pas de chiffre de ventes. Remplace Kolab Pailin (choix auto, 2 liens). Œuvre issue d'un récit populaire fixé par écrit en 1915."
-    },
+    "book": {"level": "A", "title_original": "ទុំទាវ", "title_fr": "Tum Teav", "title_en": "Tum Teav", "author": "Preah Botumthera Som (version de 1915, d'après un récit du XIXe s.)", "year": 1915, "language": "km", "wikidata": "Q7852455", "metric": "canon", "value": "Tum Teav : partie obligatoire du programme national du secondaire cambodgien depuis les années 1950", "source_url": "https://en.wikipedia.org/wiki/Tum_Teav", "note": "Page Wikipédia ouverte, phrase confirmée mot pour mot (« compulsory part of the Cambodian secondary national curriculum since the 1950s »). Wikipédia reste une source secondaire : aucune source ministérielle trouvée. A acceptable, ou B si l'on exige une source primaire."},
     "series": {
       "level": "none",
       "title_original": "",

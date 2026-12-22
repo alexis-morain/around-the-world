@@ -131,9 +131,9 @@ def merge_research(passes):
 
 
 def load_research():
-    """iso -> {book, series} des fichiers data/raw/bsA_*.json (1re passe), puis bsA2_, bsA3_, bsA4_ (passes suivantes)."""
+    """iso -> {book, series} des fichiers data/raw/bsA_*.json (1re passe), puis bsA2_ à bsA5_ (passes suivantes)."""
     raw = ROOT / "data" / "raw"
-    files = [f for p in ("bsA_", "bsA2_", "bsA3_", "bsA4_") for f in sorted(raw.glob(f"{p}*.json"))]
+    files = [f for p in ("bsA_", "bsA2_", "bsA3_", "bsA4_", "bsA5_") for f in sorted(raw.glob(f"{p}*.json"))]
     return merge_research(json.loads(f.read_text()) for f in files)
 
 

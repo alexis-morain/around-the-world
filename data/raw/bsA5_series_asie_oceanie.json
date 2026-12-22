@@ -1,0 +1,163 @@
+[
+ {
+  "iso2": "AF",
+  "series": {
+   "level": "none",
+   "note": "Aucune série de fiction afghane avec source de popularité. Candidates sans classement : Palwasha (2007, première série commerciale afghane selon Wikipédia « Television in Afghanistan », réalisée avec des Indiens), Eagle 4 (Tolo, 2010). Afghan Star (réalité) exclue. Nouvelle recherche : extraits seulement (Wikipédia ouverte : séries indiennes et turques très regardées, Ariana et Tolo en tête des chaînes, enquête Afghan Wireless 2023, sans titre de série)."
+  }
+ },
+ {
+  "iso2": "BT",
+  "series": {
+   "level": "none",
+   "note": "Aucune série bhoutanaise présentée comme la plus regardée (voir bsA3_asie_mo : enquête BBSCL 2023-2024 sans série de fiction nommée). Fiches TMDB sans votes : Druk Dra (318184), Rhythm of Bhutan (330164)."
+  }
+ },
+ {
+  "iso2": "BN",
+  "series": {
+   "level": "none",
+   "note": "Aucune série nationale présentée comme la plus regardée. Fiches TMDB sans source : Kitani (295006, 2021)."
+  }
+ },
+ {
+  "iso2": "KH",
+  "series": {
+   "level": "none",
+   "note": "Aucune série cambodgienne présentée comme la plus regardée. Hang Meas HDTV produit des dramas khmers (chaîne YouTube Hang Meas Khmer Drama, environ 560 000 abonnés, vidéo IQ, extrait de recherche) mais aucun classement par titre. Fiches TMDB sans source : Ending Friend (290607), The Memories (240316)."
+  }
+ },
+ {
+  "iso2": "LA",
+  "series": {
+   "level": "none",
+   "note": "Aucune série lao présentée comme la plus regardée. Fiches TMDB sans votes : 7 Days 7 Boys The Series (262399), One Love The Series (122136)."
+  }
+ },
+ {
+  "iso2": "MV",
+  "series": {
+   "level": "none",
+   "note": "Plusieurs séries dhivéhies citées comme succès (Loabi Vaanama 2005, Vairoalhi Ahves Sirrun 2005, Aisha 1998) mais aucune présentée comme la plus regardée. La chaîne YouTube de Television Maldives diffuse Kahthiri (78 épisodes), Ekaniveri Hithakun (205 000 vues sur un épisode, extrait de recherche) : vues sans comparaison."
+  }
+ },
+ {
+  "iso2": "UZ",
+  "series": {
+   "level": "none",
+   "note": "Aucun classement de série ouzbèke trouvé. Candidates sans comparaison : Sukunat (Sevimli TV, 200 000 à 315 000 vues par épisode), Xasta (« milliy serial », ZO'R TV, 86 épisodes vus en extrait seulement). Un extrait LinkedIn (IMS) cite les audiences de ZO'R TV en 2026 mais pour du football."
+  }
+ },
+ {
+  "iso2": "TJ",
+  "series": {
+   "level": "none",
+   "note": "Aucune audience trouvée. Candidate : Хусури ман (« Ma belle-mère », TMDB 331267, 2024), citée dans un top YouTube sans chiffres."
+  }
+ },
+ {
+  "iso2": "TL",
+  "series": {
+   "level": "none",
+   "note": "Aucune série timoraise trouvée avec source ; aucune fiche TMDB pour le pays."
+  }
+ },
+ {
+  "iso2": "TM",
+  "series": {
+   "level": "none",
+   "note": "Aucune série turkmène trouvée avec source de popularité ; télévision d'État sans mesure d'audience publique."
+  }
+ },
+ {
+  "iso2": "OM",
+  "series": {
+   "level": "none",
+   "note": "Aucune série omanaise présentée comme la plus regardée. Séries citées sans classement : Sudra (2019), Mujarrad Lahazat (2019), Haret Al Ashab (2018), Shirbikat (2023), Isma wa Shuf (2022, Oman TV). Fiche TMDB : Al Qafer (329946, 2026), sans votes."
+  }
+ },
+ {
+  "iso2": "FJ",
+  "series": {
+   "level": "none",
+   "note": "Aucune série de fiction fidjienne trouvée ; TMDB ne liste que Vodafone M.I.C (concours musical, exclu). Micro-État du Pacifique, normal."
+  }
+ },
+ {
+  "iso2": "MH",
+  "series": {
+   "level": "none",
+   "note": "Aucune série nationale ni source de popularité trouvée. Micro-État du Pacifique, normal."
+  }
+ },
+ {
+  "iso2": "SB",
+  "series": {
+   "level": "none",
+   "note": "Aucune série nationale ni source de popularité trouvée."
+  }
+ },
+ {
+  "iso2": "KI",
+  "series": {
+   "level": "none",
+   "note": "Aucune série nationale ni source de popularité trouvée. Micro-État du Pacifique, normal."
+  }
+ },
+ {
+  "iso2": "FM",
+  "series": {
+   "level": "none",
+   "note": "Aucune série nationale ni source de popularité trouvée. Micro-État du Pacifique, normal."
+  }
+ },
+ {
+  "iso2": "NR",
+  "series": {
+   "level": "none",
+   "note": "Aucune série de fiction trouvée ; seule fiche TMDB : Real Girls (2011, 4 votes), non vérifiée. Micro-État, normal."
+  }
+ },
+ {
+  "iso2": "PW",
+  "series": {
+   "level": "none",
+   "note": "Aucune série nationale ni source de popularité trouvée. Micro-État du Pacifique, normal."
+  }
+ },
+ {
+  "iso2": "PG",
+  "series": {
+   "level": "none",
+   "note": "Aucune série de fiction populaire avec source trouvée. Candidate non vérifiée : Olsem Wanem (feuilleton de santé diffusé sur EMTV, épisode 2016 visible sur emtv.com.pg, page non ouverte, sans audience). TMDB ne la renvoie pas."
+  }
+ },
+ {
+  "iso2": "WS",
+  "series": {
+   "level": "none",
+   "note": "Aucune série nationale ni source de popularité trouvée."
+  }
+ },
+ {
+  "iso2": "TO",
+  "series": {
+   "level": "none",
+   "note": "Aucune série tongienne trouvée ; Yeni Hayat (TMDB 50532) est turque, mal étiquetée TO."
+  }
+ },
+ {
+  "iso2": "TV",
+  "series": {
+   "level": "none",
+   "note": "Aucune série nationale ni source de popularité trouvée. Micro-État du Pacifique, normal."
+  }
+ },
+ {
+  "iso2": "VU",
+  "series": {
+   "level": "none",
+   "note": "Aucune série de fiction trouvée ; TMDB ne liste que Love Patrol (0 vote), sans source de popularité."
+  }
+ }
+]

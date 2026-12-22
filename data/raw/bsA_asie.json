@@ -397,19 +397,7 @@
       "value": "plus de 5 millions d'exemplaires en Indonésie, record national",
       "source_url": "https://lareviewofbooks.org/article/the-rainbow-troops-a-visit-with-indonesias-bestselling-author"
     },
-    "series": {
-      "level": "A",
-      "title_fr": "Ikatan Cinta",
-      "title_en": "Ikatan Cinta",
-      "note": "Page consultée via extraits de recherche seulement ; autre page : orami.co.id/magazine/sinetron-dengan-rating-tertinggi. Les sinetrons d'avant 2010 ne sont pas comparables.",
-      "title_original": "Ikatan Cinta",
-      "year": 2020,
-      "language": "id",
-      "tmdb_id": 131876,
-      "metric": "ratings",
-      "value": "rating 14,8 / share 51,5 % le 23/02/2021 (AGB Nielsen) ; présenté comme la sinetron au plus haut rating",
-      "source_url": "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/cf50406d670ea40/termasuk-ikatan-cinta-ini-5-sinetron-yang-memperoleh-rating-tertinggi-di-indonesia"
-    }
+    "series": {"level": "A", "title_fr": "Ikatan Cinta", "title_en": "Ikatan Cinta", "note": "Page katadata OUVERTE mais elle ne donne pas 14,8 : elle dit rating 12,0 en 2021 (moyenne annuelle, Nielsen via MNC) et 5,2 pour le 2e (Amanah Wali 4). Le 14,8 / 51,5 % vient de MNC Pictures (producteur) et de la presse (Riau Pos, Sindonews, Tribun, extraits de recherche). Le superlatif est limité à « depuis 2005 » : ne pas écrire « record absolu ». Chiffre du producteur, donc A avec réserve ; à noter dans la valeur : source MNC. Autre indication : 12,0 de moyenne 2021 (https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/cf50406d670ea40/termasuk-ikatan-cinta-ini-5-sinetron-yang-memperoleh-rating-tertinggi-di-indonesia).", "title_original": "Ikatan Cinta", "year": 2020, "language": "id", "tmdb_id": 131876, "metric": "ratings", "value": "Ikatan Cinta : rating 14,8 et audience share 51,5 % le 23/02/2021 (Nielsen, chiffres de MNC Pictures) ; « sinetron au plus haut rating depuis 2005 » ; record MURI (share supérieur à 40 % pendant 100 jours)", "source_url": "https://mncpictures.com/detail-blog/Sukses-Menghibur-dan-Berprestasi,-Serial-Ikatan-Cinta-Raih-Rekor-MURI"}
   },
   {
     "iso2": "JP",
@@ -908,20 +896,7 @@
   },
   {
     "iso2": "VN",
-    "book": {
-      "level": "A",
-      "title_fr": "Kim-Vân-Kiêu",
-      "title_en": "The Tale of Kieu",
-      "wikidata": "Q1301168",
-      "note": "Source juridique vietnamienne consultée (via résultat de recherche) ; pas de chiffre de ventes.",
-      "title_original": "Đoạn trường tân thanh (Truyện Kiều)",
-      "author": "Nguyễn Du",
-      "year": 1820,
-      "language": "vi",
-      "metric": "canon",
-      "value": "Œuvre obligatoire du programme de Ngữ văn (Thông tư 32/2018/TT-BGDĐT)",
-      "source_url": "https://thuvienphapluat.vn/phap-luat/tom-tat-truyen-kieu-ngan-nhat-truyen-kieu-cua-nguyen-du-co-phai-la-mot-tac-pham-bat-buoc-trong-noi--740932-202930.html"
-    },
+    "book": {"level": "A", "title_fr": "Kim-Vân-Kiêu", "title_en": "The Tale of Kieu", "wikidata": "Q1301168", "note": "Texte du programme ouvert : liste des œuvres obligatoires (Nam quốc sơn hà, Hịch tướng sĩ, Bình Ngô đại cáo, Truyện Kiều, Văn tế nghĩa sĩ Cần Giuộc, Tuyên ngôn Độc lập). L'ancienne source thuvienphapluat.vn renvoie 403 ; remplacer par celle-ci. Critère canon, pas de ventes. Truyện Kiều est un poème narratif : accepté (poésie).", "title_original": "Đoạn trường tân thanh (Truyện Kiều)", "author": "Nguyễn Du", "year": 1820, "language": "vi", "metric": "canon", "value": "Truyện Kiều (Nguyễn Du) figure parmi les 6 « tác phẩm bắt buộc » du programme national de Ngữ văn (Thông tư 32/2018/TT-BGDĐT)", "source_url": "https://luatvietnam.vn/giao-duc/thong-tu-32-2018-tt-bgddt-ban-hanh-chuong-trinh-giao-duc-pho-thong-moi-169745-d1.html"},
     "series": {
       "level": "none",
       "title_original": "",

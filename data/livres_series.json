@@ -791,11 +791,11 @@
    "poster": "/p8uzK1Lngu9q9dpnn4SwPKIT1H7.jpg",
    "votes": 1335,
    "lang": "pt",
-   "level": "A",
+   "level": "B",
    "metric": "ratings",
-   "value": "dernier épisode : 50,9 points d'audience Ibope, pic 53,8, 72 % de part (19/10/2012), plus forte audience TV de l'année",
+   "value": "Plus forte audience de la télévision brésilienne en 2012 : 50,9 points Ibope au dernier épisode (pic 53,8, 72 % de part)",
    "source_url": "https://televisao.uol.com.br/noticias/redacao/2012/10/19/ultimo-capitulo-de-avenida-brasil-tem-509-de-ibope-e-e-maior-audiencia-da-tv-no-ano.htm",
-   "research_note": "Source : audience de l'année 2012, pas un record historique absolu ; des telenovelas plus anciennes (Roque Santeiro 1985, Vale Tudo 1988) ont pu faire plus, non vérifié. Plus forte audience récente mesurée Ibope."
+   "research_note": "Contrôle du 22/12 : ce n'est pas un record historique. Roque Santeiro (Globo, 1985-1986) a la plus forte moyenne connue, 74 points (Ibope, Grande São Paulo), d'après des listes vues en extrait (pt.wikipedia, Folha, O Povo) ; A Favorita a fini à 55 points en 2009. Avenida Brasil est gardée en B, faute d'avoir pu ouvrir la liste. Source : audience de l'année 2012, pas un record historique absolu ; des telenovelas plus anciennes (Roque Santeiro 1985, Vale Tudo 1988) ont pu faire plus, non vérifié. Plus forte audience récente mesurée Ibope."
   },
   "note": ""
  },
@@ -1079,11 +1079,11 @@
    "links": 5,
    "level": "A",
    "metric": "canon",
-   "value": "inscrit au programme des lycées d'Afrique ; plus de 60 000 exemplaires tirés en France de 1970 à 1984",
-   "source_url": "https://excerpts.numilog.com/books/9782850493157.pdf",
+   "value": "Les Soleils des indépendances (Kourouma) : œuvre intégrale au programme de français du second cycle ivoirien (liste des manuels agréés 2023-2024 du ministère de l'Éducation nationale de Côte d'Ivoire, littérature africaine) ; fiche pédagogique officielle « Étude de l'œuvre intégrale » de la Coordination nationale de français (Terminale)",
+   "source_url": "https://www.fomesoutra.com/les-livres/tres-important-info-education/textes-officiels-2024-2025/18414-liste-manuels-agrees-et-recommandes-by-tehua/file",
    "cover": "/covers/Q3235569.jpg",
    "cover_credit": "https://openlibrary.org/works/OL661945W",
-   "research_note": "Programme d'Afrique en général (pas une liste ivoirienne), ventes françaises. Afrique-sur7 (2026) dit que ses romans sont aux programmes scolaires. Remplace Dadié (choix automatique). Publié à Montréal en 1968, Seuil 1970. QID non vérifié.",
+   "research_note": "PDF ouvert : le titre figure sous « Œuvres intégrales, 1. Littérature africaine » (éditions du Seuil), sous en-tête République de Côte d'Ivoire, ministère de l'Éducation nationale. Remplace la source « programmes d'Afrique » (numilog), qui ne vaut pas pour la Côte d'Ivoire. Complément : article universitaire (cpp.numerev.com, 2076) parle d'une « longévité inégalée au programme de français des lycées en Côte d'Ivoire » (extrait de recherche seulement). Le tirage de 60 000 exemplaires est français et ne doit plus servir de valeur. Le site fomesoutra republie des documents officiels, il n'est pas lui-même le ministère.",
    "overview_fr": "Les Soleils des indépendances est le premier ouvrage écrit par Ahmadou Kourouma.",
    "overview_en": "Les Soleils des indépendances is the first novel by Ivorian author Ahmadou Kourouma. It won the Grand prix littéraire d'Afrique noire in 1969.",
    "wiki_fr": "https://fr.wikipedia.org/wiki/Les_Soleils_des_ind%C3%A9pendances",
@@ -1371,7 +1371,27 @@
   "note": "Livre : niveau B, qualifié de plus grand roman par un guide, sans chiffre."
  },
  "CY": {
-  "book": null,
+  "book": {
+   "orig": "Η 9η Ιουλίου 1821",
+   "fr": "",
+   "en": "The 9th of July 1821",
+   "author": "Vasilis Michaelides",
+   "author_en": "Vasilis Michaelides",
+   "year": "1895",
+   "qid": "",
+   "links": 0,
+   "cover": null,
+   "cover_credit": "",
+   "level": "B",
+   "metric": "canon",
+   "value": "œuvre la plus célèbre de Vasilis Michaelides, « considéré par beaucoup comme le poète national de Chypre »",
+   "source_url": "https://en.wikipedia.org/wiki/Vasilis_Michaelides",
+   "research_note": "Wikipédia (page lue) : « his most famous work, The 9th of July 1821 », poème en dialecte chypriote sur l'exécution des notables chypriotes en 1821. La source dit poète national pour l'auteur, pas pour le poème ; pas de chiffre. Pas de QID d'œuvre trouvé (auteur Q331256). Pas de traduction française au catalogue BnF. Date : composé 1893-1895 selon les notes précédentes, à confirmer.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": {
    "orig": "Όνειρο ήταν...",
    "fr": "Όνειρο ήταν...",
@@ -1785,11 +1805,11 @@
    "links": 17,
    "level": "A",
    "metric": "survey",
-   "value": "2e livre préféré des lecteurs espagnols (Barómetro de Hábitos de Lectura y Compra de Libros en España 2019, 5 022 entretiens), juste derrière Los pilares de la tierra de Ken Follett (auteur britannique, écarté) ; Don Quichotte est 4e",
-   "source_url": "https://www.huffingtonpost.es/entry/los-diez-libros-favoritos-de-los-lectores-espanoles-segun-adultos-y-ninos-ganan-los-bestsellers_es_5e559cf8c5b6fc7a9e367c31.html",
+   "value": "La catedral del mar (Falcones) : 2e livre préféré des lecteurs espagnols, derrière la saga Les Piliers de la terre (Follett, britannique, écarté) ; Don Quichotte 4e (Barómetro de Hábitos de Lectura y Compra de Libros 2019, FGEE)",
+   "source_url": "https://www.gremieditors.cat/wp-content/uploads/2020/02/200221PRE-FGEE-Ha%CC%81bitos-lectura-presentacio%CC%81n.pdf",
    "cover": "/covers/Q2081254.jpg",
    "cover_credit": "https://openlibrary.org/works/OL2223951W",
-   "research_note": "Extrait de résultat de recherche seulement (la page n'a pas pu être rechargée). Le baromètre est celui de la Federación de Gremios de Editores de España. Œuvre espagnole la mieux classée du sondage ; Don Quichotte reste le candidat canon.",
+   "research_note": "Le PDF de la FGEE (diaporama des résultats 2019) est ouvert : classement « Libros favoritos de todos los que ha leído en su vida » 1 Pilares de la tierra, 2 La catedral del mar, 3 Harry Potter, 4 Don Quijote. La page HuffPost renvoie 403, mais WMagazín et El Independiente donnent le même classement. Réserve : sur les livres LUS en 2019, La catedral del mar n'est que 7e (Patria d'Aramburu 1er) ; le critère retenu reste le « préféré de toute une vie ».",
    "overview_fr": "",
    "overview_en": "Cathedral of the Sea is a 2006 historical novel by Spanish author Ildefonso Falcones. The action takes place in 14th century Barcelona at the height of the city's trade and military power in the Mediterranean, during the construction of Santa Maria del Mar serving as background to the story.",
    "wiki_fr": "",
@@ -1824,13 +1844,13 @@
    "year": "1966",
    "qid": "Q13146588",
    "links": 3,
-   "level": "A",
+   "level": "B",
    "metric": "canon",
-   "value": "Texte au programme de littérature amharique des lycées éthiopiens, onze éditions, lu en feuilleton à la radio",
-   "source_url": "https://arefe.wordpress.com/2008/10/17/remembering-haddis-alemayehu",
+   "value": "Fikir Eske Mekabir (Haddis Alemayehu) : placé 1er des livres préférés de tous les temps (43 % des citations, 29 % selon le texte) dans une enquête de lecteurs à Bahir Dar ; onze éditions ; au programme de littérature amharique du secondaire",
+   "source_url": "https://ejol.aau.edu.et/index.php/EJOLL/article/download/1152/922/1778",
    "cover": null,
    "cover_credit": "",
-   "research_note": "Pas de chiffre de ventes. Thèse AAU : « le seul roman éthiopien publié onze fois ». Wikipédia : l'un des romans les plus lus d'Éthiopie. Source principale : blog Addis Journal (secondaire), recoupée par la thèse https://etd.aau.edu.et/server/api/core/bitstreams/33fa0d55-8931-4f17-9e0a-323b8e3db938/content",
+   "research_note": "Extrait de recherche seulement (OCR bruité : « 43 readers, 29 % of the ratings ») ; l'échantillon est local (Bahir Dar, groupes lettrés), donc ce n'est pas un sondage national : à présenter comme canon + indice de lecture, pas comme sondage. Autres sources : thèse AAU (https://etd.aau.edu.et/server/api/core/bitstreams/33fa0d55-8931-4f17-9e0a-323b8e3db938/content, « only Ethiopian novel published eleven times »), Fortune/Addis Tibeb (https://abiy.wordpress.com/2017/05/14/fikir-eske-mekabir-hit-book-sale-record-following-release-of-teddy-afros-album : 10 000 exemplaires mis sur le marché en 2017). Le blog Addis Journal dit « utilisé comme texte au programme depuis peu après sa parution » mais reste un blog. Verdict prudent : B si l'on veut une source ministérielle (aucune trouvée).",
    "overview_fr": "L'Amour jusqu'au tombeau est un roman de l'écrivain et homme politique éthiopien Haddis Alemayehu. Décrivant à travers une histoire d'amour la société de type féodal en vigueur jusqu'à l'invasion italienne de l'Éthiopie, et ses contradictions, il est considéré comme le plus populaire des romans éthiopiens. Publié en langue amharique pour la première fois en 1966, son interprétation à la radio par l'acteur Wegayehu Nigatu (am) la même année l'a fait connaître à une population alors alphabétisée à 10 %. Réédité à plus de 10 reprises, il a été traduit en anglais en 2005 et en français en 2021, puis adapté en série télévisée en 2024.",
    "overview_en": "",
    "wiki_fr": "https://fr.wikipedia.org/wiki/L'Amour_jusqu'au_tombeau",
@@ -2150,7 +2170,21 @@
    "wiki_fr": "",
    "wiki_en": "https://en.wikipedia.org/wiki/Chaff_on_the_Wind"
   },
-  "series": null,
+  "series": {
+   "orig": "Lanjuro",
+   "fr": "Lanjuro",
+   "en": "Lanjuro",
+   "year": "",
+   "tmdb_id": null,
+   "poster": null,
+   "votes": 0,
+   "lang": "mnk",
+   "level": "B",
+   "metric": "press",
+   "value": "Série en mandingue sur la migration irrégulière, devenue « un nom connu de tous » en Gambie selon une sélection de séries africaines (allAfrica, avril 2021)",
+   "source_url": "https://allafrica.com/stories/202104240213.html",
+   "research_note": "Extrait de recherche seulement : la page n'a pas pu être ouverte. Formule de notoriété sans chiffre, source dérivée d'un communiqué. Année et diffuseur non vérifiés, pas de fiche TMDB. Autre candidate : I Own the Country (Dekabi Ma Koh), « série la plus commentée de Gambie » selon un post Facebook (non retenu)."
+  },
   "note": ""
  },
  "GN": {
@@ -2316,7 +2350,7 @@
  },
  "HK": {
   "book": {
-   "orig": "射鵰英雄傳",
+   "orig": "射雕英雄传",
    "fr": "La Légende du héros chasseur d'aigles",
    "en": "The Legend of the Condor Heroes",
    "author": "Jin Yong",
@@ -2431,11 +2465,11 @@
    "links": 3,
    "level": "B",
    "metric": "canon",
-   "value": "« le livre le plus lu de la littérature haïtienne », roman haïtien le plus diffusé à l'international",
-   "source_url": "https://www.amazon.co.uk/Gouverneurs-ros%C3%A9e-Classiques-dHa%C3%AFti-French-ebook/dp/B00XYTNUVK",
+   "value": "Gouverneurs de la rosée : « sans doute l'écrivain haïtien le plus lu et le plus connu » (éditeur Mémoire d'encrier) ; traduit en plus d'une vingtaine de langues (Mémoire d'encrier), au moins 19 selon l'étude de traductions d'Elisabeth Bladh",
+   "source_url": "https://memoiredencrier.com/catalogue/gouverneurs-de-la-rosee/",
    "cover": "/covers/Q3112741.jpg",
    "cover_credit": "https://openlibrary.org/works/OL953426W",
-   "research_note": "Mention d'éditeur, sans chiffre : source moyenne. Confirme l'arbitrage existant.",
+   "research_note": "Extrait de recherche seulement. Meilleure source que la fiche Amazon : l'éditeur haïtiano-québécois et une étude universitaire (https://usv.ro/fisiere_utilizator/file/atelierdetraduction/arhive/AT/AT%20NUMEROS/AT%2015/15_113-132_Elisabeth%20Bladh%20(Su%C3%A8de)%20-%20Gouverneurs%20de%20la%20ros%C3%A9e%20de%20Jacques....pdf). Aucun chiffre de ventes, aucun programme scolaire haïtien trouvé qui le nomme : reste B. Wikipédia fr (page ouverte) n'a pas de phrase du type « le plus lu ».",
    "overview_fr": "Gouverneurs de la rosée est un roman de l'écrivain haïtien Jacques Roumain, souvent considéré comme un classique de la littérature haitienne, publié en 1944 après la mort de son auteur.",
    "overview_en": "",
    "wiki_fr": "https://fr.wikipedia.org/wiki/Gouverneurs_de_la_ros%C3%A9e",
@@ -2520,9 +2554,9 @@
    "lang": "id",
    "level": "A",
    "metric": "ratings",
-   "value": "rating 14,8 / share 51,5 % le 23/02/2021 (AGB Nielsen) ; présenté comme la sinetron au plus haut rating",
-   "source_url": "https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/cf50406d670ea40/termasuk-ikatan-cinta-ini-5-sinetron-yang-memperoleh-rating-tertinggi-di-indonesia",
-   "research_note": "Page consultée via extraits de recherche seulement ; autre page : orami.co.id/magazine/sinetron-dengan-rating-tertinggi. Les sinetrons d'avant 2010 ne sont pas comparables."
+   "value": "Ikatan Cinta : rating 14,8 et audience share 51,5 % le 23/02/2021 (Nielsen, chiffres de MNC Pictures) ; « sinetron au plus haut rating depuis 2005 » ; record MURI (share supérieur à 40 % pendant 100 jours)",
+   "source_url": "https://mncpictures.com/detail-blog/Sukses-Menghibur-dan-Berprestasi,-Serial-Ikatan-Cinta-Raih-Rekor-MURI",
+   "research_note": "Page katadata OUVERTE mais elle ne donne pas 14,8 : elle dit rating 12,0 en 2021 (moyenne annuelle, Nielsen via MNC) et 5,2 pour le 2e (Amanah Wali 4). Le 14,8 / 51,5 % vient de MNC Pictures (producteur) et de la presse (Riau Pos, Sindonews, Tribun, extraits de recherche). Le superlatif est limité à « depuis 2005 » : ne pas écrire « record absolu ». Chiffre du producteur, donc A avec réserve ; à noter dans la valeur : source MNC. Autre indication : 12,0 de moyenne 2021 (https://databoks.katadata.co.id/teknologi-telekomunikasi/statistik/cf50406d670ea40/termasuk-ikatan-cinta-ini-5-sinetron-yang-memperoleh-rating-tertinggi-di-indonesia)."
   },
   "note": ""
  },
@@ -3014,11 +3048,11 @@
    "links": 4,
    "level": "A",
    "metric": "canon",
-   "value": "Partie obligatoire du programme national du secondaire cambodgien depuis les années 1950",
+   "value": "Tum Teav : partie obligatoire du programme national du secondaire cambodgien depuis les années 1950",
    "source_url": "https://en.wikipedia.org/wiki/Tum_Teav",
    "cover": null,
    "cover_credit": "",
-   "research_note": "Page Wikipédia ouverte : 'compulsory part of the Cambodian secondary national curriculum since the 1950s' (note [1] de la page non ouverte). Un diaporama indique une intégration depuis 1957 (extrait de recherche). Pas de chiffre de ventes. Remplace Kolab Pailin (choix auto, 2 liens). Œuvre issue d'un récit populaire fixé par écrit en 1915.",
+   "research_note": "Page Wikipédia ouverte, phrase confirmée mot pour mot (« compulsory part of the Cambodian secondary national curriculum since the 1950s »). Wikipédia reste une source secondaire : aucune source ministérielle trouvée. A acceptable, ou B si l'on exige une source primaire.",
    "overview_fr": "Tum Teav est une tragédie romantique cambodgienne du milieu du dix-neuvième siècle. Adapté d'un poème, il est considéré comme le « Roméo et Juliette cambodgien ». Depuis les années 1950, il est étudié à l'école secondaire au Cambodge.",
    "overview_en": "\nTum Teav is a mid-19th century Cambodian romantic tragedy folk tale. It is originally based on a poem and is considered the \"Cambodian Romeo and Juliet\" and has been a compulsory part of the Cambodian secondary national curriculum since the 1950s.",
    "wiki_fr": "https://fr.wikipedia.org/wiki/Tum_Teav",
@@ -3081,7 +3115,27 @@
   "note": ""
  },
  "KP": {
-  "book": null,
+  "book": {
+   "orig": "황진이",
+   "fr": "Hwang Jin-i",
+   "en": "Hwang Jin-i",
+   "author": "Hong Sok-jung",
+   "author_en": "Hong Sok-jung",
+   "year": "2002",
+   "qid": "",
+   "links": 0,
+   "cover": null,
+   "cover_credit": "",
+   "level": "B",
+   "metric": "canon",
+   "value": "roman couronné du prix sud-coréen Manhae en 2005, premier écrivain nord-coréen primé",
+   "source_url": "https://en.wikipedia.org/wiki/Hong_Sok-jung",
+   "research_note": "Wikipédia (page lue). Roman historique de l'écrivain nord-coréen Hong Sok-jung (né à Séoul en 1941, installé au Nord), distingué hors du pays ; aucun chiffre de lecture en Corée du Nord. Choix fragile, à défaut. Les « classiques » officiels du Nord sont de la propagande, exclue. Pas de QID d'œuvre trouvé (Hwang Jini Q464510 est le personnage historique ; auteur Q3140101). Pas de traduction française vérifiée.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": {
    "orig": "다람이와 고슴도치",
    "fr": "다람이와 고슴도치",
@@ -3393,7 +3447,21 @@
    "wiki_fr": "",
    "wiki_en": "https://en.wikipedia.org/wiki/Murder_in_the_Cassava_Patch"
   },
-  "series": null,
+  "series": {
+   "orig": "Malawala Balawala",
+   "fr": "Malawala Balawala",
+   "en": "Malawala Balawala",
+   "year": "",
+   "tmdb_id": null,
+   "poster": null,
+   "votes": 0,
+   "lang": "en",
+   "level": "B",
+   "metric": "press",
+   "value": "Drame local de la télévision nationale ELTV, diffusé le week-end dans les années 1980 : « un nom connu de tous au Liberia », qui a attiré « des milliers de téléspectateurs » (The New Dawn, 2010) ; 35 épisodes produits ; relancé en 2019",
+   "source_url": "https://thenewdawnliberia.com/new-hope-for-malawala-balawala",
+   "research_note": "Page ouverte (The New Dawn, 05/03/2010, entretien avec le créateur Kerkula Kamara). Formule de notoriété, sans chiffre ni classement ; série d'avant la guerre civile, dialogue en anglais libérien. Pas de fiche TMDB trouvée (découverte TMDB pour LR vide). Autres titres cités : Three is a Crowd, Tabella FC (The Team, 2010, série de sensibilisation)."
+  },
   "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11)."
  },
  "LS": {
@@ -3845,7 +3913,27 @@
   "note": "Série : 成吉思汗 est une production chinoise en mandarin. Série : niveau B, un seul mois de mesure (mai 2015) (3e passe, 20/11)."
  },
  "MR": {
-  "book": null,
+  "book": {
+   "orig": "Barzakh",
+   "fr": "Barzakh",
+   "en": "Barzakh (City of Winds)",
+   "author": "Moussa Ould Ebnou",
+   "author_en": "Moussa Ould Ebnou",
+   "year": "1994",
+   "qid": "Q139973163",
+   "links": 0,
+   "level": "B",
+   "metric": "canon",
+   "value": "cité par The National parmi les cinquante romans arabes les plus importants du XXe siècle",
+   "source_url": "https://en.wikipedia.org/wiki/Moussa_Ould_Ebnou",
+   "cover": null,
+   "cover_credit": "",
+   "research_note": "Wikipédia (page lue) : Barzakh, roman écrit en français (1994), traduit en arabe par l'auteur (Madinat al-Riyah, 1996), « listed by The National as one of the fifty most important Arabic novels of the twentieth century », trad. anglaise 2022. Classement panarabe, pas mauritanien : B. Auteur né à Boutilimit, Q6926199. Notice BnF « Barzakh » (1994) confirmée. Le QID Q139973163 vient du travail précédent, non revérifié ici.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": null,
   "note": "Livre : Pas d'œuvre mauritanienne assez documentée."
  },
@@ -4061,7 +4149,27 @@
   "note": ""
  },
  "NA": {
-  "book": null,
+  "book": {
+   "orig": "The Purple Violet of Oshaantu",
+   "fr": "",
+   "en": "The Purple Violet of Oshaantu",
+   "author": "Neshani Andreas",
+   "author_en": "Neshani Andreas",
+   "year": "2001",
+   "qid": "Q141609021",
+   "links": 0,
+   "level": "B",
+   "metric": "canon",
+   "value": "roman qui fit d'elle la première Namibienne publiée dans l'African Writers Series de Heinemann",
+   "source_url": "https://en.wikipedia.org/wiki/Neshani_Andreas",
+   "cover": null,
+   "cover_credit": "",
+   "research_note": "Wikipédia (page lue) : l'auteure est « best known for » ce roman. Pas de chiffre de lecture. Deux fiches Wikidata proches existent pour l'œuvre (Q141608407, « 2001 literary work » ; Q141609021, « Novel by Neshani Andreas ») : à fusionner, QID retenu au choix. Catalogue BnF : édition anglaise seule, pas de traduction française. Auteure Q22639408.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": null,
   "note": "Livre : Seul candidat : les mémoires de Sam Nujoma."
  },
@@ -4229,9 +4337,9 @@
    "lang": "no",
    "level": "A",
    "metric": "ratings",
-   "value": "1,346 million de téléspectateurs en moyenne par épisode en direct, 1,6 à 1,7 million avec enregistrement et web ; « série la plus regardée de ce millénaire » selon l'analyste en chef de NRK (TNS Gallup)",
+   "value": "Kampen om tungtvannet : 1 346 000 téléspectateurs en moyenne par épisode, 1,6 à 1,7 million avec enregistrement et web ; « la série la plus regardée de ce millénaire » (analyste en chef de NRK, Kristian Tolonen)",
    "source_url": "https://www.aftenposten.no/kultur/i/ly2y/tungtvannet-mest-sette-tv-serie-i-vaart-aartusen",
-   "research_note": "Page Aftenposten (02/02/2015) vue en extrait de recherche ; le chiffre 1,7 M est confirmé par le rapport annuel NRK 2015 (TNS Gallup). La série Tande på programmet (2 M, 1992) est un divertissement, pas une fiction. Série coproduite (NRK, Norvège/Danemark/Royaume-Uni), tournée en norvégien, allemand et anglais. Id TMDB non trouvé."
+   "research_note": "Page Aftenposten (02/02/2015) ouverte, citations confirmées. Réserves : « programserie » (pas seulement fiction) depuis l'an 2000, le dernier épisode dépasse 1,3 million ; Aftenposten dit que Tande P (début des années 1990, divertissement) avait fait mieux. Le chiffre est de la mesure NRK (TNS Gallup). Coproduction : choix déjà arbitré."
   },
   "note": "Livre : niveau B, chiffre de ventes mondial. Mengele Zoo (vote NRK 2007, 2 491 votants) écarté. Série : titre TMDB français bancal remplacé ; aucun titre de diffusion française trouvé, titre international The Heavy Water War (The Saboteurs au Royaume-Uni)."
  },
@@ -4312,11 +4420,11 @@
    "poster": "/sDhdfXiBZnIO9xhpjMaHG8kJ7yY.jpg",
    "votes": 20,
    "lang": "en",
-   "level": "A",
+   "level": "B",
    "metric": "ratings",
-   "value": "finale vue par 724 980 personnes (18,1 % de la population de 5 ans et plus, Nielsen) ; émission néo-zélandaise la plus regardée par une large marge",
+   "value": "Outrageous Fortune : finale vue par 724 980 personnes (18,1 % des 5 ans et plus, Nielsen), 40,8 % de part ; record de la série, battant le précédent (première de la dernière saison) de plus de 10 000 spectateurs",
    "source_url": "https://www.stuff.co.nz/the-press/news/4327291/Outrageous-finale",
-   "research_note": "Chiffre lu dans l'extrait de recherche Stuff (la page ne s'est pas chargée) ; second article cité : theragblog (700 000 vues)."
+   "research_note": "Page Stuff (09/11/2010, Will Harvie) ouverte via la recherche : le chiffre 724 980 et 18,1 % sont exacts, mais l'article ne dit PAS « émission néo-zélandaise la plus regardée par une large marge » ; il cite seulement un fondateur de Throng pour « the biggest rating show in NZ ». Cette expression est à retirer de la valeur. Le téléchargement direct ne rend qu'un titre (page à script). Autres sources : Wikipédia (liste des épisodes, 724,98 milliers), stoppress.co.nz (24,8 de rating sur 18-49, 51,5 % de part). Le texte de The Spinoff dit que la série fut la 3e émission la plus vue de 2007 derrière la Coupe du monde de rugby et CSI. Pas de classement national tous genres : B pour le superlatif, le chiffre reste solide."
   },
   "note": "Série : The Beatles: Get Back est un documentaire : la fiction suivante est retenue."
  },
@@ -4425,7 +4533,27 @@
   "note": ""
  },
  "PG": {
-  "book": null,
+  "book": {
+   "orig": "The Crocodile",
+   "fr": "",
+   "en": "The Crocodile",
+   "author": "Vincent Eri",
+   "author_en": "Vincent Eri",
+   "year": "1970",
+   "qid": "",
+   "links": 0,
+   "cover": null,
+   "cover_credit": "",
+   "level": "B",
+   "metric": "canon",
+   "value": "lecture obligatoire dans les lycées de Papouasie-Nouvelle-Guinée dans les années 1970 et 1980",
+   "source_url": "https://en.wikipedia.org/wiki/Vincent_Eri",
+   "research_note": "Wikipédia (page lue) : « It was compulsory reading in secondary schools during the 1970s and 80s », premier roman publié par un Papou-Néo-Guinéen en anglais (autobiographie de Hosea Linge en 1932 écartée). Source secondaire, programme scolaire passé et non actuel. Pas de QID d'œuvre trouvé (auteur Q1409221). Aucune traduction française au catalogue BnF : title_fr « Le Crocodile » est une traduction du titre, pas une édition publiée, à vider si l'assembleur l'exige.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": null,
   "note": ""
  },
@@ -4545,9 +4673,9 @@
    "lang": "pl",
    "level": "A",
    "metric": "ratings",
-   "value": "4e saison : 8,28 millions de téléspectateurs en moyenne (AGB Nielsen), 8,7 millions après trois épisodes ; 7,3 millions pour la 6e saison",
+   "value": "Ranczo : 8,7 millions de téléspectateurs en moyenne après trois épisodes de la 4e saison (AGB Nielsen, TVP 1, 47,74 % de part, mars 2009)",
    "source_url": "https://www.press.pl/tresc/16615,czwarta-seria-rancza-w-tvp-1-ma-srednio-8_7-mln-widzow",
-   "research_note": "Titre de press.pl lu sur la page ouverte (8,7 M, AGB Nielsen) ; 8,28 M (Onet) tiré d'un extrait de recherche. Pas un record absolu de toute l'histoire : Polskie drogi (1977) aurait attiré jusqu'à 18 millions selon des documents de presse non mesurés (Radio ZET), Czterej pancerni i pies (choix précédent) n'a pas de chiffre."
+   "research_note": "Page press.pl ouverte : 8,7 M, AGB Nielsen, 47,74 % de part, confirmés. La page ne dit pas que c'est la série la plus regardée de tous les temps ; le chiffre vaut pour l'ère de mesure Nielsen. Le chiffre de 8,28 M de moyenne de saison et 7,3 M (6e saison) viennent de recherche, non rouverts. Les séries d'avant la mesure (Polskie drogi, Czterej pancerni) n'ont pas de chiffre comparable : formuler « plus forte audience mesurée connue »."
   },
   "note": "Livre : niveau B, seule base solide : le canon scolaire, sans chiffre. Série : Ranczo, audience AGB Nielsen (passe 2), niveau A."
  },
@@ -4726,9 +4854,9 @@
    "lang": "ro",
    "level": "A",
    "metric": "ratings",
-   "value": "record d'audience du premier : près de 3 millions de téléspectateurs à la minute de pointe (12 octobre 2012), 11,3 points de rating sur l'ensemble de la population ; « série roumaine la plus regardée depuis l'introduction du peoplemeter » sur la cible de Pro TV",
-   "source_url": "https://www.zf.ro/media-advertising/record-de-audienta-las-fierbinti-circa-3-milioane-de-romani-au-stat-cu-ochii-pe-serialul-pro-tv-10202090",
-   "research_note": "Page ouverte (Ziarul Financiar, 2012). Le superlatif porte sur la cible commerciale de Pro TV, et la source date de 2012 : des saisons postérieures ont pu faire mieux (radardemedia.ro : pic de 2,2 M plus tard, extrait seulement)."
+   "value": "Las Fierbinți : programme le plus regardé du premier trimestre 2024 en Roumanie, 12,9 points de rating et 28,3 % de part au niveau national, plus de 2,2 millions de spectateurs par minute (Pro TV) ; record 2012 : près de 3 millions à la minute de pointe",
+   "source_url": "https://www.protv.ro/articol/99504-grupul-pro-cea-mai-mare-cota-de-piata-trimestriala-din-ultimii-10-ani-aleksandras-cesnavicius-ceo-pro-tv-aproape-15-milioane-de-romani-au-urmarit-cel-putin-o-ora-programele-grupului",
+   "research_note": "Page Ziarul Financiar 2012 déjà ouverte : le superlatif est borné à « cible de Pro TV depuis l'introduction du peoplemeter », comme écrit dans la fiche. Source plus récente (extrait de recherche protv.ro, 22/04/2024) : la série est le programme le plus regardé du trimestre sur la cible commerciale et sur l'ensemble du pays. Autre page Pro TV 2012 : https://www.protv.ro/emisiuni/las-fierbinti/articol/20577-record-de-audienta-pentru-las-fierbinti-aproape-3-milioane-de-romani-au-stat-cu-ochii-pe-experimentul. Toutes sont des communiqués de la chaîne qui diffuse la série (non indépendants). A maintenu, avec la mention que les chiffres viennent de Pro TV."
   },
   "note": ""
  },
@@ -5226,11 +5354,11 @@
    "links": 1,
    "level": "B",
    "metric": "sales",
-   "value": "12 000 exemplaires vendus au Suriname",
-   "source_url": "https://www.amazon.co.uk/hoe-duur-was-suiker-Dutch-ebook/dp/B07NSBRN34",
+   "value": "Hoe duur was de suiker ? (McLeod) : plus de 12 000 exemplaires vendus à Paramaribo peu après 1987 (recension Conserve) ; l'autrice cite plus de 100 000 exemplaires vendus au Suriname, « le livre le plus vendu de tous les temps » (Waterkant, 2013)",
+   "source_url": "https://www.conserve.nl/conserves-leessite/hoe-duur-was-de-suiker",
    "cover": "/covers/Q87725165.jpg",
    "cover_credit": "https://openlibrary.org/works/OL24808883W",
-   "research_note": "Confirme le choix automatique. Chiffre tiré de la présentation d'éditeur (Amazon) ; première édition épuisée en quelques semaines selon nl.wikipedia.",
+   "research_note": "Extraits de recherche seulement (waterkant.net renvoie 403 au téléchargement direct). Chiffres divergents selon la source : 12 000 (début), 20 000 (étude de 1999), 50 000 (ANP 2011), 100 000 (autrice, 2013), 150 000 et « lecture obligatoire dans les écoles » (embassynews.info, 2025, source faible). Waterkant : https://www.waterkant.net/suriname/2013/09/17/hoe-duur-was-de-suiker-van-boek-tot-film-hoe-gaat-dat. Passerait en A si l'on accepte le chiffre de l'autrice rapporté par la presse et qu'on ouvre la page ; sinon rester B avec la fourchette. Le chiffre d'Amazon n'est plus nécessaire.",
    "overview_fr": "",
    "overview_en": "",
    "wiki_fr": "",
@@ -5507,7 +5635,27 @@
   "note": ""
  },
  "TM": {
-  "book": null,
+  "book": {
+   "orig": "Zöhre we Tahyr",
+   "fr": "",
+   "en": "Zohre and Tahir",
+   "author": "Mollanepes",
+   "author_en": "Mollanepes",
+   "year": "1850",
+   "qid": "",
+   "links": 0,
+   "cover": null,
+   "cover_credit": "",
+   "level": "B",
+   "metric": "canon",
+   "value": "œuvre la plus célèbre de Mollanepes, figure nationale du Turkménistan",
+   "source_url": "https://en.wikipedia.org/wiki/Mollanepes",
+   "research_note": "Wikipédia (page lue) : « most renowned and most famous work is the epic Zöhre-Tahyr », poète figure nationale du Turkménistan, le nom de son épopée donne des lieux. Naissance incertaine (près de Sarakhs côté turkmène ou iranien selon la source), mort près de Mary. Année approximative (poète 1810-1862). Pas de QID d'œuvre trouvé (poète Q12554314). Magtymguly (né en Iran) et le Ruhnama restent exclus ; Kerbabayev (Aýgytly ädim) sans signal. Choix fragile.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": null,
   "note": "Livre : Le Ruhnama est un texte de propagande de Niazov ; aucun autre candidat littéraire."
  },
@@ -5970,7 +6118,7 @@
  },
  "VN": {
   "book": {
-   "orig": "斷腸新聲",
+   "orig": "Đoạn Trường Tân Thanh",
    "fr": "Kim-Vân-Kiêu",
    "en": "The Tale of Kieu",
    "author": "Nguyễn Du",
@@ -5980,11 +6128,11 @@
    "links": 21,
    "level": "A",
    "metric": "canon",
-   "value": "Œuvre obligatoire du programme de Ngữ văn (Thông tư 32/2018/TT-BGDĐT)",
-   "source_url": "https://thuvienphapluat.vn/phap-luat/tom-tat-truyen-kieu-ngan-nhat-truyen-kieu-cua-nguyen-du-co-phai-la-mot-tac-pham-bat-buoc-trong-noi--740932-202930.html",
+   "value": "Truyện Kiều (Nguyễn Du) figure parmi les 6 « tác phẩm bắt buộc » du programme national de Ngữ văn (Thông tư 32/2018/TT-BGDĐT)",
+   "source_url": "https://luatvietnam.vn/giao-duc/thong-tu-32-2018-tt-bgddt-ban-hanh-chuong-trinh-giao-duc-pho-thong-moi-169745-d1.html",
    "cover": "/covers/Q1301168.jpg",
    "cover_credit": "https://openlibrary.org/works/OL2329640W",
-   "research_note": "Source juridique vietnamienne consultée (via résultat de recherche) ; pas de chiffre de ventes.",
+   "research_note": "Texte du programme ouvert : liste des œuvres obligatoires (Nam quốc sơn hà, Hịch tướng sĩ, Bình Ngô đại cáo, Truyện Kiều, Văn tế nghĩa sĩ Cần Giuộc, Tuyên ngôn Độc lập). L'ancienne source thuvienphapluat.vn renvoie 403 ; remplacer par celle-ci. Critère canon, pas de ventes. Truyện Kiều est un poème narratif : accepté (poésie).",
    "overview_fr": "Kim Vân Kiêu est un poème vietnamien écrit au début du XIXe siècle par Nguyễn Du (1765-1820). Il est considéré comme l'œuvre littéraire vietnamienne la plus importante jamais écrite.",
    "overview_en": "The Tale of Kiều is an epic poem in Vietnamese written by Nguyễn Du (1765–1820), well known in Vietnamese literature. The original title in Vietnamese is Đoạn Trường Tân Thanh, but it is better known as Truyện Kiều.",
    "wiki_fr": "https://fr.wikipedia.org/wiki/Kim-V%C3%A2n-Ki%C3%AAu",
@@ -6038,7 +6186,27 @@
   "note": ""
  },
  "XK": {
-  "book": null,
+  "book": {
+   "orig": "Gjarpijt e gjakut",
+   "fr": "",
+   "en": "The Serpents of Blood",
+   "author": "Adem Demaçi",
+   "author_en": "Adem Demaçi",
+   "year": "1958",
+   "qid": "",
+   "links": 0,
+   "cover": null,
+   "cover_credit": "",
+   "level": "B",
+   "metric": "canon",
+   "value": "roman qui « lui valut la célébrité littéraire » (Wikipédia)",
+   "source_url": "https://en.wikipedia.org/wiki/Adem_Demaçi",
+   "research_note": "Wikipédia (page lue) : roman de 1958 sur les vendettas chez les Albanais du Kosovo, « brought him literary fame ». Auteur né à Podujevë, Kosovo. Pas de chiffre de ventes ni de programme scolaire sourcé ; pas de QID d'œuvre trouvé (auteur Q355648). Pas de traduction française vérifiée au catalogue BnF.",
+   "overview_fr": "",
+   "overview_en": "",
+   "wiki_fr": "",
+   "wiki_en": ""
+  },
   "series": {
    "orig": "Çka ka shpija",
    "fr": "Çka ka shpija",
@@ -6159,7 +6327,23 @@
    "wiki_fr": "https://fr.wikipedia.org/wiki/Saga_des_Courtney",
    "wiki_en": "https://en.wikipedia.org/wiki/When_the_Lion_Feeds"
   },
-  "series": null,
+  "series": {
+   "orig": "Mpali",
+   "fr": "Mpali",
+   "en": "Mpali",
+   "year": "2018",
+   "overview_fr": "",
+   "overview_en": "A rich and powerful polygamist marries yet another woman to the disbelief of his wives and many children. Mpali focuses on the unique family dynamics within a polygamist household as well as all the drama and complexities that go along with it.",
+   "tmdb_id": 216180,
+   "poster": "/2UAox2mWKlhvmAQn0wydzMqea10.jpg",
+   "votes": 0,
+   "lang": "en",
+   "level": "B",
+   "metric": "press",
+   "value": "Telenovela de Zambezi Magic (premier épisode le 22/10/2018, 1 000 épisodes en juillet 2023, 8 ans d'antenne) : « le programme le plus performant de Zambezi Magic depuis l'exercice 2021 » selon le rapport annuel 2023 de MultiChoice, devant Zuba ; meilleure telenovela originale aux AMVCA",
+   "source_url": "https://multichoice-reports.co.za/group-iar-2023/general-entertainment.php",
+   "research_note": "Page ouverte (rapport annuel MultiChoice 2023, section Southern African channels). Le classement vaut pour la chaîne Zambezi Magic (DStv, canal zambien) et n'est pas chiffré ; pas une mesure d'audience nationale. Autre source vue en extrait : dailynationzambia.com (1 000 épisodes). TMDB 216180 vérifié (2018, origine ZM, langue en). Concurrentes : Zuba (8 ans), Ubuntu."
+  },
   "note": ""
  },
  "ZW": {

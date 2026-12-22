@@ -181,20 +181,7 @@
  },
  {
   "iso2": "ET",
-  "book": {
-   "level": "A",
-   "title_original": "ፍቅር እስከ መቃብር",
-   "title_fr": "L'Amour jusqu'au tombeau",
-   "title_en": "Love Unto Crypt",
-   "author": "Haddis Alemayehu",
-   "year": 1966,
-   "language": "am",
-   "wikidata": "Q13146588",
-   "metric": "canon",
-   "value": "Texte au programme de littérature amharique des lycées éthiopiens, onze éditions, lu en feuilleton à la radio",
-   "source_url": "https://arefe.wordpress.com/2008/10/17/remembering-haddis-alemayehu",
-   "note": "Pas de chiffre de ventes. Thèse AAU : « le seul roman éthiopien publié onze fois ». Wikipédia : l'un des romans les plus lus d'Éthiopie. Source principale : blog Addis Journal (secondaire), recoupée par la thèse https://etd.aau.edu.et/server/api/core/bitstreams/33fa0d55-8931-4f17-9e0a-323b8e3db938/content"
-  },
+  "book": {"level": "A", "title_original": "ፍቅር እስከ መቃብር", "title_fr": "L'Amour jusqu'au tombeau", "title_en": "Love Unto Crypt", "author": "Haddis Alemayehu", "year": 1966, "language": "am", "wikidata": "Q13146588", "metric": "canon", "value": "Fikir Eske Mekabir (Haddis Alemayehu) : placé 1er des livres préférés de tous les temps (43 % des citations, 29 % selon le texte) dans une enquête de lecteurs à Bahir Dar ; onze éditions ; au programme de littérature amharique du secondaire", "source_url": "https://ejol.aau.edu.et/index.php/EJOLL/article/download/1152/922/1778", "note": "Extrait de recherche seulement (OCR bruité : « 43 readers, 29 % of the ratings ») ; l'échantillon est local (Bahir Dar, groupes lettrés), donc ce n'est pas un sondage national : à présenter comme canon + indice de lecture, pas comme sondage. Autres sources : thèse AAU (https://etd.aau.edu.et/server/api/core/bitstreams/33fa0d55-8931-4f17-9e0a-323b8e3db938/content, « only Ethiopian novel published eleven times »), Fortune/Addis Tibeb (https://abiy.wordpress.com/2017/05/14/fikir-eske-mekabir-hit-book-sale-record-following-release-of-teddy-afros-album : 10 000 exemplaires mis sur le marché en 2017). Le blog Addis Journal dit « utilisé comme texte au programme depuis peu après sa parution » mais reste un blog. Verdict prudent : B si l'on veut une source ministérielle (aucune trouvée)."},
   "series": {
    "level": "none",
    "title_original": "",

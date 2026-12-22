@@ -29,7 +29,7 @@ def norm(s):
 def load_tier_a():
     by = {}
     for f in sorted(glob.glob(str(RAW / "tierA_*.json"))) + sorted(glob.glob(str(RAW / "tierA2_*.json"))) \
-            + sorted(glob.glob(str(RAW / "tierA3_*.json"))):
+            + sorted(glob.glob(str(RAW / "tierA3_*.json"))) + sorted(glob.glob(str(RAW / "tierA4_*.json"))):
         for x in json.loads(Path(f).read_text()):
             old = by.get(x["iso2"])
             if old is None or x.get("level") == "A" or old.get("level") != "A":
