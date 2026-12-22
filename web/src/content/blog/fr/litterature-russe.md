@@ -19,7 +19,7 @@ faq:
 
 En littérature russe, le livre que les Russes citent avant tous les autres est *Guerre et Paix* de Léon Tolstoï (1869). Au cinéma, le film russe le plus vu est *Cheburashka* (Чебурашка, 2023), avec 22,4 millions d'entrées. Les deux choix tiennent à des sources précises, et l'une est plus solide que l'autre.
 
-Around the World classe les deux en niveau A pour la Russie. Voici ce que cela prouve, ce que cela ne prouve pas, et ce que choisissent à côté l'Ukraine et le Kazakhstan.
+Around the World classe les deux en niveau A pour la Russie. Les limites de ce niveau sont détaillées plus bas, avec les choix de l'Ukraine et du Kazakhstan.
 
 ## Littérature russe : quel livre les Russes citent-ils en premier ?
 
@@ -41,7 +41,7 @@ Notre fiche note que Tolstoï l'emporte dans trois sondages sur cinq. Elle préc
 
 Aucun chiffre de ventes ne vient confirmer ce classement. Les sondages disent quel livre est connu et valorisé, pas quel livre est acheté chaque année. C'est la limite du niveau A pour les livres : il couvre les ventes, les sondages et les classiques scolaires avec une source.
 
-Pour cette raison, nous ne disons pas que *Guerre et Paix* est « le livre le plus lu en Russie ». Nous disons que c'est le livre que les Russes citent le plus. Les deux phrases ne sont pas équivalentes, et la seconde est celle que les sources permettent.
+Pour cette raison, nous ne disons pas que *Guerre et Paix* est « le livre le plus lu en Russie ». Nous disons que c'est le livre que les Russes citent le plus. Seule la seconde, les sources la permettent.
 
 ## Quel est le film russe le plus vu ?
 
@@ -65,13 +65,13 @@ Notre source est la liste des plus gros succès du cinéma russe de Wikipédia, 
 
 Pas au niveau de *Cheburashka*, mais bien. L'adaptation de 2024 a réuni 5 542 681 spectateurs, douzième du classement des recettes en roubles. Le roman de Boulgakov est donc à la fois l'un des deux livres en tête des sondages et un succès en salle.
 
-C'est ce qui fait l'intérêt de la fiche : la même culture donne un roman du XIXe siècle comme repère commun et un film familial récent comme record. Les deux ne se recoupent presque pas, et c'est la raison pour laquelle le site montre un film, un livre et une série plutôt qu'un seul classement.
+La même culture donne un roman du XIXe siècle comme repère commun et un film familial récent comme record. Les deux ne se recoupent presque pas : le site montre donc un film, un livre et une série plutôt qu'un seul classement.
 
 ## Et la série russe ?
 
 La série du site pour la Russie est *Better Than Us* (Лучше, чем люди, 2018), une série de science-fiction sur une famille et un robot. Elle est classée B : 473 votes sur TMDB, pas d'audience mesurée trouvée.
 
-C'est une limite à garder en tête. Contrairement à la Turquie ou à la Corée, où une audience télévisée nationale est publiée, le site n'a pas de chiffre d'audience pour une série russe. Le choix de la fiche reste donc un choix de popularité sur TMDB, pas de télévision. Si une audience mesurée existe, elle fera passer la série en A.
+Contrairement à la Turquie ou à la Corée, où une audience télévisée nationale est publiée, le site n'a pas de chiffre d'audience pour une série russe. Le choix de la fiche reste donc un choix de popularité sur TMDB, pas de télévision. Si une audience mesurée existe, elle fera passer la série en A.
 
 ## Ukraine et Kazakhstan : que regardent leurs voisins ?
 

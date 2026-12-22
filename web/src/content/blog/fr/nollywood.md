@@ -10,7 +10,7 @@ faq:
   - q: "Quel est le film nollywoodien le plus rentable ?"
     a: "En recettes brutes en salles au Nigeria, c'est Behind the Scenes (2025, Funke Akindele) avec 2 760 111 506 nairas, selon la liste Wikipédia des plus gros succès nigérians. Le chiffre n'est pas corrigé de l'inflation, donc il favorise les films récents. Le classement bouge encore avec les sorties de 2026."
   - q: "Pourquoi le niveau de fiabilité de Nollywood est-il seulement A sur un chiffre brut ?"
-    a: "Parce que le site classe A un film dont le box-office national est sourcé, et ici la source est un classement en nairas courants. Il n'existe pas de série d'entrées fiable comparable à celles d'autres pays. Le niveau A dit que la source existe, pas que la comparaison avec 2016 ou 2010 est juste."
+    a: "Parce que le site classe A un film dont le box-office national est sourcé, et ici la source est un classement en nairas courants. Il n'existe pas de série d'entrées fiable comparable à celles d'autres pays. Le niveau A garantit seulement l'existence de la source, pas que la comparaison avec 2016 ou 2010 soit juste."
   - q: "Les films vendus en vidéo ou en streaming comptent-ils dans le box-office nigérian ?"
     a: "Non. La liste exclut les projections spéciales, les ventes de DVD, le streaming en ligne et les salles hors de l'Afrique de l'Ouest anglophone. Une grande part de l'industrie nollywoodienne vit sur ces canaux, donc le classement ne mesure que la fréquentation en salles au Nigeria."
   - q: "Y a-t-il un équivalent nollywoodien au Ghana ?"
@@ -49,13 +49,13 @@ La même page de Wikipédia a un tableau des franchises corrigé de l'inflation,
 
 Une seule réalisatrice : Funke Akindele signe les trois premiers films de la liste, et le total de ses films y atteint 7 537 579 984 nairas.
 
-Ce total regroupe *Behind the Scenes*, *Everybody Loves Jenifa*, *A Tribe Called Judah*, *Battle on Buka Street*, *Omo Ghetto: The Saga* et *Your Excellency*. Le deuxième nom du tableau des réalisateurs, Tunde Olaoye, apparaît par ses deux plus gros films, coréalisés avec elle, avec 4 642 497 054 nairas. Cela dit une chose sur le marché : au box-office nigérian, quelques noms portent une part importante du total. Un classement par film cache cette concentration, puisqu'un seul film peut tirer un nom vers le haut. C'est l'un des biais de ce niveau A : il décrit des succès, pas la diversité de la production.
+Ce total regroupe *Behind the Scenes*, *Everybody Loves Jenifa*, *A Tribe Called Judah*, *Battle on Buka Street*, *Omo Ghetto: The Saga* et *Your Excellency*. Le deuxième nom du tableau des réalisateurs, Tunde Olaoye, apparaît par ses deux plus gros films, coréalisés avec elle, avec 4 642 497 054 nairas. Au box-office nigérian, quelques noms portent donc une part importante du total. Un classement par film cache cette concentration, puisqu'un seul film peut tirer un nom vers le haut. C'est l'un des biais de ce niveau A : il décrit des succès, pas la diversité de la production.
 
 ## Pourquoi le site met-il Nollywood au niveau A ?
 
 Parce que la règle du site est simple : un niveau A correspond à un box-office national sourcé, et ce film en a un.
 
-Le niveau A dit que la source existe, pas que la comparaison est juste. La note de la fiche le précise : film de Funke Akindele, en anglais nigérian avec du yoruba et du pidgin, recettes non ajustées, donc « le classement mélange les époques ». Le site préfère afficher ce défaut que le cacher. Pour comparaison, [le Brésil](/pays/br/) a des entrées (11,1 millions pour *Troupe d'Élite 2*), donc une mesure plus stable dans le temps. C'est la logique de notre article de présentation, [un film par pays, choisi à l'audience](/blog/un-film-par-pays/) : on prend la meilleure donnée disponible et on affiche son niveau.
+Le niveau A garantit seulement l'existence de la source. La note de la fiche le précise : film de Funke Akindele, en anglais nigérian avec du yoruba et du pidgin, recettes non ajustées, donc « le classement mélange les époques ». Le site préfère afficher ce défaut que le cacher. Pour comparaison, [le Brésil](/pays/br/) a des entrées (11,1 millions pour *Troupe d'Élite 2*), donc une mesure plus stable dans le temps. C'est la logique de notre article de présentation, [un film par pays, choisi à l'audience](/blog/un-film-par-pays/) : on prend la meilleure donnée disponible et on affiche son niveau.
 
 ## Et le livre et la série du Nigeria ?
 
@@ -79,4 +79,4 @@ La liste que nous utilisons s'intitule « plus gros succès nigérians », pas
 
 Commencez par un film qui figure dans le haut du classement, mais lisez-le comme un film de comédie ou de drame familial à très forte audience locale, pas comme la vitrine d'une industrie entière.
 
-*Behind the Scenes* suit une femme d'affaires de l'immobilier qui se donne jusqu'à s'oublier. Pour une vue plus large, le [catalogue des films](/catalogue/?tab=film) permet de comparer les niveaux de fiabilité d'un pays à l'autre, et la [page Méthode](/methode/) explique comment lire A, B, C et D. Si une source plus fiable apparaît, par exemple des entrées nigérianes publiées, la fiche sera corrigée.
+Pour une vue plus large, le [catalogue des films](/catalogue/?tab=film) permet de comparer les niveaux de fiabilité d'un pays à l'autre, et la [page Méthode](/methode/) explique comment lire A, B, C et D. Si une source plus fiable apparaît, par exemple des entrées nigérianes publiées, la fiche sera corrigée.

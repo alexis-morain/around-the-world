@@ -41,7 +41,7 @@ La note de recherche du site cite deux concurrentes plus récentes : *Saltön* 
 
 Elle raconte le sabotage de l'usine d'eau lourde de Vemork par la résistance norvégienne, pendant que l'Allemagne cherche à fabriquer la bombe atomique. Elle est coproduite par NRK avec le Danemark et le Royaume-Uni et tournée en norvégien, allemand et anglais.
 
-Un point de méthode : *Tande på programmet* (2 millions en 1992) est plus regardé, mais c'est un divertissement, pas une fiction. Nous l'avons écarté. Le site ne cache pas que ce choix est le sien.
+Un point de méthode : *Tande på programmet* (2 millions en 1992) est plus regardé, mais c'est un divertissement et non une fiction. Nous l'avons écarté, et ce choix est le nôtre.
 
 ## Finlande et Islande : ce que le site sait moins bien
 
@@ -55,15 +55,15 @@ Pour l'Islande, *Katla* (2021), qui raconte ce qui émerge de la glace un an apr
 
 Chaque pays a son institut, et les chiffres ne se superposent pas. En Suède, les chiffres viennent de MMS, l'institut cité pour *Svensson, Svensson* et pour les séries récentes. En Norvège, ils viennent de TNS Gallup, repris par NRK. En Finlande, c'est Finnpanel, qui publie surtout des mesures de portée annuelle. Au Danemark, le record de *Matador* passe par la presse et non par un relevé d'institut que nous aurions pu ouvrir.
 
-C'est pour cela que le niveau A de la série ne veut pas dire « mesure parfaite » : il veut dire audience mesurée ou source explicite. Le niveau B couvre les cas plus minces, où le site s'appuie sur au moins 50 votes TMDB ou sur une source moins solide.
+Le niveau A d'une série veut dire audience mesurée ou source explicite, sans garantie de mesure parfaite. Le niveau B couvre les cas plus minces, où le site s'appuie sur au moins 50 votes TMDB ou sur une source moins solide.
 
-Comparer un épisode de 1996 en Suède à une moyenne d'épisodes en direct en Norvège en 2015, c'est comparer deux époques de télévision : télévision en direct d'un côté, replays et web de l'autre. Les trois séries sont les plus regardées de leur pays selon leur propre mesure, pas selon une mesure commune.
+Comparer un épisode de 1996 en Suède à une moyenne d'épisodes en direct en Norvège en 2015, c'est comparer deux époques de télévision : télévision en direct d'un côté, replays et web de l'autre. Les trois séries sont les plus regardées de leur pays selon leur propre mesure, faute de mesure commune.
 
 ## Pourquoi *The Killing* et *The Bridge* ne sont pas dans la liste
 
 Parce que le site classe selon l'audience nationale. D'après [Wikipédia](https://en.wikipedia.org/wiki/Nordic_noir), *The Killing*, *The Bridge*, *Trapped* et *Bordertown* sont les exemples les plus cités de séries « Nordic noir ». Ce sont les séries connues à l'étranger. Dans les sources du site, aucune ne dépasse les chiffres ci-dessus dans son pays.
 
-Le même écart existe pour les livres : [le livre le plus lu du Nord n'est pas non plus un polar](/blog/polar-nordique/). Les Nordiques regardent surtout des sitcoms familiales, des fresques historiques et des drames de guerre.
+Le même écart existe pour les livres : [le livre le plus lu du Nord n'est pas non plus un polar](/blog/polar-nordique/). Les trois séries en tête sont une saga historique, une sitcom familiale et un drame de guerre.
 
 Pour comparer avec une autre télévision nationale, voir [les séries turques](/blog/series-turques/) et [les séries coréennes](/blog/series-coreennes/), mesurées avec la même règle.
 

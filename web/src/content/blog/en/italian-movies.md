@@ -17,7 +17,7 @@ faq:
     a: "Dante's Divine Comedy, at level B. The site found neither national sales figures nor a reader poll, so it takes the Italian work with the widest Wikipedia presence (132 language editions). A sourced reader poll could replace it."
 ---
 
-The most-watched Italian movie in Italy, on this site, is *A Fistful of Dollars* (*Per un pugno di dollari*, 1964), with 14,797,275 tickets sold. It is a level A pick, but not an undisputed one: two other Italian films sit above it on paper, and we explain why we set them aside.
+The most-watched Italian movie in Italy, on this site, is *A Fistful of Dollars* (*Per un pugno di dollari*, 1964), with 14,797,275 tickets sold. It is a level A pick with a caveat: two other Italian films sit above it on paper, and we explain why we set them aside.
 
 ## What is the most-watched Italian movie in Italy?
 
@@ -36,11 +36,11 @@ Admissions compare eras better than euros: a ticket sold in 1964 and one sold in
 
 ## Why not *War and Peace* or *Last Tango in Paris*?
 
-Because the site looks for the **national** film, and these two co-productions are set aside for language or nationality. It is a judgment call, it is written on the country page, and a reader who counts differently will get a different answer.
+Because the site looks for the national film, and these two co-productions are set aside for language or nationality. It is a judgment call, it is written on the country page, and a reader who counts differently will get a different answer.
 
 *A Fistful of Dollars* is also a co-production (Italy, Spain, West Germany). We kept it after checking: the production company, Jolly Film, and the director, Sergio Leone, are Italian. The line is blurry, and the country note says so: "ambiguous".
 
-That is why level A means "sourced national box office", not "unchallengeable ranking". The [Method page](/en/methode/) explains levels A to D.
+So level A means "sourced national box office", with no guarantee of an unchallengeable ranking. The [Method page](/en/methode/) explains levels A to D.
 
 ## What is the highest-grossing Italian movie in euros?
 
@@ -56,27 +56,27 @@ They lead in euros, not in tickets: per the same page, *Life Is Beautiful* (9.7 
 
 The series adapts Andrea Camilleri's detective novels and is set in Vigata, an imaginary Sicilian town. A prequel, *Il giovane Montalbano*, followed in 2012.
 
-That number is one evening, not a run in cinemas, so the two measures do not compare. It still shows how much Rai television weighs next to cinema in the country's memory.
+That number is one evening, not a run in cinemas, so the two measures do not compare.
 
 ## Which book stands for Italy?
 
 Dante's *Divine Comedy* (*La Divina Commedia*, completed around 1321), at level B: the site found neither sales figures nor a national reader poll, so it takes the Italian work with the widest Wikipedia presence, 132 language editions.
 
-A level B is an honest pick, not an audience measure. A sourced national poll, or sales for a contemporary novel, could change the answer. If you know of one, an issue on the site's repository is enough to flag it.
+A level B is a pick, not an audience measure. A sourced national poll, or sales for a contemporary novel, could change the answer. If you know of one, an issue on the site's repository is enough to flag it.
 
 For an Italian evening you do not have to read the whole poem: the *Inferno* stands alone, and Leone's film takes two hours.
 
 ## What do the other rankings say?
 
-Other lists measure something else, and they are right to. In the Letterboxd list we pulled, the top Italian film is *The Good, the Bad and the Ugly* (1966), a ratings ranking, not an attendance one. The film sold 11,364,221 tickets in Italy, 13th among Italian productions. On TMDB, the most-voted Italian film is *Life Is Beautiful* (14,339 votes).
+Other lists measure something else. In the Letterboxd list we pulled, the top Italian film is *The Good, the Bad and the Ugly* (1966), a ratings ranking rather than an attendance one. The film sold 11,364,221 tickets in Italy, 13th among Italian productions. On TMDB, the most-voted Italian film is *Life Is Beautiful* (14,339 votes).
 
-None of these answers "what did Italians go to see in huge numbers?". They answer "what lasted?". The two questions give different lists, and the best evening is often to watch one film from each.
+None of these rankings says what Italians went to see in huge numbers: they say what lasted. The two questions give different lists, and the best evening is often to watch one film from each.
 
 ## An Italian evening in three parts
 
 Leone's film runs 95 minutes. It fits one evening, and the country page puts it next to its trailer. An episode of *Montalbano* fits another, with Sicily as the backdrop. The book takes longer: treat it as a long read you move through canto by canto.
 
-The order hardly matters. What counts is seeing what Italy watched in huge numbers: a western co-produced with Spain and West Germany, a Sicilian inspector, a medieval poem. Three very different forms, three different levels of proof, and the same country.
+The order hardly matters. A western co-produced with Spain and West Germany, a Sicilian inspector and a medieval poem rest on different levels of proof.
 
 ## The site's three picks for Italy
 

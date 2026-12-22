@@ -27,7 +27,7 @@ Cet article décrit le tirage tel qu'il fonctionne, puis propose un mode d'emplo
 
 Le bouton « Tirer un pays » lance un décompte 3, 2, 1 pendant lequel les pays clignotent sur la carte, puis la page affiche le pays tiré avec son trio. Le pays est choisi au hasard parmi ceux qui ont au moins une œuvre et dont vous n'avez pas tout vu.
 
-Concrètement, le tirage écarte le pays déjà affiché et les pays dont vous avez coché le film, le livre et la série comme vus. Si vous avez tout fait, il retire parmi tous les pays. Le décompte est sauté si l'onglet est en arrière-plan ou si votre appareil demande de réduire les animations : le résultat apparaît tout de suite.
+Le tirage écarte le pays déjà affiché et les pays dont vous avez coché le film, le livre et la série comme vus. Si vous avez tout fait, il retire parmi tous les pays. Le décompte est sauté si l'onglet est en arrière-plan ou si votre appareil demande de réduire les animations : le résultat apparaît tout de suite.
 
 197 pays ont au moins une œuvre sur les 199 du site. Les deux autres, la Micronésie et les Palaos, n'ont aucune œuvre retenue : la base de films que nous utilisons ne contient que des documentaires pour eux, et ils sont exclus du tirage.
 
@@ -63,7 +63,7 @@ Un exemple : si le tirage tombe sur la Corée du Sud, la fiche donne *L'Amiral*
 
 Oui : le tirage est uniforme. Chaque pays encore admissible a exactement la même probabilité, qu'il ait un milliard d'habitants ou quelques dizaines de milliers. Aucune pondération par la population ou par la taille du cinéma n'entre en jeu.
 
-Conséquence pratique : vous tomberez plus souvent sur un petit pays que sur un géant, puisqu'il y en a bien plus. C'est le comportement du site, pas un biais caché. Il pousse à sortir des cinq ou six cinémas que l'on connaît déjà, et c'est son intérêt. Si vous tombez sur un pays dont le trio est faible, retirez-en un : le tirage est fait pour ça, et personne ne vous le reprochera.
+Conséquence pratique : vous tomberez plus souvent sur un petit pays que sur un géant, puisqu'il y en a bien plus. Il pousse à sortir des cinq ou six cinémas que l'on connaît déjà, et c'est son intérêt. Si vous tombez sur un pays dont le trio est faible, retirez-en un.
 
 ## Quelle part des pays tirés a ses trois œuvres, et de quel niveau ?
 
@@ -75,12 +75,12 @@ Pour les livres, 32 des 171 retenus sont en A, 61 en B et 78 en C. Pour les sér
 
 La carte de l'accueil se règle sur films, livres, séries ou tout, et chaque pays se clique pour ouvrir sa fiche. Le [catalogue](/catalogue/?tab=film) se filtre par continent et par type d'œuvre, avec un onglet pour chacun.
 
-Une règle qui marche bien : un pays par semaine, tiré le dimanche soir, avec le film le vendredi et le livre qui traîne sur la table de nuit. Cela fait cinquante-deux pays par an, un quart du site. C'est notre habitude, pas une obligation : le tirage ne punit personne qui l'ignore.
+Une règle qui marche bien : un pays par semaine, tiré le dimanche soir, avec le film le vendredi et le livre qui traîne sur la table de nuit. Cela fait cinquante-deux pays par an, un quart du site. C'est notre habitude.
 
 ## Peut-on garder trace de ses soirées ?
 
 Oui, sans compte. Le suivi « vu » et « ma liste » est enregistré dans votre navigateur. La page d'accueil affiche alors une rangée « Ma liste » et une rangée de vos soirées passées, et le [catalogue](/catalogue/?tab=film) permet de filtrer les films, les livres et les séries.
 
-Il y a une limite : ce suivi reste sur l'appareil et le navigateur où vous l'avez fait. Changez de navigateur, ou passez en navigation privée, et la liste repart de zéro. C'est le prix de l'absence de compte, que nous assumons.
+Il y a une limite : ce suivi reste sur l'appareil et le navigateur où vous l'avez fait. Changez de navigateur, ou passez en navigation privée, et la liste repart de zéro. C'est le prix de l'absence de compte.
 
 Pour continuer sans tirage, le [défi lecture tour du monde](/blog/defi-lecture-tour-du-monde/) propose le même principe côté livres, et l'article [Un film par pays](/blog/un-film-par-pays/) explique pourquoi nous classons à l'audience nationale plutôt qu'à la note.

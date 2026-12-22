@@ -25,7 +25,7 @@ The site picks the book most read in the country, with a reliability level: A fo
 
 The bias is plain from the start: reading evidence is scarce in Africa. Few countries publish sales charts. The school curriculum then becomes the best measure available: a book studied in class is read by a whole generation, even if pleasure is not always part of it.
 
-We say it plainly: sometimes the site's "most read" is "most taught".
+Sometimes the site's "most read" is "most taught".
 
 ## African literature country by country: each book and its level
 
@@ -104,7 +104,7 @@ Each has a limit the site writes on the country page. Mariama Bâ's 750,000 copi
 
 Because no national figure exists for Nigeria: Chinua Achebe's 1958 novel is picked for its presence in 38 Wikipedia language editions. Yet it is one of the most translated works of literature in the world, in over fifty languages, according to [Wikipedia](https://en.wikipedia.org/wiki/Things_Fall_Apart).
 
-That is the whole point of level B: a defensible pick, not a measure. A poll of Nigerian readers, or the list of texts set by exams, like the WAEC list the site uses for Ghana, could change the answer. We would rather write that than pass off a famous classic as the most-read book.
+Level B is a defensible pick with no measure behind it. A poll of Nigerian readers, or the list of texts set by exams, like the WAEC list the site uses for Ghana, could change the answer. We would rather write that than pass off a famous classic as the most-read book.
 
 For Ghana, the site picks Efua Sutherland's *The Marriage of Anansewa* (1975), the only work by a Ghanaian woman author on prose or drama in the [harmonised WAEC list 2026-2030](https://www.waecnigeria.org/sites/default/files/2023-06/LITERATURE-IN-ENG%202026-2030.pdf), on the WASSCE syllabus taken in Ghana. Level B.
 
@@ -112,7 +112,7 @@ For Ghana, the site picks Efua Sutherland's *The Marriage of Anansewa* (1975), t
 
 Three Arabic-language books come from rankings or figures that go beyond the country. In Algeria, Ahlam Mosteghanemi's *Memory in the Flesh* (1994) passed one million copies in the Arab world, excluding pirated editions according to the author's own site, and 2.3 million for her whole work according to Forbes (2006). In Egypt, Naguib Mahfouz's *The Cairo Trilogy* is number one in the Arab Writers Union's list of the 100 best Arabic novels of the twentieth century (2001). In Sudan, Tayeb Salih's *Season of Migration to the North* was voted the most important Arabic novel of the twentieth century in 2001 by the Arab Literary Academy in Damascus.
 
-These rankings are **pan-Arab**: writers and critics, not Sudanese readers. The site says so on each page and files the three at level B. For a comparison, [African cinema](/en/blog/african-movies/) raises the same reliability questions country by country, and [Nollywood](/en/blog/nollywood-movies/) shows how one national industry is measured.
+These rankings are pan-Arab: they come from writers and critics, not from Sudanese readers. The site says so on each page and files the three at level B. For a comparison, [African cinema](/en/blog/african-movies/) raises the same reliability questions country by country, and [Nollywood](/en/blog/nollywood-movies/) shows how one national industry is measured.
 
 ## How to use this table to read
 

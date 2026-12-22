@@ -17,7 +17,7 @@ faq:
     a: "Oui. Le film national le plus vu est Recep İvedik 5 (2017), une comédie, avec 7 437 050 entrées selon la liste de Wikipédia turc. Recep İvedik 4 (2014) suit de peu avec 7 374 931 entrées. Le niveau est A, box-office national sourcé."
 ---
 
-La série turque la plus regardée en Turquie est *Asmalı Konak* (2002-2003) : son dernier épisode, le 16 juin 2003, a atteint 28,50 de rating et 81 % de part d'audience dans le groupe AB. C'est le record que la presse turque cite encore aujourd'hui. Il ne dit pas quelle série turque a le plus voyagé, et c'est exactement ce qui nous intéresse.
+La série turque la plus regardée en Turquie est *Asmalı Konak* (2002-2003) : son dernier épisode, le 16 juin 2003, a atteint 28,50 de rating et 81 % de part d'audience dans le groupe AB. C'est le record que la presse turque cite encore aujourd'hui. Il ne dit pas quelle série turque a le plus voyagé.
 
 Ce billet explique ce chiffre, ce qu'il mesure, et pourquoi il ne ressemble pas aux listes de séries turques à voir.
 
@@ -31,7 +31,7 @@ Sur la fiche [Turquie](/pays/tr/) d'Around the World, la série est classée au 
 
 ## Pourquoi parler d'audience nationale plutôt que de popularité ?
 
-Parce que les listes de séries turques les plus connues répondent à une autre question. Les classements d'IMDb, les pages de plateformes ou les sélections de blogs reposent sur la note des spectateurs ou sur la popularité en ligne, sans isoler le public turc. Ils sont utiles pour choisir quoi regarder, et ils font bien leur travail.
+Parce que les listes de séries turques les plus connues répondent à une autre question. Les classements d'IMDb, les pages de plateformes ou les sélections de blogs reposent sur la note des spectateurs ou sur la popularité en ligne, sans isoler le public turc. Ils servent à choisir quoi regarder.
 
 Notre question est plus étroite : quelle série a réuni le plus de Turcs, chez eux ? Les deux réponses ne coïncident pas forcément. Une série qui voyage peut avoir été un succès moyen à domicile, et une série très regardée en Turquie peut ne jamais avoir quitté le pays.
 
@@ -64,13 +64,13 @@ Trois limites s'appliquent. Le groupe AB regroupe les foyers les plus aisés : 
 
 La presse turque note elle-même qu'aucun de ces chiffres ne vient d'une archive officielle : ils sont repris de compilations différentes (Yeni Nesil, 18 novembre 2026).
 
-Notre niveau A dit donc : chiffre sourcé, pas chiffre parfait. Sur la fiche, la source d'origine était une compilation relayée sur les réseaux sociaux. Ce billet la recoupe avec la presse de 2003, ce qui la renforce.
+Notre niveau A garantit donc un chiffre sourcé, sans garantie d'exactitude. Sur la fiche, la source d'origine était une compilation relayée sur les réseaux sociaux. Ce billet la recoupe avec la presse de 2003, ce qui la renforce.
 
 ## Ce record peut-il être battu aujourd'hui ?
 
 Très probablement pas. La télévision turque ne rassemble plus le même public : la presse turque note qu'une série à 9 ou 10 de rating passe pour un succès, alors qu'un 6 ou un 7 était presque un échec il y a vingt ans (Akşam, 13 avril 2026). Les plateformes et la multiplication des chaînes ont réparti l'audience.
 
-Le record de 2003 reste donc un chiffre d'époque, pas un seuil à franchir. Le site affiche l'année de la série à côté de son chiffre, pour que la comparaison reste honnête. Pour une série récente, il faudrait regarder la plateforme plutôt que l'antenne, et ces chiffres sont rarement publiés.
+Le record de 2003 reste un chiffre d'époque. Le site affiche l'année de la série à côté de son chiffre, pour que la comparaison reste honnête. Pour une série récente, il faudrait regarder la plateforme plutôt que l'antenne, et ces chiffres sont rarement publiés.
 
 ## Et le film, et le livre, de la même soirée ?
 
@@ -80,13 +80,13 @@ Le film le plus vu est *Recep İvedik 5* (2017), 7 437 050 entrées d'après
 
 Le livre est *La Madone au manteau de fourrure* de Sabahattin Ali (1943), 1 625 922 exemplaires vendus entre 1998 et juillet 2017 selon les chiffres de l'éditeur Yapı Kredi Yayınları, relayés par un portail de lecture. Le niveau est B : un seul éditeur, un arrêt en 2017, aucune comparaison chiffrée avec d'autres romans turcs. Une liste de best-sellers nationaux place aussi ce roman en tête, sans chiffre.
 
-La combinaison est inattendue : une comédie populaire, un roman d'amour de 1943 et un feuilleton de 2003. C'est ce que donne un classement à l'audience.
+La combinaison est inattendue : une comédie populaire, un roman d'amour de 1943 et un feuilleton de 2003.
 
 ## Peut-on comparer avec les séries des autres pays ?
 
 Pas directement : chaque pays a sa propre mesure. Le 28,50 turc est un rating de groupe AB, pas une part de foyers.
 
-En France, le site retient *Dolmen* (2005), 12 879 360 téléspectateurs pour son dernier épisode d'après Médiamétrie. Au Brésil, *Avenida Brasil* (2012) fait 50,9 points d'audience Ibope. En Corée du Sud, *그대 그리고 나* atteint 66,9 % des foyers. Quatre pays, quatre unités. Ce que le niveau A garantit, c'est que chaque chiffre vient d'une mesure d'audience faite dans son pays, avec sa source. Il ne garantit pas que les chiffres s'alignent sur une même échelle.
+En France, le site retient *Dolmen* (2005), 12 879 360 téléspectateurs pour son dernier épisode d'après Médiamétrie. Au Brésil, *Avenida Brasil* (2012) fait 50,9 points d'audience Ibope. En Corée du Sud, *그대 그리고 나* atteint 66,9 % des foyers. Le niveau A garantit que chaque chiffre vient d'une mesure d'audience faite dans son pays, avec sa source, pas que les chiffres s'alignent sur une même échelle.
 
 ## Comment regarder une série turque du site ?
 

@@ -33,7 +33,7 @@ La fiche du site n'a ni note ni bande-annonce (pas de fiche TMDB) et aucune plat
 
 Oui, parce que la salle marocaine a perdu l'essentiel de son public : 20,4 millions d'entrées en 1993, 1,88 million en 2019, d'après le tableau de la page [Wikipédia « Cinéma marocain »](https://fr.wikipedia.org/wiki/Cin%C3%A9ma_marocain), consultée le 22 décembre 2026. Les chiffres de cette page s'arrêtent à 2019. L'article attribue le déclin à la fermeture ou à l'abandon de la plupart des cinémas de quartier.
 
-En 2012, les films marocains faisaient 681 341 des 2 011 294 entrées, soit 33,8 %, d'après le CCM cité par [Wikipédia en anglais](https://en.wikipedia.org/wiki/Cinema_of_Morocco). Pour l'échelle, un seul film à 500 000 entrées pèse environ un quart des entrées de toute l'année 2019. La comparaison mélange deux années : c'est un ordre de grandeur, pas une part de marché.
+En 2012, les films marocains faisaient 681 341 des 2 011 294 entrées, soit 33,8 %, d'après le CCM cité par [Wikipédia en anglais](https://en.wikipedia.org/wiki/Cinema_of_Morocco). Pour l'échelle, un seul film à 500 000 entrées pèse environ un quart des entrées de toute l'année 2019. La comparaison mélange deux années : à lire comme un ordre de grandeur.
 
 ## Quels autres films marocains ont fait le plus d'entrées ?
 

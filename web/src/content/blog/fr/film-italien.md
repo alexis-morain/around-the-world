@@ -17,7 +17,7 @@ faq:
     a: "La Divine Comédie de Dante, au niveau B : le site ne trouve ni chiffre de ventes ni sondage national, et la retient parce que c'est l'œuvre italienne la plus présente sur Wikipédia (132 versions linguistiques). Un sondage de lecteurs sourcé pourrait la remplacer."
 ---
 
-Le film italien le plus vu en Italie, selon le site, est *Pour une poignée de dollars* (*Per un pugno di dollari*, 1964), avec 14 797 275 entrées. C'est un niveau A, mais pas un verdict sans appel : deux films italiens le devancent sur le papier, et nous expliquons pourquoi nous les écartons.
+Le film italien le plus vu en Italie, selon le site, est *Pour une poignée de dollars* (*Per un pugno di dollari*, 1964), avec 14 797 275 entrées. C'est un niveau A avec une réserve : deux films italiens le devancent sur le papier, et nous expliquons pourquoi nous les écartons.
 
 ## Quel est le film italien le plus vu en Italie ?
 
@@ -36,11 +36,11 @@ Les entrées valent mieux que les euros pour comparer des époques : un billet 
 
 ## Pourquoi pas *Guerre et Paix* ou *Le Dernier Tango à Paris* ?
 
-Parce que le site cherche le film **national**, et que ces deux films sont des coproductions écartées pour la langue ou la nationalité. C'est un arbitrage, il est écrit sur la fiche du pays, et un lecteur qui compte autrement trouvera une autre réponse.
+Parce que le site cherche le film national, et que ces deux films sont des coproductions écartées pour la langue ou la nationalité. C'est un arbitrage, il est écrit sur la fiche du pays, et un lecteur qui compte autrement trouvera une autre réponse.
 
 *Pour une poignée de dollars* est lui aussi une coproduction (Italie, Espagne, Allemagne de l'Ouest). Nous l'avons gardé après vérification : la société de production, Jolly Film, et le réalisateur, Sergio Leone, sont italiens. La frontière est floue, et la note de la fiche le dit : « ambigu ».
 
-C'est la raison pour laquelle le niveau A signifie « box-office national sourcé », pas « classement incontestable ». La [page Méthode](/methode/) explique les niveaux A à D.
+Le niveau A signifie donc « box-office national sourcé », sans garantie de classement incontestable. La [page Méthode](/methode/) explique les niveaux A à D.
 
 ## Quel est le plus gros succès italien en euros ?
 
@@ -56,27 +56,27 @@ Ces films dominent en euros, pas en entrées : d'après la même page, *La vita
 
 La série adapte les romans policiers d'Andrea Camilleri et se passe à Vigata, ville imaginaire de Sicile. Elle a donné naissance à une préquelle, *Il giovane Montalbano*, en 2012.
 
-Ce chiffre vaut pour une seule soirée, pas pour une carrière en salles : les deux mesures ne se comparent pas. Mais il rappelle que la télévision de la Rai pèse autant que le cinéma dans la mémoire du pays.
+Ce chiffre vaut pour une seule soirée, et non pour une carrière en salles : les deux mesures ne se comparent pas.
 
 ## Quel livre représente l'Italie ?
 
 La Divine Comédie de Dante (*La Divina Commedia*, achevée vers 1321), au niveau B : le site n'a trouvé ni chiffre de ventes ni sondage national de lecteurs, et retient l'œuvre italienne la plus présente sur Wikipédia, avec 132 versions linguistiques.
 
-Un niveau B est un choix honnête mais pas une mesure d'audience. Un sondage national sourcé ou un chiffre de ventes pour un roman contemporain pourrait changer la réponse : si vous en connaissez un, une issue sur le dépôt du site suffit pour le signaler.
+Un niveau B est un choix, pas une mesure d'audience. Un sondage national sourcé ou un chiffre de ventes pour un roman contemporain pourrait changer la réponse : si vous en connaissez un, une issue sur le dépôt du site suffit pour le signaler.
 
 Pour une soirée italienne, rien n'oblige à lire le poème en entier : l'*Enfer* se lit seul, et le film de Leone se regarde en deux heures.
 
 ## Ce que disent les autres classements
 
-Les autres listes mesurent autre chose, et elles ont raison de le faire. Sur Letterboxd, la liste que nous avons relevée place *Le Bon, la Brute et le Truand* (1966) en tête des films italiens, un classement de notes, pas de fréquentation. Le film a fait 11 364 221 entrées en Italie, le 13e rang des productions italiennes. Sur TMDB, le film italien le plus voté est *La vie est belle* (14 339 votes).
+Les autres listes mesurent autre chose. Sur Letterboxd, la liste que nous avons relevée place *Le Bon, la Brute et le Truand* (1966) en tête des films italiens, un classement de notes et non de fréquentation. Le film a fait 11 364 221 entrées en Italie, le 13e rang des productions italiennes. Sur TMDB, le film italien le plus voté est *La vie est belle* (14 339 votes).
 
-Aucun de ces classements ne répond à la question « qu'est-ce que les Italiens ont vu en masse ? ». Ils répondent à « qu'est-ce qui est resté ? ». Les deux questions donnent des listes différentes, et la meilleure soirée consiste souvent à regarder les deux films.
+Aucun de ces classements ne dit ce que les Italiens ont vu en masse : ils disent ce qui est resté. Les deux questions donnent des listes différentes, et le mieux est souvent de regarder les deux films.
 
 ## Une soirée italienne en trois temps
 
 Le film de Leone dure 95 minutes. Il se regarde en une soirée, et la fiche du pays le place avec sa bande-annonce. Un épisode de *Montalbano* tient dans une autre soirée, avec la Sicile en toile de fond. Le livre, lui, demande plus de temps : prenez-le comme une lecture au long cours, qu'on avance par chants.
 
-L'ordre importe peu. Ce qui compte, c'est de voir ce que l'Italie a regardé en masse : un western coproduit avec l'Espagne et l'Allemagne de l'Ouest, un commissaire sicilien, un poème médiéval. Trois formes très éloignées, trois niveaux de preuve différents, et le même pays.
+L'ordre importe peu. Un western coproduit avec l'Espagne et l'Allemagne de l'Ouest, un commissaire sicilien et un poème médiéval reposent sur des niveaux de preuve différents.
 
 ## Les trois œuvres du site pour l'Italie
 

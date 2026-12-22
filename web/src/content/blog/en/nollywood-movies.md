@@ -10,7 +10,7 @@ faq:
   - q: "What is the highest-grossing Nollywood movie?"
     a: "By raw box office in Nigerian cinemas it is Behind the Scenes (2025, directed by Funke Akindele) at ₦2,760,111,506, according to the Wikipedia list of highest-grossing Nigerian films. The figure is not adjusted for inflation, so it favours recent films. The ranking is still moving with 2026 releases."
   - q: "Why is Nollywood's reliability level only A on a raw figure?"
-    a: "The site grades a film A when its national box office is sourced, and here the source is a ranking in current naira. There is no reliable admissions series comparable to those of other countries. Level A says the source exists, not that comparing 2016 with 2025 is fair."
+    a: "The site grades a film A when its national box office is sourced, and here the source is a ranking in current naira. There is no reliable admissions series comparable to those of other countries. Level A only guarantees that the source exists, not that comparing 2016 with 2025 is fair."
   - q: "Do streaming and video sales count in the Nigerian box office?"
     a: "No. The list excludes special screenings, DVD sales, online streaming and cinemas outside English-speaking West Africa. A large share of Nollywood lives on those channels, so the ranking only measures cinema attendance in Nigeria, and a film can be widely watched without appearing in it."
   - q: "Does Ghana have a Nollywood equivalent?"
@@ -49,7 +49,7 @@ The same Wikipedia page has an inflation-adjusted franchise table compiled by MG
 
 One director: Funke Akindele directed the top three films on the list, and her films total ₦7,537,579,984.
 
-That total covers *Behind the Scenes*, *Everybody Loves Jenifa*, *A Tribe Called Judah*, *Battle on Buka Street*, *Omo Ghetto: The Saga* and *Your Excellency*. The second name in the directors table, Tunde Olaoye, appears through his two biggest films, co-directed with her, at ₦4,642,497,054. That says one thing about the market: at the Nigerian box office a few names carry a large share of the total. A film-by-film ranking hides that concentration, since a single film can pull a name to the top. It is one of the biases of this level A: it describes hits, not the diversity of what is produced.
+That total covers *Behind the Scenes*, *Everybody Loves Jenifa*, *A Tribe Called Judah*, *Battle on Buka Street*, *Omo Ghetto: The Saga* and *Your Excellency*. The second name in the directors table, Tunde Olaoye, appears through his two biggest films, co-directed with her, at ₦4,642,497,054. So at the Nigerian box office a few names carry a large share of the total. A film-by-film ranking hides that concentration, since a single film can pull a name to the top. It is one of the biases of this level A: it describes hits, not the diversity of what is produced.
 
 ## Is "Nollywood" the same as Nigerian cinema?
 
@@ -61,7 +61,7 @@ The list we use is titled "highest-grossing Nigerian films", not Nollywood films
 
 The site's rule is simple: level A means a sourced national box office, and this film has one.
 
-Level A says the source exists, not that the comparison is fair. The entry's note says so: a Funke Akindele film, in Nigerian English with Yoruba and pidgin, grosses not adjusted, so "the ranking mixes eras". The site would rather show that flaw than hide it. By contrast, [Brazil](/en/country/br/) has admissions (11.1 million for *Elite Squad: The Enemy Within*), a steadier measure over time. That is the logic of our opening piece, [a movie from every country, chosen by national audience](/en/blog/movie-from-every-country/): take the best available data and display its level.
+Level A only guarantees that the source exists. The entry's note says so: a Funke Akindele film, in Nigerian English with Yoruba and pidgin, grosses not adjusted, so "the ranking mixes eras". The site would rather show that flaw than hide it. By contrast, [Brazil](/en/country/br/) has admissions (11.1 million for *Elite Squad: The Enemy Within*), a steadier measure over time. That is the logic of our opening piece, [a movie from every country, chosen by national audience](/en/blog/movie-from-every-country/): take the best available data and display its level.
 
 ## What about Nigeria's book and series?
 
@@ -79,10 +79,10 @@ The entry says no local box office is tracked: the most common source for grosse
 
 Quote it with its date and its currency: "₦2.76 billion in Nigerian cinemas, unadjusted, as of December 2026."
 
-Without that, the figure misleads. Naira values from 2016 and 2025 are not comparable, the chart is still moving with 2026 releases, and the list leaves out every channel except cinemas. If a headline says "highest-grossing Nollywood film ever" with no qualifier, it is dropping at least three conditions. The site keeps all three in the entry's note, and this article repeats them so that a reader who quotes the number can do it correctly.
+Without that, the figure misleads. Naira values from 2016 and 2025 are not comparable, the chart is still moving with 2026 releases, and the list leaves out every channel except cinemas. If a headline says "highest-grossing Nollywood film ever" with no qualifier, it is dropping at least three conditions. The site keeps all three in the entry's note.
 
 ## Where should you start with Nollywood?
 
 Start with a film near the top of the chart, but read it as a comedy or family drama with a huge local audience, not as the shop window of a whole industry.
 
-*Behind the Scenes* follows a real estate mogul who gives until there is nothing left of herself. For a wider view, the [film catalogue](/en/catalogue/?tab=film) lets you compare reliability levels from one country to the next, and the [Method page](/en/methode/) explains how to read A, B, C and D. If a stronger source turns up, such as published Nigerian admissions, the entry will be corrected.
+For a wider view, the [film catalogue](/en/catalogue/?tab=film) lets you compare reliability levels from one country to the next, and the [Method page](/en/methode/) explains how to read A, B, C and D. If a stronger source turns up, such as published Nigerian admissions, the entry will be corrected.

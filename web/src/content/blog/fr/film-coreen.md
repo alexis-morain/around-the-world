@@ -19,7 +19,7 @@ faq:
 
 Le film coréen le plus vu en Corée du Sud est *L'Amiral* (명량, 2014) de Kim Han-min : 17 616 661 entrées selon les chiffres de l'institut du cinéma coréen (KOFIC). Un film de 2026, *The King's Warden*, s'en est approché à moins de 700 000 entrées sans le dépasser.
 
-C'est le choix d'Around the World pour la Corée du Sud, au niveau A, et il raconte plus de choses sur le pays que le film coréen qu'on voit à l'étranger.
+C'est le choix d'Around the World pour la Corée du Sud, au niveau A, et il en dit plus sur le pays que le film coréen qu'on voit à l'étranger.
 
 ## Quels sont les films coréens les plus vus en Corée du Sud ?
 
@@ -50,13 +50,13 @@ En revanche, il s'est arrêté avant *L'Amiral*. Au classement par recettes, la 
 
 ## Ce que le box-office coréen dit du pays
 
-Que le public coréen aime les films qu'il reconnaît. Les plus gros succès nationaux sont très souvent des films historiques, avec un protagoniste unique et un événement que tout le monde connaît.
+Le public coréen aime les films qu'il reconnaît. Les plus gros succès nationaux sont très souvent des films historiques, avec un protagoniste unique et un événement que tout le monde connaît.
 
 Dans la seule tête du classement : *L'Amiral* (une guerre au XVIe siècle), *The King's Warden* (un roi déchu en 1457), *Ode to My Father* (l'histoire coréenne depuis la guerre de Corée), *12.12 : The Day* (le coup d'État de 1979). Les critiques coréens en tirent la même règle, citée sur Wikipédia d'après le quotidien Hankyoreh : les films à plus de 10 millions d'entrées ont un seul héros, un lien émotionnel avec le public, un conflit à plusieurs niveaux et une histoire familière, et reflètent la situation sociale et l'histoire du pays.
 
 Les mêmes visages reviennent. Ryu Seung-ryong joue dans quatre films du top 15 (*L'Amiral*, *Extreme Job*, *Miracle in Cell No. 7* et *Masquerade*) et Hwang Jung-min dans trois films du top 7 (*Ode to My Father*, *Veteran* et *12.12 : The Day*), d'après la colonne des distributions de la liste Wikipédia. Quelques acteurs portent le box-office, et le public les suit d'un film à l'autre.
 
-La comédie tient aussi sa place, avec *Extreme Job* en troisième position. Mais l'histoire nationale domine, ce qui est assez différent de l'image du cinéma coréen vue de l'étranger.
+La comédie tient aussi sa place, avec *Extreme Job* en troisième position. Mais l'histoire nationale domine, assez loin de l'image du cinéma coréen vue de l'étranger.
 
 ## Comment lire les chiffres du KOFIC ?
 
@@ -70,21 +70,21 @@ Le film d'animation coréen le plus vu est *Leafie, A Hen into the Wild* (마당
 
 ## Et *Parasite*, et les films coréens connus à l'étranger ?
 
-*Parasite* (2019) n'est que 25e des films nationaux, avec 10 316 367 entrées. C'est un très grand succès, qui ne ressemble pas à un record de public.
+*Parasite* (2019) n'est que 25e des films nationaux, avec 10 316 367 entrées. C'est un très grand succès, mais pas un record de public.
 
-Le site tient compte de cette différence : sous le film le plus vu, la [fiche Corée du Sud](/pays/kr/) cite le film du pays le mieux noté sur Letterboxd, qui est justement *Parasite*, d'après la liste de Matias Luna. Même logique pour *Train to Busan* (2016), 19e avec 11 567 662 entrées, et *Exhuma* (2024), 17e avec 11 914 798. Letterboxd ou IMDb classent à la note et font bien leur travail : on y trouve ce que le monde a aimé. Nous répondons à l'autre question, celle de l'audience chez soi, comme l'explique l'article sur [un film par pays](/blog/un-film-par-pays/).
+Le site tient compte de cette différence : sous le film le plus vu, la [fiche Corée du Sud](/pays/kr/) cite le film du pays le mieux noté sur Letterboxd, qui est justement *Parasite*, d'après la liste de Matias Luna. Même logique pour *Train to Busan* (2016), 19e avec 11 567 662 entrées, et *Exhuma* (2024), 17e avec 11 914 798. Letterboxd et IMDb classent à la note : on y trouve ce que le monde a aimé. Nous répondons à l'autre question, celle de l'audience chez soi, comme l'explique l'article sur [un film par pays](/blog/un-film-par-pays/).
 
 ## Quel film du haut du classement regarder en premier ?
 
 Cela dépend de la soirée. Pour l'histoire nationale, *L'Amiral* ou *12.12 : The Day*. Pour rire, *Extreme Job*, la comédie la plus vue du tableau. Pour un film de monstre, *The Host* (2006), 13 019 740 entrées, de Bong Joon-ho, qui a aussi réalisé *Parasite*. Pour des zombies, *Train to Busan*, 11 567 662 entrées.
 
-Tous sont des films nationaux, tournés en coréen par une équipe coréenne. N'attendez pas la même expérience que *Parasite* : une liste classée à l'audience penche vers les films qui rassemblent. Le site donne son choix pour chaque pays, pas un verdict de qualité.
+Tous sont des films nationaux, tournés en coréen par une équipe coréenne. N'attendez pas la même expérience que *Parasite* : une liste classée à l'audience penche vers les films qui rassemblent. Le site donne un choix par pays, sans verdict de qualité.
 
 ## Le livre et la série du même pays
 
-Une soirée coréenne ne s'arrête pas au cinéma. Le livre choisi est *Celui qui revient* (소년이 온다, 2014) de Han Kang, premier de tous les livres vendus chez Yes24 sur 2016 à 2025, avec *La Végétarienne* sixième. C'est un niveau A, mais fragile : une seule librairie, dix ans de ventes, un pic après le Nobel 2024, pas de nombre d'exemplaires.
+Côté livre, le choix est *Celui qui revient* (소년이 온다, 2014) de Han Kang, premier de tous les livres vendus chez Yes24 sur 2016 à 2025, avec *La Végétarienne* sixième. C'est un niveau A, mais fragile : une seule librairie, dix ans de ventes, un pic après le Nobel 2024, pas de nombre d'exemplaires.
 
-La série est *그대 그리고 나* (1997), diffusée sur MBC, 66,9 % des foyers pour son dernier épisode le 26 avril 1998 selon Nielsen Korea. C'est la première des séries de la télévision hertzienne dans le classement national des audiences de foyers, devant *First Love* (65,8 %) et *What Is Love* (64,9 %). Là encore, c'est un chiffre ancien : il ne dit rien des dramas récents, qui se regardent sur des plateformes. Le [catalogue des séries](/catalogue/?tab=series) montre où chaque pays en est avec ses sources. Pour les séries turques et leurs records de rating, la logique est la même, détaillée dans l'article sur la [série turque la plus regardée](/blog/series-turques/).
+La série est *그대 그리고 나* (1997), diffusée sur MBC, 66,9 % des foyers pour son dernier épisode le 26 avril 1998 selon Nielsen Korea. C'est la première des séries de la télévision hertzienne dans le classement national des audiences de foyers, devant *First Love* (65,8 %) et *What Is Love* (64,9 %). Là encore, le chiffre est ancien et ne dit rien des dramas récents, qui se regardent sur des plateformes. Le [catalogue des séries](/catalogue/?tab=series) montre où chaque pays en est avec ses sources. Pour les séries turques et leurs records de rating, la logique est la même, détaillée dans l'article sur la [série turque la plus regardée](/blog/series-turques/).
 
 ## Comment voir un film coréen du site ?
 

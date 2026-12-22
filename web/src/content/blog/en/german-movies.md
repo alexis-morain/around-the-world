@@ -19,19 +19,19 @@ faq:
 
 The best German movies, ranked by how many Germans actually bought a ticket, start with *Die Trapp-Familie* (*The Trapp Family*, 1956): about 26.8 million admissions in West Germany. That total is an estimate, and we say so. The biggest German movie since 1990 is *Der Schuh des Manitu* (2001), at 11.7 million.
 
-Around the World gives both films level A, meaning a national audience figure with a source. Germany's book and TV series follow the same rule, and they tell the same story: a country that watched and read together, in the 1950s and the 1980s.
+Around the World gives both films level A, meaning a national audience figure with a source. Germany's book and TV series follow the same rule.
 
 ## Best German movies: what is the most-watched of all time?
 
 *Die Trapp-Familie* (1956), directed by Wolfgang Liebeneiner, has 26,841,777 admissions in insidekino's chart, nearly twice the runner-up. It follows a widowed baron, a former naval officer with seven children, and the novice from a Salzburg convent who comes to his house.
 
-If that sounds familiar, it should. It was made years before *The Sound of Music*, which tells the same family's story. It had a sequel in 1958, *Die Trapp-Familie in Amerika*, at 10.7 million admissions: even the sequel ranks eleventh on the chart.
+It was made years before *The Sound of Music*, which tells the same family's story. It had a sequel in 1958, *Die Trapp-Familie in Amerika*, at 10.7 million admissions: even the sequel ranks eleventh on the chart.
 
 That is the point of ranking by home audience: the film Germans queued for in 1956 is not the one the English-speaking world remembers. TMDB's synopsis calls it the first film made about the Trapp family, years before the Hollywood version.
 
 Our source is insidekino's chart of German films since 1954, dated 25 May 2026 (accessed 22 December 2026). The scope matters: it covers the Federal Republic, not East Germany.
 
-The 1950s own the top of the table, and not by a small margin. Of the ten biggest films, eight came out between 1954 and 1958, a ninth in 1960, and only one after that: *Der Schuh des Manitu*. There are comedies, war films and novel adaptations, with stars like Heinz Rühmann and Ruth Leuwerik. A ranking by national audience makes that weight of the past visible, where a ratings list erases it. For anyone planning a German movie night, it means the most-watched films are mostly old, and the country page tells you which one to start with.
+The 1950s own the top of the table, and not by a small margin. Of the ten biggest films, eight came out between 1954 and 1958, a ninth in 1960, and only one after that: *Der Schuh des Manitu*. There are comedies, war films and novel adaptations, with stars like Heinz Rühmann and Ruth Leuwerik. A ranking by national audience makes that weight of the past visible, where a ratings list erases it.
 
 ## How reliable is the 26.8 million figure?
 
@@ -55,7 +55,7 @@ There is one more caveat, noted on the country page: in East Germany, *Die Gesch
 
 The sequel *Das Kanu des Manitu* (2025) had 5,085,499 viewers when the chart was last updated, on 25 May 2026. It was still in cinemas, so that total will move.
 
-The contrast is sharp. The 1950s record is a heritage film seen by tens of millions. The recent record is a western parody, and it is less than half the size.
+The 1950s record is a heritage film seen by tens of millions. The recent record is a western parody, at less than half the size.
 
 ## Is Perfume Germany's favorite book?
 
@@ -83,7 +83,7 @@ On books, Austria is represented by Stefan Zweig's *The Royal Game* and Switzerl
 
 ## Do ratings lists say something else?
 
-They do, and that is not a flaw in the lists. Letterboxd and TMDB rank by rating: the best-rated German film on the Letterboxd list we follow is *M* (1931), and the most-voted on TMDB is *All Quiet on the Western Front* (2022, 5,017 votes).
+They do. Letterboxd and TMDB rank by rating: the best-rated German film on the Letterboxd list we follow is *M* (1931), and the most-voted on TMDB is *All Quiet on the Western Front* (2022, 5,017 votes).
 
 These are good films, and they answer another question: which is most admired, not which was most seen. The [Germany page](/en/country/de/) shows both side by side. For the overall idea, see [our method for one movie from every country](/en/blog/movie-from-every-country/), and for the gap between a worldwide chart and a national audience, the article on the [highest-grossing films by country](/en/blog/highest-grossing-films-by-country/).
 

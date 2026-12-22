@@ -27,7 +27,7 @@ This article describes the draw as it actually works, then gives a plan for turn
 
 The "Draw a country" button runs a 3, 2, 1 countdown during which countries flash on the map, then the page shows the drawn country with its trio of works. The country is picked at random among those with at least one work that you have not fully completed.
 
-In practice, the draw skips the country already on screen and any country where you have ticked the film, book and series as seen. If you have ticked everything, it draws from all countries. The countdown is skipped if the tab is in the background or if your device asks for reduced motion: the result appears at once.
+The draw skips the country already on screen and any country where you have ticked the film, book and series as seen. If you have ticked everything, it draws from all countries. The countdown is skipped if the tab is in the background or if your device asks for reduced motion: the result appears at once.
 
 197 of the site's 199 countries have at least one work. The other two, Micronesia and Palau, have none: the film database we use only holds documentaries for them, so they are left out of the draw.
 
@@ -63,7 +63,7 @@ An example: if the draw lands on South Korea, the page gives *The Admiral: Roari
 
 Yes: the draw is uniform. Every country still eligible has exactly the same probability, whether it has a billion inhabitants or a few tens of thousands. No weighting by population or by the size of its film industry comes into play.
 
-In practice you will land on a small country more often than on a giant, since there are far more of them. That is how the site behaves, not a hidden bias. It pushes you out of the five or six film industries you already know, which is the point. If you land on a country whose trio is weak, draw again: that is what the button is for, and nobody will hold it against you.
+In practice you will land on a small country more often than on a giant, since there are far more of them. It pushes you out of the five or six film industries you already know, which is the point. If you land on a country whose trio is weak, draw again.
 
 ## What share of drawn countries has all three works, and at which level?
 
@@ -75,12 +75,12 @@ For books, 32 of the 171 picked are A, 61 are B and 78 are C. For series, 43 of 
 
 The home page map can be set to films, books, series or everything, and each country can be clicked to open its page. The [catalogue](/en/catalogue/?tab=film) filters by continent and by type of work, with one tab for each.
 
-A rule that works well: one country a week, drawn on Sunday evening, with the film on Friday and the book that has been sitting on the bedside table. That is fifty-two countries a year, a quarter of the site. It is our habit, not an obligation: the draw does not punish anyone who ignores it.
+A rule that works well: one country a week, drawn on Sunday evening, with the film on Friday and the book that has been sitting on the bedside table. That is fifty-two countries a year, a quarter of the site. It is our habit.
 
 ## Can you keep track of your evenings?
 
 Yes, without an account. The "seen" and "my list" tracking is stored in your browser. The home page then shows a "My list" row and a row of your past evenings, and the [catalogue](/en/catalogue/?tab=film) lets you filter films, books and series.
 
-There is one limit: the tracking stays on the device and browser where you made it. Switch browsers, or use private browsing, and the list starts from zero. That is the price of having no account, and we accept it.
+There is one limit: the tracking stays on the device and browser where you made it. Switch browsers, or use private browsing, and the list starts from zero. That is the price of having no account.
 
 To go on without the draw, our [read around the world challenge](/en/blog/read-around-the-world-challenge/) applies the same principle to books, and the article [Movie from every country](/en/blog/movie-from-every-country/) explains why we rank by national audience rather than by rating.

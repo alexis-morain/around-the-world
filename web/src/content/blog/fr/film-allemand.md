@@ -19,7 +19,7 @@ faq:
 
 Le film allemand le plus vu est *Die Trapp-Familie* (1956), avec environ 26,8 millions d'entrées en Allemagne de l'Ouest. C'est une estimation, et nous la présentons comme telle. Le film le plus vu depuis 1990 est *Der Schuh des Manitu* (2001), à 11,7 millions.
 
-Around the World classe ces deux films en niveau A, c'est-à-dire avec un chiffre d'audience nationale et une source. Le livre et la série d'Allemagne suivent la même règle, et ils racontent la même chose : un pays qui a regardé et lu ensemble, dans les années 1950 et 1980.
+Around the World classe ces deux films en niveau A, c'est-à-dire avec un chiffre d'audience nationale et une source. Le livre et la série d'Allemagne suivent la même règle.
 
 ## Quel est le film allemand le plus vu de l'histoire ?
 
@@ -53,7 +53,7 @@ Il y a un autre arbitrage, signalé dans la fiche : en RDA, *Die Geschichte vom
 
 La suite *Das Kanu des Manitu* (2025) avait réuni 5 085 499 spectateurs à la date du classement. Le film était encore à l'affiche : ce total bougera.
 
-Le contraste est net. Le record des années 1950 est un film de patrimoine vu par des dizaines de millions de personnes. Le record récent est une parodie de western, et il pèse moins de la moitié.
+Le record des années 1950 est un film de patrimoine vu par des dizaines de millions de personnes. Le record récent est une parodie de western, à moins de la moitié.
 
 ## Le Parfum est-il le livre préféré des Allemands ?
 
@@ -81,7 +81,7 @@ Côté livres, l'Autriche est représentée par *Le Joueur d'échecs* de Stefan 
 
 ## Les listes de notes disent-elles autre chose ?
 
-Oui, et ce n'est pas un défaut des listes. Letterboxd et TMDB classent à la note : le film allemand le mieux noté de la liste Letterboxd que nous suivons est *M le maudit* (1931), et le plus voté sur TMDB est *À l'Ouest, rien de nouveau* (2022, 5 017 votes).
+Oui. Letterboxd et TMDB classent à la note : le film allemand le mieux noté de la liste Letterboxd que nous suivons est *M le maudit* (1931), et le plus voté sur TMDB est *À l'Ouest, rien de nouveau* (2022, 5 017 votes).
 
 Ce sont de bons films, et ils répondent à une autre question : lequel est le plus admiré, pas lequel a été le plus vu. La fiche [Allemagne](/pays/de/) affiche les deux côte à côte. Pour l'idée générale, voir [notre méthode du film par pays](/blog/un-film-par-pays/), et pour la différence entre palmarès mondial et audience nationale, l'article sur le [box-office mondial](/blog/box-office-mondial/).
 

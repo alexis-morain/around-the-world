@@ -23,17 +23,15 @@ Every country also gets a book and a series. This article sets out the method, w
 
 ## Why rank a movie from every country by audience instead of rating?
 
-Because a rating measures reputation, and an audience measures what people did on a Saturday night. They are different things.
+Because a rating measures reputation, and an audience measures what people did on a Saturday night.
 
-Most world cinema lists, on Letterboxd, IMDb or SensCritique, rank by member ratings. That is useful when you want a demanding film, and those lists do their job well. But they answer the question "which film from this country is best received abroad?". They say little about the country itself.
+Most world cinema lists, on Letterboxd, IMDb or SensCritique, rank by member ratings. They help when you want a demanding film, but they answer the question "which film from this country is best received abroad?". They say little about the country itself.
 
 We ask the other question: which film did the people who live there actually take into their lives? In France it is *Welcome to the Sticks* (*Bienvenue chez les Ch'tis*, 2008), 20,489,303 admissions. A foreign cinephile would probably not have picked it, and that is the point: you learn something about France.
 
 ## How is the movie picked, from level A to level D?
 
 The level tells you what the data behind the pick is worth. It runs from A, a sourced figure, to D, the last resort.
-
-Here are the four levels for films, with the number of countries in each.
 
 | Level | Rule | Countries |
 |---|---|---|
@@ -70,7 +68,7 @@ Each pick carries a note. The [France](/en/country/fr/) page sets aside *Titanic
 
 We drop a level, and the page says so. The data does not exist everywhere: we know France's cinema admissions, not Tuvalu's.
 
-Afghanistan sits at level B with *Osama* (2004), 137 TMDB votes and no published national box office. Western Sahara is at level C with *Patria dividida* (وطن منقسم, 2013), the first fiction feature made entirely by a Sahrawi crew: an editorial pick by the site. Tuvalu is at level D with *Warrior Cock* (2011), which has no votes. These levels do not say "here is the country's favourite film". They say "here is the best candidate we could find, and here is why it is fragile".
+Afghanistan sits at level B with *Osama* (2004), 137 TMDB votes and no published national box office. Western Sahara is at level C with *Patria dividida* (وطن منقسم, 2013), the first fiction feature made entirely by a Sahrawi crew: an editorial pick by the site. Tuvalu is at level D with *Warrior Cock* (2011), which has no votes. These levels give the best candidate we could find, with the reason it is fragile.
 
 ## What do we do when a record is disputed?
 
@@ -78,7 +76,7 @@ We set it aside and say so. Brazil is the example: *Nada a Perder* (12.2 million
 
 Their numbers are inflated by tickets bought in bulk by a church, and the press reported empty theatres. The site picks *Elite Squad 2* instead, the first box-office hit nobody disputes. The ruling is written on the page, not hidden.
 
-[Nigeria](/en/country/ng/) shows the other case: its level A rests on one raw figure in naira, not adjusted for inflation, from a single list. Level A says a source exists, not that it is perfect. [India](/en/country/in/) has no single national cinema, so the site takes the top film across all languages, by net in India.
+[Nigeria](/en/country/ng/) shows the other case: its level A rests on one raw figure in naira, not adjusted for inflation, from a single list. Level A only guarantees that a source exists. [India](/en/country/in/) has no single national cinema, so the site takes the top film across all languages, by net in India.
 
 ## What about books and series?
 

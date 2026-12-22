@@ -19,7 +19,7 @@ faq:
 
 Of all Iranian movies, the most-watched in Iran is *Seventy Thirty* (هفتاد سی, 2024): 12 million admissions, or 3.601 trillion rials at the box office. The runner-up, *Fossil* (2023), sold 10.81 million. The top five all came out in 2023 or 2024.
 
-This is Around the World's pick for Iran, at level A: a published national box office. The source has a quirk: it sometimes contradicts itself on the record, and the site does not hide that.
+This is Around the World's pick for Iran, at level A: a published national box office. The source contradicts itself on the record, and the site flags it.
 
 ## Why is Seventy Thirty the most-watched Iranian movie?
 
@@ -41,15 +41,15 @@ Five comedies or near-comedies, all from 2023 and 2024, between 7.7 and 12 milli
 | 4 | *Texas 3* (تگزاس ۳) | 2024 | 8.30m | action comedy | same |
 | 5 | *Pressure Cooker* (زودپز) | 2024 | 7.66m | comedy | same |
 
-The chart is very recent: no film from before 2023 in the top five. Rial grosses swell with inflation, which partly explains why recent films dominate the gross ranking, but admissions do not depend on prices. That is the argument for preferring them.
+The chart is very recent: no film from before 2023 in the top five. Rial grosses swell with inflation, which partly explains why recent films dominate the gross ranking, but admissions do not depend on prices, hence the choice of that measure.
 
 ## Eagles or Seventy Thirty: which is the real record?
 
 The list contradicts itself. Its introduction states that *Eagles* (1985, Samuel Khachikian) is the most-watched film in Iranian cinema history with 10.2 million admissions, while its table gives 12 million to *Seventy Thirty*.
 
-The likeliest explanation is that the introduction was not updated after 2024. We do not assert it: it is a guess. The same introduction also says *Fossil* holds the release-year record with more than 7.4 million viewers, a figure the table does not repeat (it gives *Fossil* 10.81 million).
+The likeliest explanation is that the introduction was not updated after 2024. It is only a guess. The same introduction also says *Fossil* holds the release-year record with more than 7.4 million viewers, a figure the table does not repeat (it gives *Fossil* 10.81 million).
 
-Our rule: when a source contradicts itself, the site keeps the table's figure, flags the disagreement on the card and keeps it visible. Level A stays, because a published national figure exists. But if you read elsewhere that *Eagles* is the most-watched, you are not wrong: the source is hesitating.
+Our rule: when a source contradicts itself, the site keeps the table's figure, flags the disagreement on the card and keeps it visible. Level A stays, because a published national figure exists. If you read elsewhere that *Eagles* is the most-watched, the source itself hesitates.
 
 ## Is Iranian box-office cinema all comedy?
 
@@ -63,13 +63,13 @@ The contrast with Iranian cinema's international image is sharp. On TMDB, the mo
 
 It only goes back to 1985: Wikipedia's list says admissions data exists only from that date. An older hit is not in the comparison, however big it was.
 
-We share that limit with the source, and the country card repeats it. Level A says a published national box office exists, not that it covers the whole history of the country's cinema. For Iran the comparable period is about forty years, and the same list notes that *Eagles*, *The Changed Man* and *Deportees 2* each kept the record for five years, the longest stretch.
+We share that limit with the source, and the country card repeats it. Level A says a published national box office exists, without claiming it covers the whole history of the country's cinema. For Iran the comparable period is about forty years, and the same list notes that *Eagles*, *The Changed Man* and *Deportees 2* each kept the record for five years, the longest stretch.
 
 ## What are Seventy Thirty's ratings outside Iran?
 
 There is little data: 4.6 on IMDb from 1,138 votes, and only 3 votes on TMDB. The site hides ratings under ten votes anyway, because they mean nothing.
 
-It is the classic trap of a film watched widely at home and rarely elsewhere: its score abroad reflects a few viewers, not the audience it actually reached. A Persian-language social comedy made for an Iranian public is judged first by its tickets.
+It is the classic trap of a film watched widely at home and rarely elsewhere: its score abroad reflects a few viewers, far from the audience it actually reached. A Persian-language social comedy made for an Iranian public is judged first by its tickets.
 
 For another example of the gap between audience and ratings, look at [the most-watched Korean film in Korea](/en/blog/korean-movies/). And for a continent where audience measurement itself is missing, see [our table of African movies](/en/blog/african-movies/).
 
@@ -79,12 +79,12 @@ The book is *Savushun* (سووشون, 1969) by Simin Daneshvar, rated B; the ser
 
 *Savushun* has reportedly sold more than 500,000 copies, with a print run of 400,000 in 1997, the largest for a Persian novel at the time, per Persian Wikipedia, which cites several critics ([source](https://fa.wikipedia.org/wiki/سووشون)). The source is secondary. We picked it over the *Shahnameh*, an epic for which no sales figure exists.
 
-For *Paytakht*, the figure covers one season: the sixth was watched by 75% of respondents in the first week of Nowruz 2020, per a poll by the research center of Iran's state broadcasting ([source](https://www.jamaran.news/%D8%A8%D8%AE%D8%B4-%D8%AC%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-70/1391515-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D9%BE%D8%B1%D8%A8%DB%8C%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D9%86%D9%88%D8%B1%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86)), ahead of *Doping* (42%). It is a state-broadcaster measure over one week: not a record across all series.
+For *Paytakht*, the figure covers one season: the sixth was watched by 75% of respondents in the first week of Nowruz 2020, per a poll by the research center of Iran's state broadcasting ([source](https://www.jamaran.news/%D8%A8%D8%AE%D8%B4-%D8%AC%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-70/1391515-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D9%BE%D8%B1%D8%A8%DB%8C%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D9%86%D9%88%D8%B1%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86)), ahead of *Doping* (42%). The measure comes from the state broadcaster, covers one week, and says nothing about a record across all series.
 
 ## How can you watch the most-watched Iranian movie?
 
 We found no streaming service that carries it: the site's card shows no subscription, rental or purchase option for France, the only country it checks. It has no French summary either, and the card shows the English one with a note.
 
-For an Iranian evening, the simplest route is to start from the country card's three works, reading *Savushun* or, if you want an accessible film, going for the best rated, *Close-Up*. It is not the film Iran watched, but it is a way in.
+For an Iranian evening, the simplest route is to start from the country card's three works, reading *Savushun* or, if you want an accessible film, going for the best rated, *Close-Up*. Iran did not watch it in bulk, but it is a way in.
 
 All the works, their levels and sources are on the card: [Iran, film, book and series](/en/country/ir/). The [Method](/en/methode/) page details levels A to D, and the [film catalogue](/en/catalogue/?tab=film) lets you compare Iran with other countries.

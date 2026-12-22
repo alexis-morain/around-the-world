@@ -19,8 +19,6 @@ faq:
 
 The best foreign TV series, in the site's sense, are the ones their home country watched most. We count 43 at level A out of 123 national series, each with a published audience figure and a source.
 
-This is the article that closes the semester of this journal. It gathers the full table, explains how to read it, and points to the earlier articles where a country or a genre gets a closer look.
-
 ## What do we mean by best foreign TV series?
 
 A foreign series is one that is not from the reader's country. For an American reader, *M\*A\*S\*H* (United States) is not on the list and *Oshin* (Japan) is. The question "which one should I watch" usually gets one of two answers: a rating (IMDb, Rotten Tomatoes) or a platform chart.
@@ -122,7 +120,7 @@ The likely reason: when a whole country watches the same channel at the same hou
 
 Start with the ones whose number is best established: *Uzalo* (South Africa, BRCSA measurement), *Inspector Montalbano* (Italy, ANSA), *Dolmen* (France, Médiamétrie), *Oshin* (Japan, Video Research) and *Avenida Brasil* (Brazil, Ibope). In those five, the source names the institute and the day.
 
-The weaker ones are easy to spot too. *Asmalı Konak* rests on a relayed ranking (a secondary source), *Cuna de Lobos* on a press article that names no institute, *Ramayan* on broadcaster figures that were not audited. We keep them at A because the sources exist, and the country page says what is missing.
+The weakest: *Asmalı Konak* rests on a relayed ranking (a secondary source), *Cuna de Lobos* on a press article that names no institute, *Ramayan* on broadcaster figures that were not audited. We keep them at A because the sources exist, and the country page says what is missing.
 
 We did not check where each can be streamed: many are hard to find. Letting the [random country generator](/en/blog/random-country-generator/) pick a country avoids deciding between genres.
 

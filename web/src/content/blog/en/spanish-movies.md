@@ -19,7 +19,7 @@ faq:
 
 Of all Spanish movies, the most-watched in Spain is *Spanish Affair* (*Ocho apellidos vascos*, 2014): €56.2 million at the Spanish box office, the second-biggest release the country has ever seen, behind *Avatar*. Its sequel trails far behind, at €36.1 million.
 
-This is Around the World's pick for Spain, at level A: a published national box office. Here is what the number says, what it leaves out, and why a comedy built on regional clichés beat every other Spanish film.
+This is Around the World's pick for Spain, at level A: a published national box office. A comedy built on regional clichés beat every other Spanish film, and the number has limits.
 
 ## Why is Spanish Affair the biggest Spanish movie in Spain?
 
@@ -45,33 +45,33 @@ Two notes. J. A. Bayona's *The Impossible* was shot in English, so we left it ou
 
 ## What does this ranking leave out about Spanish cinema?
 
-It says what the Spanish public buys, not what film lovers abroad watch. The two lists share almost nothing, which is exactly why the site keeps them apart.
+It gives what the Spanish public buys. What film lovers abroad watch is another list, and the two share almost nothing, so the site keeps them apart.
 
-On TMDB, the most-voted Spanish film is *El hoyo* (*The Platform*, 2019), with 8,090 votes. On Letterboxd, the best-rated Spanish film in the list we use is Carlos Saura's *Cría cuervos* (*Cria!*, 1976). Neither was a Spanish hit on the scale of *Spanish Affair*.
+On TMDB, the most-voted Spanish film is *El hoyo* (*The Platform*, 2019), with 8,090 votes. On Letterboxd, the best-rated Spanish film in the list we use is Carlos Saura's *Cría cuervos* (*Cria!*, 1976). Neither had a hit in Spain on the scale of *Spanish Affair*.
 
-It is the usual gap, the same one as with [Korean movies](/en/blog/korean-movies/) or [Brazilian movies](/en/blog/brazilian-movies/). The titles that travel and the ones the country actually saw make two charts. We show the second one first, and the Letterboxd favorite next to it when it differs.
+The same gap shows up with [Korean movies](/en/blog/korean-movies/) or [Brazilian movies](/en/blog/brazilian-movies/). The titles that travel and the ones the country saw make two charts. We show the second one first, and the Letterboxd favorite next to it when it differs.
 
 ## Which other Spanish movies filled theaters?
 
-Places 6 to 10 mix fantasy thrillers, comedies and two films shot in English, so the ranking is not only a language question.
+Places 6 to 10 mix fantasy thrillers, comedies and two films shot in English.
 
 By the same list: *The Others* (2001, €27.3m, Alejandro Amenábar, in English), *A Monster Calls* (2016, €26.5m, in English), *The Orphanage* (2007, €25.1m, J. A. Bayona), *Mortadelo & Filemón: The Big Adventure* (2003, €22.8m) and *Torrente 2* (2001, €22.1m). Three films of the ten are English-language, which you cannot see in a ranking that only looks at the country of production.
 
-Santiago Segura's *Torrente* comes back twice: a 2001 film and *Torrente for President* (2026, €28.1m), already fifth among Spanish films. With the two *Ocho apellidos*, popular comedies and their sequels hold the top. Internationally the balance flips: Almodóvar's *Volver* (2006) made $85.6 million worldwide, more than the $78.7 million of *Spanish Affair*. They are two different Spains, with two different audiences.
+Santiago Segura's *Torrente* comes back twice: a 2001 film and *Torrente for President* (2026, €28.1m), already fifth among Spanish films. With the two *Ocho apellidos*, popular comedies and their sequels hold the top. Internationally the balance flips: Almodóvar's *Volver* (2006) made $85.6 million worldwide, more than the $78.7 million of *Spanish Affair*.
 
 ## Is a euro total the right way to rank Spanish movies?
 
-It is the best number available, not a perfect one. The list ranks films by gross in euros, without adjusting for inflation, and a ticket costs more today than it did in 2001.
+It is the best number available, but it has a flaw: the list ranks films by gross in euros, without adjusting for inflation, and a ticket costs more today than it did in 2001.
 
 That favors recent films. *Torrente 2* (2001, €22.1m) and *The Others* (2001, €27.3m) were seen by a lot of people at lower prices, so their place is probably better than it looks. Admissions would settle it, but the source we use does not publish them for every title, and we prefer a published figure over a guessed one.
 
-It also explains why the site attaches a level to each choice. Level A means a sourced national figure exists, not that the figure is beyond argument. When a source has a weak spot, as with *Farmacia de guardia* below, the card says so rather than hiding it.
+That is why the site attaches a level to each choice. Level A means a sourced national figure exists, and says nothing more about how solid it is. When a source has a weak spot, as with *Farmacia de guardia* below, the card says so.
 
 ## Which TV series did Spain watch the most?
 
 *Farmacia de guardia*, a 1991 comedy about a pharmacist who looks after her colorful neighbors with eccentric assistants, restless children and a flirty ex-husband. It peaked at 13.85 million viewers.
 
-The figure comes from an *El Debate* piece on the Spanish series with the highest audience ([source](https://www.eldebate.com/cine-tv-series/20251225/serie-audiencia-historia-espana_367054.html)). It is a peak, and the article does not say which episode. We keep level A because the source is explicit, and we say here that it is a press article, not a measurement published by an institute.
+The figure comes from an *El Debate* piece on the Spanish series with the highest audience ([source](https://www.eldebate.com/cine-tv-series/20251225/serie-audiencia-historia-espana_367054.html)). It is a peak, and the article does not say which episode. We keep level A because the source is explicit, but it is a press article, not a measurement published by an institute.
 
 Spanish series that streaming platforms export make another chart, one we do not measure: the site looks for what the country watched at home. For a Turkish equivalent, see [the Turkish series Turkey actually watched](/en/blog/turkish-series/).
 
@@ -87,6 +87,6 @@ The level is A (survey), with a caveat: our research note says we only read a se
 
 Three options: *Spanish Affair* to see what Spain laughed at, *Farmacia de guardia* for 1990s television, *Cathedral of the Sea* to read a novel Spaniards love.
 
-If you prefer film lovers' ratings, the best-rated Spanish film in our Letterboxd list is *Cría cuervos*. If you want the film that traveled furthest, look at *El hoyo*. Those are different questions, which is why the site shows both with their own labels, without claiming that either is the "real" Spanish cinema.
+If you prefer film lovers' ratings, the best-rated Spanish film in our Letterboxd list is *Cría cuervos*. If you want the most-voted Spanish film on TMDB, that is *El hoyo*. These are different questions: the site shows both with their own labels, without naming a "real" Spanish cinema.
 
-The country card gathers the three works with their levels and sources: [Spain, film, book and series](/en/country/es/). To see how levels A to D are defined, the [Method](/en/methode/) page lays it all out, and the [film catalogue](/en/catalogue/?tab=film) lets you compare Spain with other countries, from Turkey to Brazil.
+The country card gathers the three works with their levels and sources: [Spain, film, book and series](/en/country/es/). To see how levels A to D are defined, the [Method](/en/methode/) page gives the definitions, and the [film catalogue](/en/catalogue/?tab=film) lets you compare Spain with other countries, from Turkey to Brazil.

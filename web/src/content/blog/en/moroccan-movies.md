@@ -33,7 +33,7 @@ The site's page for the film has no rating and no trailer (there is no TMDB entr
 
 Yes, because Moroccan cinemas have lost most of their audience: 20.4 million admissions in 1993, 1.88 million in 2019, per the table on the French [Wikipedia page on Moroccan cinema](https://fr.wikipedia.org/wiki/Cin%C3%A9ma_marocain), read on 22 December 2026. The figures stop at 2019. The page blames the closing or abandonment of most neighbourhood cinemas.
 
-In 2012, Moroccan films took 681,341 of 2,011,294 admissions, or 33.8%, according to the CCM as quoted on [English Wikipedia](https://en.wikipedia.org/wiki/Cinema_of_Morocco). For scale, one film at 500,000 admissions equals roughly a quarter of all admissions in 2019. That mixes two different years, so read it as an order of magnitude, not a market share.
+In 2012, Moroccan films took 681,341 of 2,011,294 admissions, or 33.8%, according to the CCM as quoted on [English Wikipedia](https://en.wikipedia.org/wiki/Cinema_of_Morocco). For scale, one film at 500,000 admissions equals roughly a quarter of all admissions in 2019. That mixes two different years, so read it as an order of magnitude.
 
 ## Which other Moroccan movies drew the biggest crowds?
 

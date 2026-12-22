@@ -86,4 +86,4 @@ That is the limit of any research on Arabic movies: outside those three countrie
 
 The book we picked is *The Cairo Trilogy* (الثلاثية, 1956 and 1957) by Naguib Mahfouz: number one on the Arab Writers Union's 2001 list of the 100 best Arabic novels of the 20th century. It is an Arab ranking, not an Egyptian one, and a quality ranking, not a sales one. The site gives it level B. The Guardian called Mahfouz a best-seller of the Arab world in 2006.
 
-Rating lists tell a different story. On TMDB, the most-voted Egyptian film is *Cairo Station* (باب الحديد, 1958, 155 votes): a great film, loved by cinephiles. Letterboxd or IMDb tell you what people admire, not what Egypt paid to see. The two questions complement each other, and the [method page](/en/methode/) says which one we ask.
+Rating lists tell a different story. On TMDB, the most-voted Egyptian film is *Cairo Station* (باب الحديد, 1958, 155 votes). Letterboxd or IMDb tell you what people admire, not what Egypt paid to see. The [method page](/en/methode/) says which of the two questions we ask.

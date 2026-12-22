@@ -19,7 +19,7 @@ faq:
 
 Of all Korean movies, the most-watched in South Korea is *The Admiral: Roaring Currents* (명량, 2014) by Kim Han-min: 17,616,661 admissions according to the Korean Film Council (KOFIC). A 2026 film, *The King's Warden*, came within 700,000 tickets without passing it.
 
-That is Around the World's pick for South Korea, at level A, and it tells you more about the country than the Korean movies you see abroad.
+That is Around the World's pick for South Korea, at level A, and it tells you more about the country than the Korean movies seen abroad.
 
 ## What are the most-watched Korean movies in South Korea?
 
@@ -50,13 +50,13 @@ It then stopped short of *The Admiral*. By revenue, the [Wikipedia list](https:/
 
 ## What the Korean box office says about the country
 
-That Korean audiences love films they recognise. The biggest national hits are very often historical, with a single protagonist and an event everyone knows.
+Korean audiences love films they recognise. The biggest national hits are very often historical, with a single protagonist and an event everyone knows.
 
 At the very top: *The Admiral* (a 16th-century war), *The King's Warden* (a deposed king in 1457), *Ode to My Father* (Korean history since the Korean War), *12.12: The Day* (the 1979 coup). Korean critics draw the same rule, quoted on Wikipedia from the daily Hankyoreh: films above 10 million admissions have one hero, an emotional bond with the audience, layered conflicts and a familiar story, and reflect the country's social situation and history.
 
 The same faces come back. Ryu Seung-ryong stars in four of the top fifteen (*The Admiral*, *Extreme Job*, *Miracle in Cell No. 7* and *Masquerade*), and Hwang Jung-min in three of the top seven (*Ode to My Father*, *Veteran* and *12.12: The Day*), according to the cast column of the Wikipedia list. A few actors carry the box office, and audiences follow them from one film to the next.
 
-Comedy still holds its place, with *Extreme Job* in third. But national history dominates, which is quite different from the image of Korean cinema seen from abroad.
+Comedy still holds its place, with *Extreme Job* in third. But national history dominates, quite far from the image of Korean cinema seen from abroad.
 
 ## How do you read the KOFIC figures?
 
@@ -70,21 +70,21 @@ The most-watched Korean animated film is *Leafie, A Hen into the Wild* (마당�
 
 ## What about *Parasite* and the Korean movies known abroad?
 
-*Parasite* (2019) is only 25th among national films, with 10,316,367 admissions. A huge hit, and still not an audience record.
+*Parasite* (2019) is only 25th among national films, with 10,316,367 admissions. A huge hit, but not an audience record.
 
-The site accounts for that gap: under the most-watched film, the [South Korea page](/en/country/kr/) names the country's best-rated film on Letterboxd, which is *Parasite*, according to Matias Luna's list. Same logic for *Train to Busan* (2016), 19th with 11,567,662 admissions, and *Exhuma* (2024), 17th with 11,914,798. Letterboxd and IMDb rank by rating and do it well: they show what the world loved. We answer the other question, the audience at home, as the piece on [a movie from every country](/en/blog/movie-from-every-country/) explains.
+Under the most-watched film, the [South Korea page](/en/country/kr/) names the country's best-rated film on Letterboxd, which is *Parasite*, according to Matias Luna's list. Same logic for *Train to Busan* (2016), 19th with 11,567,662 admissions, and *Exhuma* (2024), 17th with 11,914,798. Letterboxd and IMDb rank by rating, so they show what the world loved. We answer the other question, the audience at home, as the piece on [a movie from every country](/en/blog/movie-from-every-country/) explains.
 
 ## Which top-ten Korean movie should you watch first?
 
 It depends on the evening. For national history, *The Admiral* or *12.12: The Day*. For a laugh, *Extreme Job*, the most-watched comedy in the table. For a monster film, *The Host* (2006), 13,019,740 admissions, by Bong Joon-ho, who also made *Parasite*. For zombies, *Train to Busan*, 11,567,662.
 
-All of these are national films, shot in Korean by a Korean crew. Do not expect the same experience as with *Parasite*: a list ranked by audience leans towards films that bring crowds together. The site gives its pick for each country, not a verdict on quality.
+All of these are national films, shot in Korean by a Korean crew. Do not expect the same experience as with *Parasite*: a list ranked by audience leans towards films that bring crowds together. The site gives one pick per country, with no verdict on quality.
 
 ## The book and the series from the same country
 
-A Korean evening does not stop at cinema. The book is Han Kang's *Human Acts* (소년이 온다, 2014), first of all books sold at Yes24 from 2016 to 2025, with *The Vegetarian* sixth. It is level A but fragile: one bookshop, ten years of sales, a spike after the 2024 Nobel, no copy count.
+For the book, the pick is Han Kang's *Human Acts* (소년이 온다, 2014), first of all books sold at Yes24 from 2016 to 2025, with *The Vegetarian* sixth. It is level A but fragile: one bookshop, ten years of sales, a spike after the 2024 Nobel, no copy count.
 
-The series is *그대 그리고 나* (1997), on MBC, 66.9% of households for its last episode on 26 April 1998 according to Nielsen Korea. It tops the national household-rating ranking for terrestrial TV, ahead of *First Love* (65.8%) and *What Is Love* (64.9%). Again, an old figure: it says nothing about recent dramas, which are watched on streaming platforms. The [series catalogue](/en/catalogue/?tab=series) shows where each country stands, with its sources. For Turkish series and their rating records the logic is the same, covered in the piece on the [most-watched Turkish series](/en/blog/turkish-series/).
+The series is *그대 그리고 나* (1997), on MBC, 66.9% of households for its last episode on 26 April 1998 according to Nielsen Korea. It tops the national household-rating ranking for terrestrial TV, ahead of *First Love* (65.8%) and *What Is Love* (64.9%). Again the figure is old and says nothing about recent dramas, which are watched on streaming platforms. The [series catalogue](/en/catalogue/?tab=series) shows where each country stands, with its sources. For Turkish series and their rating records the logic is the same, covered in the piece on the [most-watched Turkish series](/en/blog/turkish-series/).
 
 ## How do you watch a Korean movie from the site?
 

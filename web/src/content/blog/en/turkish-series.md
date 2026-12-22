@@ -17,7 +17,7 @@ faq:
     a: "Yes. The most-watched national film is Recep İvedik 5 (2017), a comedy, with 7,437,050 admissions according to the Turkish Wikipedia list. Recep İvedik 4 (2014) follows closely with 7,374,931. Both belong to the same comic franchise, so the Turkish box office rewards a character people already know. The pick is level A, a sourced national box office."
 ---
 
-The most-watched Turkish series in Turkey is *Asmalı Konak* (2002 to 2003): its last episode, on 16 June 2003, reached a 28.50 rating and an 81% share in the AB group. Turkish press still cites it as the record. It does not tell you which Turkish series travelled furthest, and that is exactly the point.
+The most-watched Turkish series in Turkey is *Asmalı Konak* (2002 to 2003): its last episode, on 16 June 2003, reached a 28.50 rating and an 81% share in the AB group. Turkish press still cites it as the record. It does not tell you which Turkish series travelled furthest.
 
 This piece explains the number, what it measures, and why it looks nothing like the usual lists of Turkish dramas to watch.
 
@@ -31,7 +31,7 @@ On the [Turkey](/en/country/tr/) page of Around the World, the series sits at le
 
 ## Why talk about national audience instead of popularity?
 
-Because the usual lists of Turkish series answer a different question. IMDb rankings, streaming pages and blog roundups rest on viewer ratings or online popularity, without isolating the Turkish audience. They are useful for choosing what to watch, and they do that job well.
+Because the usual lists of Turkish series answer a different question. IMDb rankings, streaming pages and blog roundups rest on viewer ratings or online popularity, without isolating the Turkish audience. They help you choose what to watch.
 
 Our question is narrower: which series gathered the most Turks at home? The two answers do not have to match. A series that travels may have been a middling hit in Turkey, and a series that dominated Turkish evenings may never have left the country.
 
@@ -64,13 +64,13 @@ Three limits apply. The AB group means the better-off households: across all vie
 
 The Turkish press itself notes that none of these figures comes from an official archive: they are carried over from different compilations (Yeni Nesil, 18 November 2026).
 
-Our level A therefore means: sourced figure, not perfect figure. On the country page, the original source was a compilation shared on social media. This piece cross-checks it against the 2003 press, which strengthens it.
+Our level A therefore guarantees a sourced figure, not an exact one. On the country page, the original source was a compilation shared on social media. This piece cross-checks it against the 2003 press, which strengthens it.
 
 ## Could that record be beaten today?
 
 Almost certainly not. Turkish television no longer gathers the same audience: the Turkish press notes that a series with a 9 or 10 rating now counts as a success, whereas a 6 or 7 was close to a failure twenty years ago (Akşam, 13 April 2026). Streaming and a crowd of channels have split the audience.
 
-The 2003 record is therefore a figure of its time, not a bar to clear. The site shows the year of the series next to its number, to keep comparisons honest. For a recent series you would have to look at the platform rather than the broadcast, and those figures are rarely published.
+The 2003 record is therefore a figure of its time. The site shows the year of the series next to its number, to keep comparisons honest. For a recent series you would have to look at the platform rather than the broadcast, and those figures are rarely published.
 
 ## What about the film and the book from the same night?
 
@@ -80,13 +80,13 @@ The most-watched film is *Recep İvedik 5* (2017), 7,437,050 admissions accordin
 
 The book is Sabahattin Ali's *Madonna in a Fur Coat* (1943), 1,625,922 copies sold between 1998 and July 2017 according to figures from the publisher Yapı Kredi Yayınları, relayed by a reading portal. The level is B: a single publisher, a cut-off in 2017, no numeric comparison with other Turkish novels. A list of national bestsellers also puts this novel first, without a figure.
 
-The mix is unexpected: a popular comedy, a 1943 love story and a 2003 drama. That is what a ranking by audience produces.
+The mix is unexpected: a popular comedy, a 1943 love story and a 2003 drama.
 
 ## Can you compare it with series from other countries?
 
 Not directly: every country has its own measure. The Turkish 28.50 is an AB-group rating, not a share of households.
 
-In France the site picks *Dolmen* (2005), 12,879,360 viewers for its last episode according to Médiamétrie. In Brazil, *Avenida Brasil* (2012) scored 50.9 Ibope audience points. In South Korea, *그대 그리고 나* reached 66.9% of households. Four countries, four units. What level A guarantees is that each figure comes from an audience measurement made in its own country, with its source. It does not guarantee that the figures line up on one scale.
+In France the site picks *Dolmen* (2005), 12,879,360 viewers for its last episode according to Médiamétrie. In Brazil, *Avenida Brasil* (2012) scored 50.9 Ibope audience points. In South Korea, *그대 그리고 나* reached 66.9% of households. Level A guarantees that each figure comes from an audience measurement made in its own country, with its source, not that the figures line up on one scale.
 
 ## How do you watch a Turkish series from the site?
 

@@ -82,7 +82,7 @@ Ces chiffres ne comptent que le territoire continental. *Ne Zha 2* est aussi six
 
 ## Dans quels pays Hollywood garde-t-il la première place ?
 
-Dans cinq des treize : France, Espagne, Allemagne, Indonésie et Philippines. Dans chacun, le meilleur film national est derrière au moins un blockbuster américain, parfois de très peu. Nous le disons : le site affiche ses limites au lieu de choisir les cas qui l'arrangent.
+Dans cinq des treize : France, Espagne, Allemagne, Indonésie et Philippines. Dans chacun, le meilleur film national est derrière au moins un blockbuster américain, parfois de très peu.
 
 | Pays | Film américain en tête | Meilleur film national retenu | Écart |
 |---|---|---|---|
@@ -94,7 +94,7 @@ Dans cinq des treize : France, Espagne, Allemagne, Indonésie et Philippines. D
 
 Les chiffres espagnols et philippins sont des recettes en monnaie courante, donc favorables aux films récents. Pour les Philippines, la liste de Wikipédia donne 1,6 Md ₱ à *Hello, Love, Again*, mais ce total inclut l'étranger : nous retenons l'estimation du marché national. Le chiffre allemand de *La Famille Trapp* est une estimation pour l'Allemagne de l'Ouest.
 
-En France, nous avons retenu *Bienvenue chez les Ch'tis* comme film national le plus vu, et la fiche le dit : *Titanic* est devant. C'est le même cas de figure partout où un film national domine tout, sauf un blockbuster américain.
+En France, nous avons retenu *Bienvenue chez les Ch'tis* comme film national le plus vu, et la fiche le dit : *Titanic* est devant.
 
 ## Que change l'inflation dans le classement mondial ?
 
@@ -104,8 +104,8 @@ Le dollar courant favorise les films récents, vendus à des prix de billet bien
 
 ## Faut-il se fier au classement mondial ou aux classements nationaux ?
 
-Aux classements nationaux, si vous voulez savoir ce qu'un pays regarde. Le palmarès mondial répond à une autre question : où l'industrie hollywoodienne gagne-t-elle le plus d'argent ?
+Aux classements nationaux, si vous voulez savoir ce qu'un pays regarde. Le palmarès mondial montre où l'industrie hollywoodienne gagne le plus d'argent.
 
-Le cas de l'Inde montre que même un classement national demande une règle. L'Inde n'a pas un cinéma, mais plusieurs langues, et les listes mélangent recettes nettes et brutes. Notre [article sur le film indien le plus rentable](/blog/film-indien-le-plus-rentable/) montre comment *Pushpa 2* passe devant selon la méthode retenue.
+Le cas de l'Inde montre que même un classement national demande une règle. L'Inde compte plusieurs cinémas selon les langues, et les listes mélangent recettes nettes et brutes. Notre [article sur le film indien le plus rentable](/blog/film-indien-le-plus-rentable/) montre comment *Pushpa 2* passe devant selon la méthode retenue.
 
 Pour la méthode complète, la page [Méthode](/methode/) détaille les niveaux A à D. Pour voir un pays, la fiche [Corée du Sud](/pays/kr/), [Japon](/pays/jp/) ou [Chine](/pays/cn/) donne le film, le livre et la série les plus vus, et notre [article sur le cinéma coréen](/blog/film-coreen/) détaille le cas de *L'Amiral*.

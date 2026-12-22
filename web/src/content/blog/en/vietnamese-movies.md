@@ -19,7 +19,7 @@ faq:
     a: "In Vietnam, The Tale of Kieu (Truyện Kiều, 1820), a compulsory text in the literature curriculum. In the Philippines, Noli Me Tángere (1887) by José Rizal, read under the Rizal Law (Republic Act 1425). Both are classics set by schools or law, with no sales figure: level A, for a school reason."
 ---
 
-The biggest of all Vietnamese movies is *Red Rain* (Mưa đỏ, 2025), by Đặng Thái Huyền: VND 714 billion at the box office and 8.88 million admissions on the list the site uses, at level A. In the Philippines, the record belongs to *Hello, Love, Again* (2024), at PHP 1.6 billion worldwide and roughly PHP 1 billion at home, an estimate. Two recent records, and two numbers to read with care.
+The biggest of all Vietnamese movies is *Red Rain* (Mưa đỏ, 2025), by Đặng Thái Huyền: VND 714 billion at the box office and 8.88 million admissions on the list the site uses, at level A. In the Philippines, the record belongs to *Hello, Love, Again* (2024), at PHP 1.6 billion worldwide and roughly PHP 1 billion at home, an estimate.
 
 ## What is the highest-grossing Vietnamese movie ever?
 
@@ -53,7 +53,7 @@ Level A rests on a named source, not on the last digit being exact. Our [method 
 
 *Hello, Love, Again* (2024), with Kathryn Bernardo and Alden Richards: PHP 1.6 billion worldwide, announced by [ABS-CBN](https://www.abs-cbn.com/entertainment/showbiz/movies-series/2025/2/26/-hello-love-again-grosses-p1-6-billion-worldwide-0831) in February 2025. It opened on 13 November 2024 in 656 cinemas, the widest release ever for a Filipino film. It made PHP 85 million on day one and PHP 566 million by 18 November, per [Wikipedia](https://en.wikipedia.org/wiki/Hello,_Love,_Again).
 
-But PHP 1.6 billion is a worldwide figure. The site uses the Philippine market alone: about PHP 1 billion, an estimate (1.6 billion minus 600 million abroad). Its note presents it as the first Filipino film above the billion mark. *Rewind* (2023) follows with PHP 848 million at home, a figure reported by Deadline in January 2024 (as cited on [Wikipedia](https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_the_Philippines)). Level A rests on that ranking, not on the precision of the domestic number.
+But PHP 1.6 billion is a worldwide figure. The site uses the Philippine market alone: about PHP 1 billion, an estimate (1.6 billion minus 600 million abroad). Its note presents it as the first Filipino film above the billion mark. *Rewind* (2023) follows with PHP 848 million at home, a figure reported by Deadline in January 2024 (as cited on [Wikipedia](https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_the_Philippines)). Level A rests on that ranking.
 
 Wikipedia's Philippine list ranks local films on worldwide gross and foreign films on domestic gross, so it compares unlike things. *Avengers: Endgame* made PHP 1.8 billion in the Philippines, more than *Hello, Love, Again* on equal terms. The "biggest hit" title only holds among Filipino films.
 
@@ -76,4 +76,4 @@ One series and one book per country, with their level.
 | Vietnam | *Devil's Diner* (Tiệm ăn của quỷ, 2025), level C: 26 TMDB votes, no audience data | *The Tale of Kieu* (1820), level A: literature curriculum (Circular 32/2018) |
 | Philippines | *Pangako Sa 'Yo* (2015), level A: 44.5% in the finale, Kantar Media | *Noli Me Tángere* (1887), level A: compulsory reading under the Rizal Law |
 
-The Vietnamese series is the site's weak link for the country: we found no audience figure, only a TMDB vote count, which says how many people rated it online and nothing about how many watched it. If you know a measured audience for a Vietnamese series, that is the data point the page is missing. The Philippine one is firmer, but *Mara Clara* (2010) hit 43.4% in its finale, and series from before Kantar are not comparable. Both books are classics set by school or law (the [Rizal Law](https://en.wikipedia.org/wiki/Rizal_Law)), with no sales number. The [Vietnam](/en/country/vn/) and [Philippines](/en/country/ph/) pages detail each limit, and the [read-around-the-world challenge](/en/blog/read-around-the-world-challenge/) places Vietnam in a wider list.
+The Vietnamese series is the site's weak link for the country: we found no audience figure, only a TMDB vote count. The Philippine one is firmer, but *Mara Clara* (2010) hit 43.4% in its finale, and series from before Kantar are not comparable. Both books are classics set by school or law (the [Rizal Law](https://en.wikipedia.org/wiki/Rizal_Law)), with no sales number. The [Vietnam](/en/country/vn/) and [Philippines](/en/country/ph/) pages detail each limit, and the [read-around-the-world challenge](/en/blog/read-around-the-world-challenge/) places Vietnam in a wider list.

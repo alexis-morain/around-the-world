@@ -23,17 +23,15 @@ Chaque pays reçoit aussi un livre et une série. Cet article pose la méthode, 
 
 ## Pourquoi classer un film par pays à l'audience et pas à la note ?
 
-Parce que la note mesure la réputation, et que l'audience mesure ce que les gens ont fait un samedi soir. Ce n'est pas la même chose.
+Parce que la note mesure la réputation, et l'audience ce que les gens ont fait un samedi soir.
 
-Les listes de films du monde les plus courantes, sur Letterboxd, IMDb ou SensCritique, classent à la note de leurs membres. C'est utile pour choisir un film exigeant, et ces listes font bien ce qu'elles font. Mais elles répondent à la question « quel film du pays est le mieux reçu à l'étranger ? ». Elles disent peu de choses sur le pays lui-même.
+Les listes de films du monde les plus courantes, sur Letterboxd, IMDb ou SensCritique, classent à la note de leurs membres. Elles aident à choisir un film exigeant, mais elles répondent à la question « quel film du pays est le mieux reçu à l'étranger ? ». Elles disent peu du pays lui-même.
 
 Nous posons l'autre question : quel film les habitants ont-ils vraiment fait entrer dans leur vie ? En France, c'est *Bienvenue chez les Ch'tis* (2008), 20 489 303 entrées. Un cinéphile étranger ne l'aurait sans doute pas choisi, et c'est justement l'intérêt : on apprend quelque chose du pays.
 
 ## Comment le film est-il choisi, du niveau A au niveau D ?
 
 Le niveau dit ce que vaut la donnée derrière le choix. Il va de A, un chiffre sourcé, à D, le dernier recours.
-
-Voici les quatre niveaux pour les films, avec le nombre de pays concernés.
 
 | Niveau | Règle | Pays |
 |---|---|---|
@@ -70,7 +68,7 @@ Chacun de ces choix a une note. La fiche de la [France](/pays/fr/) écarte *Tita
 
 On descend d'un niveau, et la fiche le dit. La donnée n'existe pas partout : on connaît les entrées en salle de la France, pas celles de Tuvalu.
 
-L'Afghanistan est au niveau B avec *Osama* (2004), 137 votes sur TMDB, sans box-office national publié. Le Sahara occidental est au niveau C avec *Patria dividida* (وطن منقسم, 2013), premier long métrage de fiction entièrement fait par une équipe sahraouie : un choix éditorial du site. Tuvalu est au niveau D avec *Warrior Cock* (2011), qui n'a aucun vote. Ces niveaux ne disent pas « voici le film préféré du pays ». Ils disent « voici le meilleur candidat que nous ayons trouvé, et voici pourquoi il est fragile ».
+L'Afghanistan est au niveau B avec *Osama* (2004), 137 votes sur TMDB, sans box-office national publié. Le Sahara occidental est au niveau C avec *Patria dividida* (وطن منقسم, 2013), premier long métrage de fiction entièrement fait par une équipe sahraouie : un choix éditorial du site. Tuvalu est au niveau D avec *Warrior Cock* (2011), qui n'a aucun vote. Ces niveaux donnent le meilleur candidat que nous ayons trouvé, avec la raison pour laquelle il est fragile.
 
 ## Quand le record est contestable, que fait-on ?
 
@@ -78,7 +76,7 @@ On l'écarte et on le dit. Le Brésil en est l'exemple : *Nada a Perder* (12,2 
 
 Leurs chiffres sont gonflés par des billets achetés en bloc par une Église, avec des salles vides signalées par la presse. Le site retient donc *Troupe d'Élite 2*, premier succès de public non contesté. L'arbitrage est écrit sur la fiche, pas caché.
 
-Le [Nigeria](/pays/ng/) montre l'autre cas : le niveau A y repose sur un seul chiffre brut en nairas, non ajusté de l'inflation, tiré d'une seule liste. Le niveau A dit que la source existe, pas qu'elle est parfaite. L'[Inde](/pays/in/) n'a pas de cinéma national unique, et le site prend le film en tête toutes langues confondues, au net en Inde.
+Le [Nigeria](/pays/ng/) montre l'autre cas : le niveau A y repose sur un seul chiffre brut en nairas, non ajusté de l'inflation, tiré d'une seule liste. Le niveau A garantit seulement qu'une source existe. L'[Inde](/pays/in/) n'a pas de cinéma national unique, et le site prend le film en tête toutes langues confondues, au net en Inde.
 
 ## Et les livres et les séries ?
 

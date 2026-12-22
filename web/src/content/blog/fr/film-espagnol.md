@@ -19,7 +19,7 @@ faq:
 
 Le film espagnol le plus vu en Espagne est *Ocho apellidos vascos* (2014) : 56,2 millions d'euros de recettes en salles, deuxième de tous les films jamais sortis dans le pays, derrière *Avatar*. Sa suite est loin derrière, avec 36,1 millions d'euros.
 
-C'est le choix d'Around the World pour l'Espagne, au niveau A : un box-office national publié. Voici ce que dit le chiffre, ce qu'il écarte, et pourquoi une comédie sur les clichés régionaux a battu tous les autres films espagnols.
+C'est le choix d'Around the World pour l'Espagne, au niveau A : un box-office national publié. Une comédie sur les clichés entre régions a battu tous les autres films espagnols, et le chiffre a des limites.
 
 ## Pourquoi Ocho apellidos vascos est-il le film espagnol le plus vu en Espagne ?
 
@@ -45,33 +45,33 @@ Deux remarques. *The Impossible* de J. A. Bayona est tourné en anglais : nous 
 
 ## Qu'est-ce que ce classement ne dit pas sur le cinéma espagnol ?
 
-Il dit ce que le public espagnol achète, pas ce que les cinéphiles du monde entier regardent. Les deux listes n'ont presque rien en commun, et c'est précisément pour ça que le site les sépare.
+Il donne ce que le public espagnol achète. Ce que les cinéphiles du monde entier regardent est une autre liste, et les deux n'ont presque rien en commun : le site les sépare.
 
-Sur TMDB, le film espagnol le plus voté est *El hoyo* (*La Plateforme*, 2019), avec 8 090 votes. Sur Letterboxd, le film espagnol le mieux noté de notre liste est *Cría cuervos* (1976) de Carlos Saura. Ni l'un ni l'autre n'est un succès populaire en Espagne à l'échelle d'*Ocho apellidos vascos*.
+Sur TMDB, le film espagnol le plus voté est *El hoyo* (*La Plateforme*, 2019), avec 8 090 votes. Sur Letterboxd, le film espagnol le mieux noté de notre liste est *Cría cuervos* (1976) de Carlos Saura. Aucun des deux n'a fait en Espagne un succès populaire comparable à celui d'*Ocho apellidos vascos*.
 
-C'est un décalage classique, le même qu'avec [le film coréen](/blog/film-coreen/) ou [le film brésilien](/blog/film-bresilien/). Les titres exportés et ceux que le pays a vraiment vus forment deux palmarès. Nous affichons le second en premier, et le mieux noté sur Letterboxd à côté quand il est différent.
+On retrouve le même décalage avec [le film coréen](/blog/film-coreen/) ou [le film brésilien](/blog/film-bresilien/). Les titres exportés et ceux que le pays a vus forment deux palmarès. Nous affichons le second en premier, et le mieux noté sur Letterboxd à côté quand il est différent.
 
 ## Quels autres films espagnols ont rempli les salles ?
 
-Les places 6 à 10 des films espagnols mêlent thrillers fantastiques, comédies et deux films tournés en anglais. Le classement n'est donc pas qu'une affaire de langue.
+Les places 6 à 10 des films espagnols mêlent thrillers fantastiques, comédies et deux films tournés en anglais.
 
 Selon la même liste : *The Others* (2001, 27,3 M€, Alejandro Amenábar, en anglais), *A Monster Calls* (2016, 26,5 M€, en anglais), *L'Orphelinat* (2007, 25,1 M€, J. A. Bayona), *Mortadelo y Filemón* (2003, 22,8 M€) et *Torrente 2* (2001, 22,1 M€). Trois films sur dix de ce top 10 sont donc anglophones, ce qui ne se voit pas dans un classement qui ne regarde que le pays de production.
 
-Les *Torrente* de Santiago Segura reviennent deux fois : un film de 2001 et *Torrente for President* (2026, 28,1 M€), qui est déjà cinquième des films espagnols. Avec les deux *Ocho apellidos*, ces comédies populaires et leurs suites tiennent le haut du tableau. À l'international, le rapport s'inverse : *Volver* d'Almodóvar (2006) a fait 85,6 millions de dollars dans le monde, plus que les 78,7 millions d'*Ocho apellidos vascos*. Ce sont deux Espagnes différentes, et elles n'ont pas le même public.
+Les *Torrente* de Santiago Segura reviennent deux fois : un film de 2001 et *Torrente for President* (2026, 28,1 M€), qui est déjà cinquième des films espagnols. Avec les deux *Ocho apellidos*, ces comédies populaires et leurs suites tiennent le haut du tableau. À l'international, le rapport s'inverse : *Volver* d'Almodóvar (2006) a fait 85,6 millions de dollars dans le monde, plus que les 78,7 millions d'*Ocho apellidos vascos*.
 
 ## Un total en euros est-il la bonne mesure pour classer les films espagnols ?
 
-C'est le meilleur chiffre disponible, pas un chiffre parfait. La liste classe les films par recettes en euros, sans correction de l'inflation, et une place coûte plus cher aujourd'hui qu'en 2001.
+C'est le meilleur chiffre disponible, mais il a un défaut : la liste classe les films par recettes en euros, sans correction de l'inflation, et une place coûte plus cher aujourd'hui qu'en 2001.
 
 Cela avantage les films récents. *Torrente 2* (2001, 22,1 M€) et *The Others* (2001, 27,3 M€) ont été vus par beaucoup de monde à des prix plus bas : leur place est probablement meilleure qu'elle n'en a l'air. Les entrées trancheraient, mais la source ne les publie pas pour tous les titres, et nous préférons un chiffre publié à un chiffre deviné.
 
-C'est aussi pour cela que le site attache un niveau à chaque choix. Le niveau A veut dire qu'un chiffre national sourcé existe, pas qu'il est au-dessus de toute discussion. Quand une source a un point faible, comme pour *Farmacia de guardia* ci-dessous, la fiche le dit au lieu de le cacher.
+Le site attache donc un niveau à chaque choix. Le niveau A veut dire qu'un chiffre national sourcé existe, sans le mettre au-dessus de toute discussion. Quand une source a un point faible, comme pour *Farmacia de guardia* ci-dessous, la fiche le dit.
 
 ## Quelle série les Espagnols ont-ils le plus regardée ?
 
 *Farmacia de guardia*, une comédie de 1991 sur une pharmacienne qui reçoit ses voisins hauts en couleur, avec ses assistants excentriques, ses enfants agités et son ex-mari charmeur. Elle atteint un pic de 13,85 millions de téléspectateurs.
 
-Le chiffre vient d'un article d'*El Debate* sur la série espagnole qui a eu la plus forte audience ([source](https://www.eldebate.com/cine-tv-series/20251225/serie-audiencia-historia-espana_367054.html)). C'est un pic, et l'article ne précise pas l'épisode : nous gardons le niveau A parce que la source est explicite, et nous le disons ici parce que la source est un article de presse, pas une mesure publiée par un institut.
+Le chiffre vient d'un article d'*El Debate* sur la série espagnole qui a eu la plus forte audience ([source](https://www.eldebate.com/cine-tv-series/20251225/serie-audiencia-historia-espana_367054.html)). C'est un pic, et l'article ne précise pas l'épisode : nous gardons le niveau A parce que la source est explicite, mais c'est un article de presse et non une mesure publiée par un institut.
 
 Les séries espagnoles que les plateformes exportent forment un autre palmarès, que nous ne mesurons pas ici : le site cherche ce que le pays a regardé chez lui. Pour un équivalent côté turc, voir [les séries turques que la Turquie a vraiment regardées](/blog/series-turques/).
 
@@ -87,6 +87,6 @@ Le niveau est A (sondage), mais avec une réserve : notre note de recherche ind
 
 Trois soirées possibles : *Ocho apellidos vascos* pour voir ce que l'Espagne a ri, *Farmacia de guardia* pour la télévision des années 1990, *La Cathédrale de la mer* pour lire un roman que les Espagnols aiment.
 
-Si vous préférez les notes des cinéphiles, le film espagnol le mieux noté de la liste que nous utilisons est *Cría cuervos*. Si vous voulez le film qui a eu le plus de succès à l'international, regardez du côté d'*El hoyo*. Mais ce n'est pas la même question, et c'est la raison pour laquelle le site affiche les deux, chacun avec son étiquette, sans prétendre qu'un des deux est le « vrai » cinéma espagnol.
+Si vous préférez les notes des cinéphiles, le film espagnol le mieux noté de la liste que nous utilisons est *Cría cuervos*. Si vous voulez le film espagnol le plus voté sur TMDB, c'est *El hoyo*. Ce sont des questions différentes : le site affiche les deux, chacun avec son étiquette, sans désigner un « vrai » cinéma espagnol.
 
-La fiche du pays regroupe les trois œuvres, avec leurs niveaux et leurs sources : [Espagne, film, livre et série](/pays/es/). Pour comprendre comment sont définis les niveaux A à D, la page [Méthode](/methode/) détaille tout, et le [catalogue des films](/catalogue/?tab=film) permet de comparer l'Espagne aux autres pays, de la Turquie au Brésil.
+La fiche du pays regroupe les trois œuvres, avec leurs niveaux et leurs sources : [Espagne, film, livre et série](/pays/es/). Pour comprendre comment sont définis les niveaux A à D, la page [Méthode](/methode/) donne les définitions, et le [catalogue des films](/catalogue/?tab=film) permet de comparer l'Espagne aux autres pays, de la Turquie au Brésil.

@@ -19,11 +19,11 @@ faq:
 
 Sur les 55 pays et territoires africains du site, sept ont un film africain choisi sur un box-office national (niveau A), trois sur les notes TMDB (B), et 45 sur un choix éditorial ou en dernier recours (C et D). Presque tous les cas en C et en D ont la même cause : personne n'a publié de box-office.
 
-Voici le film de chaque pays africain, avec son niveau de fiabilité affiché, puis les raisons de ce trou dans les données. Le film africain le plus vu du continent n'existe pas comme classement, mais pays par pays, certains chiffres existent.
+Ce billet donne le film de chaque pays africain avec son niveau de fiabilité, puis les raisons de ce trou dans les données. Il n'existe pas de classement du film africain le plus vu du continent, mais certains chiffres existent pays par pays.
 
 ## Quel est le film africain de chaque pays, et avec quelle fiabilité ?
 
-Voici les 55 pays, regroupés par niveau : A (box-office sourcé), B (le plus noté sur TMDB), C (choix éditorial), D (dernier recours).
+Les 55 pays sont regroupés par niveau : A (box-office sourcé), B (le plus noté sur TMDB), C (choix éditorial), D (dernier recours).
 
 | Pays | Film | Année | Mesure | Niveau |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ Les chiffres de ce tableau viennent des fiches du site, relues le 22 décembre 2
 
 ## Pourquoi tant de pays africains sont-ils en C ou en D ?
 
-Parce que le niveau A demande un box-office national publié, et qu'il en existe très peu : pour 45 pays sur 55, nos recherches n'en ont trouvé aucun. Ce n'est pas une paresse de notre part, c'est une absence de la source.
+Parce que le niveau A demande un box-office national publié, et qu'il en existe très peu : pour 45 pays sur 55, nos recherches n'en ont trouvé aucun. Le manque vient de la source.
 
 Il y a trois causes concrètes. D'abord, le parc de salles est minuscule. Le Cameroun n'a plus que trois salles et aucun suivi officiel. La Côte d'Ivoire compte 15 écrans. À Kinshasa, la dernière salle a fermé en 2004, d'après Wikipédia, et beaucoup d'anciens cinémas sont devenus des églises.
 
@@ -99,7 +99,7 @@ Enfin, quand un organisme publie un suivi, il est jeune. En Côte d'Ivoire, l'ON
 
 Non, un C veut dire qu'aucune donnée d'audience n'existe, pas que le film est faible. Pour ces pays, nous choisissons un film reconnu et nous l'affichons comme tel : choix éditorial.
 
-C'est le cas du *Yeelen* malien (1987), de *Sambizanga* (Angola, 1972), de *Wend Kuuni* au Burkina Faso (1982) ou de *Viva Riva!* en RD Congo (2010). Ces films sont souvent les plus connus à l'étranger, ce qui est justement un biais : on choisit ce qui s'exporte, pas ce que le pays a vu. Le site le dit sur chaque fiche.
+C'est le cas du *Yeelen* malien (1987), de *Sambizanga* (Angola, 1972), de *Wend Kuuni* au Burkina Faso (1982) ou de *Viva Riva!* en RD Congo (2010). Ces films sont souvent les plus connus à l'étranger, ce qui introduit un biais : on choisit ce qui s'exporte plutôt que ce que le pays a vu. Le site le dit sur chaque fiche.
 
 La différence avec un D est nette. Un D est un dernier recours : une fiche TMDB avec presque aucun vote (de zéro à vingt et un dans nos cas, comme *Congo Boy* en Centrafrique), donc à peine un choix. Si vous connaissez mieux, c'est un pays où nous sommes preneurs d'une correction.
 
@@ -107,13 +107,13 @@ Pour comprendre le principe général, la page [Méthode](/methode/) explique le
 
 ## Que valent les sept films au niveau A ?
 
-Chacun a un défaut, que nous affichons : ce sont des A de qualité inégale, et il vaut mieux les lire comme des ordres de grandeur.
+Chacun a un défaut, que nous affichons. Ces A sont de qualité inégale et se lisent comme des ordres de grandeur.
 
 *Mr. Bones 2* (Afrique du Sud, 2008) est donné à 70,8 millions de rands par un communiqué du distributeur Videovision, repris par Wikipédia. Pas de chiffre d'entrées. *Behind The Scenes* (Nigeria, 2025) a 2,76 milliards de nairas, mais l'inflation fausse la comparaison avec les films plus anciens. En Égypte, *Awlad Rizk 3* (2024, 260,2 millions de livres) passe devant un film plus riche, *7 Dogs* (2026, 272,9 millions), que nous écartons parce qu'il est saoudien avec une distribution égyptienne.
 
 Au Maroc, *Jouj Rouah* (2026) dépasse 500 000 entrées d'après le Centre cinématographique marocain, un chiffre arrondi pour un film encore en salles. Au Cameroun, *Paris à tout prix* (2007) tient sur une estimation de 70 000 entrées, sans statistique officielle. En Côte d'Ivoire, *Marabout Chéri* en fait 35 312, mais avec un suivi qui n'existe que depuis 2019. Au Sénégal, *Une si longue lettre* (2025) a battu « un record historique d'entrées », selon la notice de la réalisatrice, sans chiffre : c'est notre A le plus fragile.
 
-Remarquez l'ordre de grandeur : le plus gros succès ivoirien fait 35 312 entrées. À l'échelle d'un marché de quinze écrans, c'est un succès. À l'échelle d'un film européen, c'est un petit film.
+Le plus gros succès ivoirien fait 35 312 entrées : beaucoup pour un marché de quinze écrans, peu pour un film européen.
 
 ## Quels pays africains ont un suivi chiffré, et lesquels en sont proches ?
 
@@ -127,6 +127,6 @@ Au Kenya, *Rafiki* (2018) est cité comme « deuxième film kényan le plus ren
 
 En apportant une source : un bulletin d'un centre national du cinéma, un communiqué de distributeur avec chiffres, une presse de salle fiable. Une ligne suffit, avec son lien.
 
-Le dépôt du site est public (github.com/alexis-morain/around-the-world), et les corrections proposées y sont traitées sous forme d'issues. Les pays les plus proches d'un A sont ceux où un chiffre est déjà cité dans la presse, comme la Tunisie, le Kenya ou l'Éthiopie. Le FESPACO, qui se tient tous les deux ans à Ouagadougou depuis 1969, ne publie pas de box-office : c'est un festival, pas un classement d'audience.
+Le dépôt du site est public (github.com/alexis-morain/around-the-world), et les corrections proposées y sont traitées sous forme d'issues. Les pays les plus proches d'un A sont ceux où un chiffre est déjà cité dans la presse, comme la Tunisie, le Kenya ou l'Éthiopie. Le FESPACO, qui se tient tous les deux ans à Ouagadougou depuis 1969, ne publie pas de box-office, car c'est un festival et non un classement d'audience.
 
 Si vous cherchez un point de départ, les fiches du [Nigeria](/pays/ng/), du [Sénégal](/pays/sn/) et du [Maroc](/pays/ma/) montrent les trois cas les plus différents.

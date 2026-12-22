@@ -19,7 +19,7 @@ faq:
 
 The highest grossing Indian movie depends on the measure: *Pushpa 2: The Rule* (2024) by net in India, with about ₹1,234 crore, and *Dangal* (2016) worldwide, between ₹1,968 and ₹2,054 crore. Those two numbers cannot be compared, and most rankings mix them.
 
-Here is how to untangle them, with data as of 21 December 2026. The number is still moving: a 2026 film is within reach of the worldwide record.
+This piece untangles them, with data as of 21 December 2026. The number is still moving: a 2026 film is within reach of the worldwide record.
 
 ## Three measures, three leaders: the table at a glance
 
@@ -36,8 +36,6 @@ Each measure points to a different film, and the sources do not all agree.
 
 *Pushpa 2: The Rule*, a Telugu film from 2024, with ₹1,234.10 crore net in India across all languages, according to [Sacnilk](https://www.sacnilk.com/entertainmenttopbar/Top_10_Indian_Movies_(India_Net_Collection)). Net is the take after taxes. It is the ranking Around the World uses for India, at level A.
 
-Here is the top of that ranking.
-
 | Rank | Film | Year | India net (₹ crore) |
 |---|---|---|---|
 | 1 | *Pushpa 2: The Rule* | 2024 | 1,234.10 |
@@ -46,13 +44,13 @@ Here is the top of that ranking.
 | 4 | *Baahubali 2: The Conclusion* | 2017 | 1,030.42 |
 | 5 | *KGF: Chapter 2* | 2022 | 859.70 |
 
-One crore is ten million rupees. *Ramayana* opened in November 2026 and its counter barely moves now. Sacnilk is a private box-office tracker: level A says the figure exists and is sourced, not that it is official.
+One crore is ten million rupees. *Ramayana* opened in November 2026 and its counter barely moves now. Sacnilk is a private box-office tracker: level A guarantees a sourced figure, not an official one.
 
 ## And the highest grossing Indian movie worldwide?
 
 *Dangal* (2016), Aamir Khan's Hindi film directed by Nitesh Tiwari. The [Wikipedia list of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) gives ₹1,968 to ₹2,054 crore depending on the source (Bollywood Hungama, Box Office India, Box Office Mojo); the Indian press uses ₹2,070.30 crore.
 
-Most of that total came from China. According to [The Week](https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html) and [News18](https://www.news18.com/movies/bollywood/ramayana-box-office-day-38-ranbir-kapoors-film-inches-closer-to-dangal-crosses-rs-1931-cr-worldwide-ws-l-10464037.html), the film earned over ₹1,200 crore there, about ₹1,305 crore for News18. In India, *Dangal* stands at ₹387.38 crore net, per [Box Office Index](https://boxofficeindex.co/records/highest-grossing-indian-films/). A giant Chinese hit, then, and a far more modest Indian one: the worldwide measure is what puts it first.
+Most of that total came from China. According to [The Week](https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html) and [News18](https://www.news18.com/movies/bollywood/ramayana-box-office-day-38-ranbir-kapoors-film-inches-closer-to-dangal-crosses-rs-1931-cr-worldwide-ws-l-10464037.html), the film earned over ₹1,200 crore there, about ₹1,305 crore for News18. In India, *Dangal* stands at ₹387.38 crore net, per [Box Office Index](https://boxofficeindex.co/records/highest-grossing-indian-films/). It is a giant Chinese hit and a far more modest Indian one: the worldwide measure puts it first.
 
 Outside China it has already happened: according to The Week, *Ramayana* is the highest-grossing Indian film of all time once China is removed, with ₹1,881.45 crore after 29 days. A 2026 film may therefore change the worldwide ranking. *Ramayana* (Ranbir Kapoor, Sai Pallavi, Yash) stood at ₹1,952 crore gross worldwide after 44 days according to [NDTV](https://www.ndtv.com/entertainment/ranbir-kapoors-ramayana-just-rs-118-crore-away-from-beating-aamir-khans-dangals-worldwide-collection-12486379), ₹118 crore short of *Dangal*'s total. A China release is mentioned for 2027, with no date confirmed by the producers. If it happens, this piece will need an update.
 
@@ -68,7 +66,7 @@ One more trap: Sacnilk's all-languages figure adds up every language version of 
 
 ## Why Bollywood is not the answer
 
-Because Bollywood is Hindi-language cinema, and India has no single national cinema. The highest grossing film is Telugu, not Hindi.
+Because Bollywood is Hindi-language cinema, and India has no single national cinema. The highest grossing film is Telugu.
 
 In 2024, Hindi films made 40% of the country's domestic gross, Telugu 20%, Tamil 15% and Malayalam 10%, according to Wikipedia. *Pushpa 2* is a Telugu film from Tollywood, with a Hindi-dubbed version included in the all-languages total. Count Hindi alone and *Dhurandhar: The Revenge* comes first, with about ₹1,108 crore net according to Wikipedia's Hindi list.
 
@@ -82,15 +80,15 @@ Sacnilk does estimate 4.56 crore admissions in India, or 45.6 million, for *Rama
 
 ## Why not rate the quality instead?
 
-Because a rating measures something else. The best-rated Indian film on Letterboxd, according to the Matias Luna list the site cites, is *The World of Apu* (1959) by Satyajit Ray. It has nothing to do with these theatre records.
+Because a rating measures something else. The best-rated Indian film on Letterboxd, according to the Matias Luna list the site cites, is *The World of Apu* (1959) by Satyajit Ray. It is far from these theatre records.
 
-Both lists are useful, and neither replaces the other. The piece on the [most-watched Korean movie](/en/blog/korean-movies/) shows the same gap: *Parasite* is South Korea's best-rated film, *The Admiral* its most-watched.
+The piece on the [most-watched Korean movie](/en/blog/korean-movies/) shows the same gap: *Parasite* is South Korea's best-rated film, *The Admiral* its most-watched.
 
 ## The Indian book and series from the same country
 
-The book is Rabindranath Tagore's *Gitanjali* (গীতাঞ্জলি), at level B: the site picks it on 38 Wikipedia articles, with no sales figure. Level B says exactly that, a solid signal but not a measurement.
+The book is Rabindranath Tagore's *Gitanjali* (গীতাঞ্জলি), at level B: the site picks it on 38 Wikipedia articles, with no sales figure. Level B marks a solid signal, not a measurement.
 
-The series is *Ramayan* (1987), level A, with an 82% audience according to the BBC, 77 million viewers in a single day during the 16 April 2020 rerun (DD National) and over 650 million in total. These are broadcaster and press figures, not an audience institute's, and Wikipedia flags the 2020 ones as dubious. Do not confuse it with the 2026 film *Ramayana*: they are two different works.
+The series is *Ramayan* (1987), level A, with an 82% audience according to the BBC, 77 million viewers in a single day during the 16 April 2020 rerun (DD National) and over 650 million in total. These are broadcaster and press figures, not an audience institute's, and Wikipedia flags the 2020 ones as dubious. It has nothing to do with the 2026 film *Ramayana*.
 
 ## How do you follow India on the site?
 

@@ -19,7 +19,7 @@ faq:
 
 In Russian literature, the book Russians name before any other is *War and Peace* by Leo Tolstoy (1869). Among Russian movies, the most-watched is *Cheburashka* (Чебурашка, 2023), with 22.4 million admissions. Both picks rest on specific sources, and one is sturdier than the other.
 
-Around the World rates both A for Russia. Here is what that proves, what it does not, and what Ukraine and Kazakhstan choose beside it.
+Around the World rates both A for Russia. The limits of that level are detailed below, along with the picks for Ukraine and Kazakhstan.
 
 ## Russian literature: which book do Russians name first?
 
@@ -43,7 +43,7 @@ Where sources disagree, we prefer a named polling institute over a press report,
 
 No sales figure confirms this ranking. Polls tell us which book is known and valued, not which book is bought every year. That is the limit of level A for books: it covers sales, polls and school classics with a source.
 
-For that reason we do not say *War and Peace* is "the most-read book in Russia". We say it is the book Russians name most. The two sentences are not equivalent, and only the second is what the sources allow.
+For that reason we do not say *War and Peace* is "the most-read book in Russia". We say it is the book Russians name most. Only the second is something the sources allow.
 
 ## What is the most-watched Russian movie?
 
@@ -57,7 +57,7 @@ For that reason we do not say *War and Peace* is "the most-read book in Russia".
 | *Kholop* | 2019 | 11,636,735 | same | |
 | *The Master and Margarita* | 2024 | 5,542,681 | same | |
 
-English-language viewers may know it under its export title, *Chebi: My Fluffy Friend*. A film can top the box office and rate poorly, and the reverse holds too: a rating and an audience are two different questions.
+English-language viewers may know it under its export title, *Chebi: My Fluffy Friend*.
 
 Foreign films do well too: *Avatar* (2009), at 13.47 million, outsold every Russian film except *Cheburashka*.
 
@@ -69,13 +69,13 @@ Our source is the Russian Wikipedia list of top hits in Russian cinemas, accesse
 
 Not at the level of *Cheburashka*, but well. The 2024 adaptation drew 5,542,681 viewers, twelfth on the ranking by ruble takings. Bulgakov's novel is therefore both one of the two top books in the polls and a hit in cinemas.
 
-That is what makes the country page interesting: the same culture offers a nineteenth-century novel as its shared reference and a recent family film as its record. The two barely overlap, which is why the site shows one film, one book and one series instead of a single ranking.
+The same culture offers a nineteenth-century novel as its shared reference and a recent family film as its record. The two barely overlap, so the site shows one film, one book and one series instead of a single ranking.
 
 ## What about the Russian TV series?
 
 The site's series for Russia is *Better Than Us* (Лучше, чем люди, 2018), a science-fiction show about a family and a robot. It is set in a near-future Moscow where people and robots share daily life, and it is rated B: 473 votes on TMDB, no measured audience found.
 
-Keep that limit in mind. Unlike Turkey or Korea, where a national TV audience is published, the site has no audience figure for a Russian series. The pick is a popularity choice on TMDB, not a television one. If a measured audience turns up, the series moves to A.
+Unlike Turkey or Korea, where a national TV audience is published, the site has no audience figure for a Russian series. The pick is a popularity choice on TMDB, not a television one. If a measured audience turns up, the series moves to A.
 
 ## Ukraine and Kazakhstan: what do the neighbors watch?
 

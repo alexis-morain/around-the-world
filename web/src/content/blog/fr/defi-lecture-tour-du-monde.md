@@ -17,7 +17,7 @@ faq:
     a: "Non. Le niveau A regroupe des ventes sourcées, des sondages nationaux et des textes imposés par un programme scolaire. Une si longue lettre est A parce qu'elle est au programme sénégalais, et ses 750 000 exemplaires sont mondiaux, pas sénégalais. La fiche de chaque pays dit sur quoi le A repose."
 ---
 
-Un défi lecture tour du monde se joue mieux avec le livre que chaque pays lit, pas avec celui qu'un critique étranger préfère. Around the World en propose 171, dont 32 de niveau A. Voici comment ils se répartissent, un parcours de douze mois pour commencer, et ce que chaque niveau permet de conclure.
+Un défi lecture tour du monde se joue mieux avec le livre que chaque pays lit vraiment. Around the World en propose 171, dont 32 de niveau A. Voici comment ils se répartissent, un parcours de douze mois pour commencer, et ce que chaque niveau permet de conclure.
 
 ## Combien de livres le site propose-t-il, et à quel niveau ?
 
@@ -51,13 +51,13 @@ Douze livres de niveau A, un par mois, sur quatre continents, en alternant livre
 | Novembre | Vietnam | *Kim-Vân-Kiêu* | Nguyễn Du, 1820 | programme scolaire obligatoire |
 | Décembre | Argentine | *Martín Fierro* | José Hernández, 1872 | 63 000 exemplaires dès 1873 |
 
-L'ordre met un texte court en hiver, la Russie en juillet pour la durée, et deux poèmes en fin de parcours. Ce n'est pas la seule combinaison possible. Les fiches du [Japon](/pays/jp/), du [Sénégal](/pays/sn/) et de la [France](/pays/fr/) donnent le détail de chaque source.
+L'ordre met un texte court en hiver, la Russie en juillet pour la durée, et deux poèmes en fin de parcours. Les fiches du [Japon](/pays/jp/), du [Sénégal](/pays/sn/) et de la [France](/pays/fr/) donnent le détail de chaque source.
 
 ## Pourquoi *Une si longue lettre* ouvre-t-elle le parcours ?
 
 Parce que c'est un roman court, très étudié, et qu'il illustre bien la limite d'un niveau A : ses 750 000 exemplaires sont mondiaux, pas sénégalais.
 
-La fiche du Sénégal le dit : le roman est inscrit au programme scolaire, ce qui le place en A, mais il n'existe pas de chiffre de lecture national. Le site l'a préféré aux *Contes d'Amadou Koumba*, sans source de lecture. Dans ce défi, c'est le bon exemple de lecture que le pays impose plutôt que choisit, ce qui ne veut pas dire qu'elle est moins lue. Le [Vietnam](/pays/vn/) suit la même logique avec *Kim-Vân-Kiêu*, texte obligatoire du programme de littérature.
+La fiche du Sénégal le dit : le roman est inscrit au programme scolaire, ce qui le place en A, mais il n'existe pas de chiffre de lecture national. Le site l'a préféré aux *Contes d'Amadou Koumba*, sans source de lecture. Dans ce défi, c'est le cas type d'un livre que le pays impose. Le [Vietnam](/pays/vn/) suit la même logique avec *Kim-Vân-Kiêu*, texte obligatoire du programme de littérature.
 
 ## Quels livres reposent sur un sondage plutôt que sur des ventes ?
 
@@ -75,16 +75,16 @@ En Corée du Sud, le classement vient d'un seul libraire, Yes24, sur dix ans, av
 
 Les listes de lectrices et de journaux choisissent un livre représentatif ou admiré, et le site choisit le livre le plus lu quand la donnée existe.
 
-Les blogs et les listes de type « lire un livre de chaque pays », ou l'article de la BBC *Reading the world in 196 books*, sont excellents pour découvrir une littérature, parce qu'un lecteur y choisit un livre qu'il a aimé. Notre choix est plus mécanique et parfois ancien, comme *Martín Fierro* (1872). Il répond à une autre question : qu'est-ce que ce pays a en commun avec lui-même ? Un défi lecture honnête peut mêler les deux : un A pour le pays tel qu'il se lit, un livre de votre goût pour ce que vous voulez y trouver.
+Les blogs et les listes de type « lire un livre de chaque pays », ou l'article de la BBC *Reading the world in 196 books*, sont excellents pour découvrir une littérature, parce qu'un lecteur y choisit un livre qu'il a aimé. Notre choix est plus mécanique et parfois ancien, comme *Martín Fierro* (1872). Il cherche ce que le pays a en commun avec lui-même. Un défi lecture honnête peut mêler les deux : un A pour le pays tel qu'il se lit, un livre de votre goût pour ce que vous voulez y trouver.
 
 ## Et si vous voulez un parcours plus court ou plus difficile ?
 
 Pour un parcours court, gardez six mois : Sénégal, Japon, Indonésie, Mexique, États-Unis et Argentine, soit trois continents.
 
-Pour un parcours plus dur, ajoutez le Royaume-Uni (*Le Seigneur des anneaux*, Big Read de la BBC), l'Afrique du Sud (*Cercles dans la forêt*, roman en afrikaans au programme) et *Le Pain nu* de Choukri, deuxième de l'étude marocaine. Vous pouvez aussi descendre sous le A : un livre B s'appuie sur au moins dix articles Wikipédia, donc il est connu, sans être forcément très lu. Dans tous les cas, notez le niveau à côté de chaque titre. En fin d'année, vous saurez non seulement ce que vous avez lu, mais ce que chaque livre dit vraiment du pays dont il vient.
+Pour un parcours plus dur, ajoutez le Royaume-Uni (*Le Seigneur des anneaux*, Big Read de la BBC), l'Afrique du Sud (*Cercles dans la forêt*, roman en afrikaans au programme) et *Le Pain nu* de Choukri, deuxième de l'étude marocaine. Vous pouvez aussi descendre sous le A : un livre B s'appuie sur au moins dix articles Wikipédia, donc il est connu, sans être forcément très lu. Dans tous les cas, notez le niveau à côté de chaque titre. En fin d'année, vous aurez lu douze livres et vous saurez ce que chacun dit du pays dont il vient.
 
 ## Comment suivre son défi sans compte ?
 
 En cochant « vu » et « ma liste » sur chaque fiche pays : le suivi reste dans votre navigateur, sans inscription.
 
-Dans le [catalogue des livres](/catalogue/?tab=book), vous pouvez filtrer par niveau pour ne garder que les A, puis marquer chaque livre lu. Le tirage au sort du site (« Tirer un pays ») sert à ceux qui préfèrent laisser le hasard décider du pays du mois. Si un mois ne vous convient pas, remplacez le pays : le défi ne perd rien à être déplacé.
+Dans le [catalogue des livres](/catalogue/?tab=book), vous pouvez filtrer par niveau pour ne garder que les A, puis marquer chaque livre lu. Le tirage au sort du site (« Tirer un pays ») sert à ceux qui préfèrent laisser le hasard décider du pays du mois. Si un mois ne vous convient pas, remplacez le pays.

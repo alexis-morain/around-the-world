@@ -53,11 +53,11 @@ C'est la suite du film de José Padilha qui avait gagné l'Ours d'or à Berlin e
 
 Un Brésil qui va voir des comédies populaires et des films de franchise, avant les films d'auteur. *Minha Mãe É uma Peça 3* (2019), quatrième du classement avec 10 979 552 entrées, est le troisième volet d'une comédie à succès, et *Dona Flor e Seus Dois Maridos* (1976) est restée seule au-dessus de dix millions jusqu'en 2010.
 
-Le film brésilien que l'étranger connaît n'est pas celui-là. *La Cité de Dieu* (*Cidade de Deus*, 2002) est le film du pays le plus voté sur TMDB, avec 8 551 votes à la date de notre relevé. Il ne figure pas parmi les cinq films à plus de dix millions d'entrées, et nous ne prétendons pas l'inverse.
+Le film brésilien que l'étranger connaît n'est pas celui-là. *La Cité de Dieu* (*Cidade de Deus*, 2002) est le film du pays le plus voté sur TMDB, avec 8 551 votes à la date de notre relevé. Il ne figure pas parmi les cinq films à plus de dix millions d'entrées.
 
-*Tropa de Elite 2* n'est pas un succès de masse sans qualité pour autant : il est noté 8,0 sur IMDb (93 624 votes) et 91 % sur Rotten Tomatoes, d'après les données de notre fiche. Le film le plus vu et le plus connu à l'étranger sont deux films différents, mais le premier ne dépare pas à côté du second.
+*Tropa de Elite 2* est aussi bien noté : 8,0 sur IMDb (93 624 votes) et 91 % sur Rotten Tomatoes, d'après les données de notre fiche.
 
-IMDb, Letterboxd et SensCritique classent à la note, et font bien ce travail. Notre classement répond à une autre question : quel film les Brésiliens ont-ils vu en masse ?
+IMDb, Letterboxd et SensCritique classent à la note, et font bien ce travail. Notre classement compte les films que les Brésiliens ont vus en masse.
 
 ## Comment le record brésilien se compare-t-il à ceux du reste de l'Amérique latine ?
 
@@ -87,7 +87,7 @@ Les disponibilités changent vite : la [fiche Brésil](/pays/br/) donne le lien
 
 Trois, que nous affichons sur la fiche. La liste des entrées vient de Wikipédia en portugais, un tableau collaboratif, pas d'un registre ouvert : le niveau A dit que la source existe et est citée, pas qu'elle est parfaite. L'arbitrage sur *Nada a Perder* et *Os Dez Mandamentos* est un choix éditorial que d'autres pourraient ne pas faire.
 
-Troisième limite : le livre repose sur un seul sondage, *Retratos da Leitura no Brasil 2024*, et la série sur une seule année d'audience. Ce sont de bonnes sources, mais pas un consensus de plusieurs mesures. Quand une meilleure source apparaît, nous changeons la fiche et nous le disons.
+Troisième limite : le livre repose sur un seul sondage, *Retratos da Leitura no Brasil 2024*, et la série sur une seule année d'audience. Ce sont de bonnes sources, mais pas un consensus de plusieurs mesures.
 
 ## Et le livre et la série du Brésil ?
 

@@ -19,7 +19,7 @@ faq:
 
 Le film iranien le plus vu en Iran est *Seventy Thirty* (هفتاد سی, 2024) : 12 millions d'entrées, soit 3 601 milliards de rials de recettes. Le deuxième, *Fossil* (2023), en a fait 10,81 millions. Les cinq premiers sont tous sortis en 2023 ou 2024.
 
-C'est le choix d'Around the World pour l'Iran, au niveau A : un box-office national publié. La liste a une particularité : elle contredit parfois elle-même sur le record, et le site ne la cache pas.
+C'est le choix d'Around the World pour l'Iran, au niveau A : un box-office national publié. La liste se contredit sur le record, et le site le signale.
 
 ## Pourquoi Seventy Thirty est-il le film iranien le plus vu ?
 
@@ -41,15 +41,15 @@ Cinq comédies ou quasi-comédies, toutes sorties en 2023 et 2024, entre 7,7 et 
 | 4 | *Texas 3* (تگزاس ۳) | 2024 | 8,30 M | comédie d'action | idem |
 | 5 | *Pressure Cooker* (زودپز) | 2024 | 7,66 M | comédie | idem |
 
-Le palmarès est très récent : aucun film d'avant 2023 dans le top 5. Les recettes en rials gonflent avec l'inflation, ce qui explique en partie pourquoi les films récents dominent la liste des recettes, mais les entrées, elles, ne dépendent pas des prix. C'est l'argument pour préférer cette mesure.
+Le palmarès est très récent : aucun film d'avant 2023 dans le top 5. Les recettes en rials gonflent avec l'inflation, ce qui explique en partie pourquoi les films récents dominent la liste des recettes, mais les entrées ne dépendent pas des prix, d'où le choix de cette mesure.
 
 ## Eagles ou Seventy Thirty : quel est vraiment le record ?
 
 La liste se contredit. Son introduction affirme que *Eagles* (1985, Samuel Khachikian) est le film le plus vu de l'histoire du cinéma iranien avec 10,2 millions d'entrées, alors que son tableau donne 12 millions à *Seventy Thirty*.
 
-L'explication la plus probable est que le texte d'introduction n'a pas été mis à jour après 2024. Mais nous ne l'affirmons pas : c'est une hypothèse. La même introduction dit aussi que *Fossil* détient le record de l'année de sortie, avec plus de 7,4 millions de spectateurs, un chiffre que le tableau ne reprend pas (il lui donne 10,81 millions).
+L'explication la plus probable est que le texte d'introduction n'a pas été mis à jour après 2024. Ce n'est qu'une hypothèse. La même introduction dit aussi que *Fossil* détient le record de l'année de sortie, avec plus de 7,4 millions de spectateurs, un chiffre que le tableau ne reprend pas (il lui donne 10,81 millions).
 
-Notre règle : quand une source se contredit, le site retient la donnée chiffrée du tableau, signale le désaccord sur la fiche et le maintient visible. Le niveau A reste, parce qu'un chiffre national publié existe. Mais si vous lisez ailleurs qu'*Eagles* est le plus vu, ce n'est pas une erreur de votre part : c'est la source qui hésite.
+Notre règle : quand une source se contredit, le site retient la donnée chiffrée du tableau, signale le désaccord sur la fiche et le maintient visible. Le niveau A reste, parce qu'un chiffre national publié existe. Si vous lisez ailleurs qu'*Eagles* est le plus vu, la source hésite elle-même.
 
 ## Le cinéma iranien à succès est-il un cinéma de comédies ?
 
@@ -63,13 +63,13 @@ Le contraste est net avec l'image internationale du cinéma iranien. Sur TMDB, l
 
 Il ne remonte qu'à 1985 : la liste de Wikipédia indique que les données d'entrées n'existent que depuis cette date. Un succès plus ancien n'entre donc pas dans la comparaison, même s'il a été immense.
 
-C'est une limite que nous partageons avec la source, et que la fiche du pays reprend. Le niveau A dit qu'un box-office national publié existe, pas qu'il couvre toute l'histoire du cinéma du pays. Pour l'Iran, la période comparable est donc d'une quarantaine d'années, et la même liste note que *Eagles*, *The Changed Man* et *Deportees 2* ont chacun gardé le record cinq ans, la plus longue durée.
+C'est une limite que nous partageons avec la source, et que la fiche du pays reprend. Le niveau A dit qu'un box-office national publié existe, sans qu'il couvre toute l'histoire du cinéma du pays. Pour l'Iran, la période comparable est donc d'une quarantaine d'années, et la même liste note que *Eagles*, *The Changed Man* et *Deportees 2* ont chacun gardé le record cinq ans, la plus longue durée.
 
 ## Que valent les notes de Seventy Thirty hors d'Iran ?
 
 Peu de données : 4,6 sur IMDb pour 1 138 votes, et seulement 3 votes sur TMDB. Le site masque d'ailleurs les notes sous dix votes, parce qu'elles ne veulent rien dire.
 
-C'est le piège classique d'un film très vu dans son pays et peu vu ailleurs : sa note à l'étranger dépend de quelques spectateurs, pas du public qu'il a réellement touché. Une comédie sociale en persan, tournée pour un public iranien, se juge d'abord à ses entrées.
+C'est le piège classique d'un film très vu dans son pays et peu vu ailleurs : sa note à l'étranger dépend de quelques spectateurs, loin du public qu'il a réellement touché. Une comédie sociale en persan, tournée pour un public iranien, se juge d'abord à ses entrées.
 
 Pour un autre exemple de ce décalage entre audience et notes, regardez [le film coréen le plus vu en Corée](/blog/film-coreen/). Et pour un continent où la mesure d'audience elle-même manque, voyez [notre tableau du cinéma africain](/blog/cinema-africain/).
 
@@ -79,12 +79,12 @@ Le livre est *Souvashoun* (سووشون, 1969) de Simin Daneshvar, classé B ; l
 
 *Souvashoun* compterait plus de 500 000 exemplaires cumulés, avec un tirage de 400 000 en 1997, le plus gros d'un roman persan à l'époque, d'après la page persane de Wikipédia qui cite plusieurs critiques ([source](https://fa.wikipedia.org/wiki/سووشون)). La source est secondaire. Nous l'avons retenu à la place du *Livre des rois*, épopée pour laquelle aucun chiffre de vente n'existe.
 
-Pour *Paytakht*, le chiffre est celui d'une seule saison : la sixième a été vue par 75 % des personnes interrogées pendant la première semaine de Norouz 2020, d'après un sondage du Centre de recherche de la Radio-Télévision iranienne ([source](https://www.jamaran.news/%D8%A8%D8%AE%D8%B4-%D8%AC%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-70/1391515-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D9%BE%D8%B1%D8%A8%DB%8C%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D9%86%D9%88%D8%B1%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86)), devant *Doping* (42 %). C'est une mesure du diffuseur d'État, sur une semaine : pas un record toutes séries confondues.
+Pour *Paytakht*, le chiffre est celui d'une seule saison : la sixième a été vue par 75 % des personnes interrogées pendant la première semaine de Norouz 2020, d'après un sondage du Centre de recherche de la Radio-Télévision iranienne ([source](https://www.jamaran.news/%D8%A8%D8%AE%D8%B4-%D8%AC%DB%8C-%D9%BE%D9%84%D8%A7%D8%B3-70/1391515-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D9%BE%D8%B1%D8%A8%DB%8C%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B1%DB%8C%D9%86-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D9%86%D9%88%D8%B1%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D8%B1%D8%AF%D9%85-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86)), devant *Doping* (42 %). La mesure vient du diffuseur d'État, sur une semaine, et ne dit rien d'un record toutes séries confondues.
 
 ## Comment voir le film iranien le plus vu depuis la France ?
 
 Nous n'avons trouvé aucune plateforme française qui le propose : la fiche du site n'affiche ni abonnement, ni location, ni achat. Le résumé en français n'existe pas non plus, et la fiche affiche l'anglais avec une mention.
 
-Pour une soirée iranienne, le plus simple est donc de partir des trois œuvres de la fiche du pays, en lisant *Souvashoun* ou, si vous voulez un film accessible, en passant par le mieux noté, *Close-Up*. Ce n'est pas le film que l'Iran a vu, mais c'est un point d'entrée.
+Pour une soirée iranienne, le plus simple est donc de partir des trois œuvres de la fiche du pays, en lisant *Souvashoun* ou, si vous voulez un film accessible, en passant par le mieux noté, *Close-Up*. L'Iran ne l'a pas vu en masse, mais c'est un point d'entrée.
 
 Toutes les œuvres, leurs niveaux et leurs sources sont sur la fiche : [Iran, film, livre et série](/pays/ir/). La page [Méthode](/methode/) détaille les niveaux A à D, et le [catalogue des films](/catalogue/?tab=film) permet de comparer l'Iran aux autres pays.

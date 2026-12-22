@@ -19,7 +19,7 @@ faq:
 
 Le film indien le plus rentable dépend de la mesure : *Pushpa 2 : The Rule* (2024) au net en Inde, avec environ 1 234 crores de roupies, et *Dangal* (2016) dans le monde, entre 1 968 et 2 054 crores. Ces deux chiffres ne se comparent pas, et la plupart des classements les mélangent.
 
-Voici comment les démêler, avec les données au 21 décembre 2026. Le chiffre bouge encore : un film de 2026 est à portée du record mondial.
+Cet article les démêle, avec les données au 21 décembre 2026. Le chiffre bouge encore : un film de 2026 est à portée du record mondial.
 
 ## Trois mesures, trois premiers : le tableau en un coup d'œil
 
@@ -36,8 +36,6 @@ Chaque mesure désigne un film différent, et les sources ne s'accordent pas tou
 
 *Pushpa 2 : The Rule*, un film télougou sorti en 2024, avec 1 234,10 crores de roupies de recettes nettes en Inde, toutes langues confondues, selon la base de données [Sacnilk](https://www.sacnilk.com/entertainmenttopbar/Top_10_Indian_Movies_(India_Net_Collection)). Le net est la recette après taxes. C'est le classement qu'Around the World retient pour l'Inde, en niveau A.
 
-Voici le haut de ce classement.
-
 | Rang | Film | Année | Net en Inde (crores ₹) |
 |---|---|---|---|
 | 1 | *Pushpa 2 : The Rule* | 2024 | 1 234,10 |
@@ -46,13 +44,13 @@ Voici le haut de ce classement.
 | 4 | *Baahubali 2 : The Conclusion* | 2017 | 1 030,42 |
 | 5 | *KGF : Chapter 2* | 2022 | 859,70 |
 
-Un crore vaut dix millions de roupies. *Ramayana* est sorti en novembre 2026 et son compteur ne bouge presque plus. Sacnilk reste une base privée de suivi de recettes : le niveau A dit que le chiffre existe et qu'il est sourcé, pas qu'il est officiel.
+Un crore vaut dix millions de roupies. *Ramayana* est sorti en novembre 2026 et son compteur ne bouge presque plus. Sacnilk reste une base privée de suivi de recettes : le niveau A garantit un chiffre sourcé, pas un chiffre officiel.
 
 ## Et le film indien le plus rentable dans le monde ?
 
 *Dangal* (2016), film en hindi d'Aamir Khan réalisé par Nitesh Tiwari. La [liste Wikipédia des films indiens les plus rentables](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) donne entre 1 968 et 2 054 crores selon la source (Bollywood Hungama, Box Office India, Box Office Mojo) ; la presse indienne retient 2 070,30.
 
-Ce total vient en grande partie de la Chine. D'après [The Week](https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html) et [News18](https://www.news18.com/movies/bollywood/ramayana-box-office-day-38-ranbir-kapoors-film-inches-closer-to-dangal-crosses-rs-1931-cr-worldwide-ws-l-10464037.html), le film y a rapporté plus de 1 200 crores, environ 1 305 pour News18. En Inde, *Dangal* est à 387,38 crores de net, d'après le site [Box Office Index](https://boxofficeindex.co/records/highest-grossing-indian-films/). Un très grand succès chinois, donc, et un succès indien bien plus modeste : c'est la mesure mondiale qui le fait premier.
+Ce total vient en grande partie de la Chine. D'après [The Week](https://www.theweek.in/news/entertainment/2026/12/04/ramayana-part-1-china-release-dangal-worldwide-collection-record.html) et [News18](https://www.news18.com/movies/bollywood/ramayana-box-office-day-38-ranbir-kapoors-film-inches-closer-to-dangal-crosses-rs-1931-cr-worldwide-ws-l-10464037.html), le film y a rapporté plus de 1 200 crores, environ 1 305 pour News18. En Inde, *Dangal* est à 387,38 crores de net, d'après le site [Box Office Index](https://boxofficeindex.co/records/highest-grossing-indian-films/). C'est donc un très grand succès chinois et un succès indien bien plus modeste : la mesure mondiale le fait premier.
 
 Hors Chine, c'est déjà fait : d'après The Week, *Ramayana* est le film indien le plus rentable de tous les temps une fois la Chine retirée, avec 1 881,45 crores après 29 jours. Un film de 2026 peut donc changer le classement mondial. *Ramayana* (Ranbir Kapoor, Sai Pallavi, Yash), avec 1 952 crores de brut mondial après 44 jours selon [NDTV](https://www.ndtv.com/entertainment/ranbir-kapoors-ramayana-just-rs-118-crore-away-from-beating-aamir-khans-dangals-worldwide-collection-12486379), est à 118 crores du total de *Dangal*. Une sortie en Chine est évoquée pour 2027, sans date confirmée par les producteurs. Si elle a lieu, ce billet sera à mettre à jour.
 
@@ -68,7 +66,7 @@ Le cas de *Pushpa 2* au niveau mondial est aussi flou : 1 622 à 1 800 cror
 
 ## Pourquoi Bollywood n'est pas la réponse
 
-Parce que Bollywood est le cinéma en hindi, et que l'Inde n'a pas de cinéma national unique. Le film le plus rentable est télougou, pas hindi.
+Parce que Bollywood est le cinéma en hindi, et que l'Inde n'a pas de cinéma national unique. Le film le plus rentable est télougou.
 
 En 2024, les films hindi représentaient 40 % des recettes brutes du pays, les films télougous 20 %, les tamouls 15 % et les malayalam 10 %, selon Wikipédia. *Pushpa 2* est un film télougou de Tollywood, avec une version doublée en hindi qui est comprise dans le total toutes langues. Si l'on ne compte que le hindi, *Dhurandhar : The Revenge* passe en tête avec environ 1 108 crores de net d'après la liste Wikipédia des films hindi.
 
@@ -82,15 +80,15 @@ Sacnilk estime tout de même à 4,56 crores d'entrées en Inde, soit 45,6 millio
 
 ## Pourquoi pas une note de qualité ?
 
-Parce que la note mesure autre chose. Le film indien le mieux noté sur Letterboxd, d'après la liste de Matias Luna que le site cite, est *Le Monde d'Apu* (1959) de Satyajit Ray. Il n'a rien à voir avec ces records de salles.
+Parce que la note mesure autre chose. Le film indien le mieux noté sur Letterboxd, d'après la liste de Matias Luna que le site cite, est *Le Monde d'Apu* (1959) de Satyajit Ray. Il est loin de ces records de salles.
 
-Les deux listes sont utiles, et l'une ne remplace pas l'autre. L'article sur le [film coréen le plus vu](/blog/film-coreen/) montre le même écart : *Parasite* est le mieux noté de Corée du Sud, *L'Amiral* le plus vu.
+L'article sur le [film coréen le plus vu](/blog/film-coreen/) montre le même écart : *Parasite* est le mieux noté de Corée du Sud, *L'Amiral* le plus vu.
 
 ## Le livre et la série indiens du même pays
 
-Le livre retenu est *L'Offrande lyrique* (गीतांजलि, Gitanjali) de Rabindranath Tagore, au niveau B : le site le choisit sur 38 articles Wikipédia, sans chiffre de ventes. Le niveau B dit exactement cela, un signal solide mais pas une mesure.
+Le livre retenu est *L'Offrande lyrique* (गीतांजलि, Gitanjali) de Rabindranath Tagore, au niveau B : le site le choisit sur 38 articles Wikipédia, sans chiffre de ventes. Le niveau B signale un indice solide, sans mesure.
 
-La série est *Ramayan* (1987), niveau A, avec 82 % d'audience selon la BBC, 77 millions de téléspectateurs en un jour lors de la rediffusion du 16 avril 2020 (DD National) et plus de 650 millions au total. Ce sont des chiffres de diffuseur et de presse, pas d'un institut d'audience, et Wikipédia marque ceux de 2020 comme douteux. Ne la confondez pas avec le film *Ramayana* de 2026 : ce sont deux œuvres différentes.
+La série est *Ramayan* (1987), niveau A, avec 82 % d'audience selon la BBC, 77 millions de téléspectateurs en un jour lors de la rediffusion du 16 avril 2020 (DD National) et plus de 650 millions au total. Ce sont des chiffres de diffuseur et de presse, pas d'un institut d'audience, et Wikipédia marque ceux de 2020 comme douteux. Elle n'a rien à voir avec le film *Ramayana* de 2026.
 
 ## Comment suivre l'Inde sur le site ?
 

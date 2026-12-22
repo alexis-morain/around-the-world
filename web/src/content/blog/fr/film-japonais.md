@@ -44,31 +44,31 @@ La fiche du Japon dit : « Très proche du deuxième ; Le Voyage de Chihiro e
 
 Dans les quinze premières places du classement, onze films sont japonais, et neuf d'entre eux sont de l'animation.
 
-Après les deux *Demon Slayer*, *Chihiro* et *Your Name*, on trouve *Princesse Mononoké* (1997, 21,46 milliards), *One Piece Film: Red* (2022, 20,34), *Chiikawa the Movie* (2026, 19,77, toujours à l'affiche selon la liste), *Le Château ambulant* (2004, 19,60) et *The First Slam Dunk* (2022, 16,67). Seuls deux films japonais du haut de liste sont en prises de vues réelles : *Kokuho* (20,90) et *Bayside Shakedown 2* (2003, 17,35). La conséquence pour un lecteur français est simple : « film japonais » désigne, pour le public japonais, d'abord un film d'animation. Les cinéastes que citent les cinéphiles étrangers ne figurent pas à ce niveau de recettes.
+Après les deux *Demon Slayer*, *Chihiro* et *Your Name*, on trouve *Princesse Mononoké* (1997, 21,46 milliards), *One Piece Film: Red* (2022, 20,34), *Chiikawa the Movie* (2026, 19,77, toujours à l'affiche selon la liste), *Le Château ambulant* (2004, 19,60) et *The First Slam Dunk* (2022, 16,67). Seuls deux films japonais du haut de liste sont en prises de vues réelles : *Kokuho* (20,90) et *Bayside Shakedown 2* (2003, 17,35). Pour le public japonais, « film japonais » désigne d'abord un film d'animation. Les cinéastes que citent les cinéphiles étrangers ne figurent pas à ce niveau de recettes.
 
 ## Comment lire un classement en yens ?
 
 Les recettes sont en yens courants, mais le prix moyen du billet est resté presque stable depuis les années 1990, ce qui rend la comparaison acceptable.
 
-Wikipédia indique que le prix moyen en 2025 est de 1 454 yens, et que la liste complète ses tableaux par un second classement en entrées, estimées quand elles sont inconnues, en divisant la recette par le prix moyen du billet de l'année. Les entrées sont plus justes pour les films d'avant les années 1990, mais cette liste en entrées n'est pas classée, parce qu'elle est incomplète. Nous avons donc gardé les recettes, plus complètes et directement sourcées. Une limite à noter : un film encore à l'affiche, comme *Chiikawa* au moment où nous écrivons, peut encore monter dans la liste. Le niveau A ne protège pas d'un changement de rang : il dit seulement que la source existe aujourd'hui.
+Wikipédia indique que le prix moyen en 2025 est de 1 454 yens, et que la liste complète ses tableaux par un second classement en entrées, estimées quand elles sont inconnues, en divisant la recette par le prix moyen du billet de l'année. Les entrées sont plus justes pour les films d'avant les années 1990, mais cette liste en entrées n'est pas classée, parce qu'elle est incomplète. Nous avons donc gardé les recettes, plus complètes et directement sourcées. Une limite à noter : un film encore à l'affiche, comme *Chiikawa* au moment où nous écrivons, peut encore monter dans la liste. Le niveau A garantit seulement que la source existe aujourd'hui, pas que le rang tiendra.
 
 ## Quel livre le Japon lit-il le plus ?
 
 *La Ballade de l'impossible* (ノルウェイの森, 1987) de Haruki Murakami est le premier roman de la liste des best-sellers japonais, avec 10 millions d'exemplaires vendus au Japon selon Kodansha.
 
-La source est la [page japonaise Wikipédia des best-sellers](https://ja.wikipedia.org/wiki/ベストセラー), recoupée par un classement de tirages. Viennent ensuite *Totto-chan* (8 millions, témoignage) et *Kokoro* de Natsume Sōseki (7,5 millions, chez Shinchosha seul). Le site classe ce livre A parce que le chiffre de ventes est sourcé et cohérent entre deux listes. Un chiffre est un nombre d'exemplaires de tirage, pas de lecteurs : nous le citons comme tel. La mesure est japonaise, pas internationale.
+La source est la [page japonaise Wikipédia des best-sellers](https://ja.wikipedia.org/wiki/ベストセラー), recoupée par un classement de tirages. Viennent ensuite *Totto-chan* (8 millions, témoignage) et *Kokoro* de Natsume Sōseki (7,5 millions, chez Shinchosha seul). Le site classe ce livre A parce que le chiffre de ventes est sourcé et cohérent entre deux listes. Le chiffre compte des exemplaires de tirage, pas des lecteurs, et nous le citons ainsi. La mesure est japonaise, pas internationale.
 
 ## Pourquoi *Oshin* reste-t-elle la série japonaise de référence ?
 
 *Oshin* (おしん, NHK, 1983-1984) a fait 52,6 % d'audience moyenne et un pic à 62,9 % le 12 novembre 1983, mesure Video Research pour le Kanto.
 
-C'est le record des séries japonaises. La source du site est l'[ambassade du Japon (page sur Oshin)](https://www.tt.emb-japan.go.jp/Oshin.htm), confirmée par la page Wikipédia sur les dramas japonais. Le site a remplacé *Naruto Shippuden*, choisi automatiquement, par *Oshin*, parce que la donnée est une audience mesurée. Si vous cherchez une série à regarder en plus de ce chiffre, notez que *Oshin* est un feuilleton du matin sur la vie d'une femme de la période Meiji aux années 1980 : une longue durée, un format qui n'a rien à voir avec les séries actuelles. Ce n'est pas un titre pour une soirée, c'est un engagement.
+C'est le record des séries japonaises. La source du site est l'[ambassade du Japon (page sur Oshin)](https://www.tt.emb-japan.go.jp/Oshin.htm), confirmée par la page Wikipédia sur les dramas japonais. Le site a remplacé *Naruto Shippuden*, choisi automatiquement, par *Oshin*, parce que la donnée est une audience mesurée. Si vous cherchez une série à regarder en plus de ce chiffre, notez que *Oshin* est un feuilleton du matin sur la vie d'une femme de la période Meiji aux années 1980 : une longue durée, un format qui n'a rien à voir avec les séries actuelles.
 
 ## Que dit ce trio sur le Japon ?
 
 Il dit que le Japon regarde du local, qu'il lit du local, et que les chiffres se mesurent sur des supports très différents.
 
-Un film d'animation en salles, un roman de poche, un feuilleton du matin : trois façons de rassembler un pays à trois époques (1983, 1987, 2020). Aucun des trois n'est un titre d'export typique. *Chihiro* ou *Your Name* sont mieux connus à l'étranger, mais ils ne sont pas premiers chez eux. Cette différence entre la gloire à l'export et la fréquentation nationale est le sujet du site. Les fiches du [Japon](/pays/jp/) donnent le film, le livre et la série avec leur niveau.
+Un film d'animation en salles, un roman, un feuilleton du matin : trois façons de rassembler un pays à trois époques (1983, 1987, 2020). Aucun des trois n'est un titre d'export typique. *Chihiro* ou *Your Name* sont mieux connus à l'étranger, mais ils ne sont pas premiers chez eux. Cette différence entre la gloire à l'export et la fréquentation nationale est le sujet du site. Les fiches du [Japon](/pays/jp/) donnent le film, le livre et la série avec leur niveau.
 
 ## L'écart entre les deux Demon Slayer est-il fiable ?
 
@@ -80,4 +80,4 @@ L'écart est de 0,39 milliard de yens, soit environ 0,96 % des recettes du prem
 
 Si vous voulez commencer par un film réellement plébiscité au Japon, regardez *Le Train de l'Infini*. C'est un film qui prolonge une série : si vous ne la connaissez pas, prévoyez de commencer par elle.
 
-Pour une soirée par pays, le [catalogue des films](/catalogue/?tab=film) permet de comparer le Japon avec les autres pays par niveau de fiabilité. Notre fiche note aussi un autre point de repère : le film le mieux noté du pays sur Letterboxd est *Harakiri* (1962). Les deux listes ne répondent pas à la même question : l'une dit ce que les Japonais ont acheté en billets, l'autre ce que des cinéphiles notent. Les deux ont leur intérêt, et aucune ne remplace l'autre.
+Pour une soirée par pays, le [catalogue des films](/catalogue/?tab=film) permet de comparer le Japon avec les autres pays par niveau de fiabilité. Notre fiche note aussi un autre point de repère : le film le mieux noté du pays sur Letterboxd est *Harakiri* (1962). Les deux listes ne répondent pas à la même question : l'une dit ce que les Japonais ont acheté en billets, l'autre ce que des cinéphiles notent.

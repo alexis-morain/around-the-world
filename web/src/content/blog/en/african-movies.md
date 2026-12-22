@@ -19,11 +19,11 @@ faq:
 
 Among African movies, one per country: of the 55 countries and territories on the site, seven have a film picked from a national box office (level A), three from TMDB ratings (B), and 45 from an editorial choice or last resort (C and D). Nearly every C and D has the same cause: nobody published a box office.
 
-Here is the film for each African country, with its reliability level on display, and then the reasons for the hole in the data. A single ranking of African movies by audience does not exist, but country by country, some numbers do.
+This piece gives the film for each African country with its reliability level, then the reasons for the hole in the data. No single ranking of African movies by audience exists, but some numbers do, country by country.
 
 ## Which African movies stand for each country, and how reliable is the pick?
 
-Below are all 55, grouped by level: A (sourced box office), B (best rated on TMDB), C (editorial pick), D (last resort).
+All 55 are grouped by level: A (sourced box office), B (best rated on TMDB), C (editorial pick), D (last resort).
 
 | Country | Film | Year | Basis | Level |
 |---|---|---|---|---|
@@ -87,7 +87,7 @@ The table comes from the site's country cards, reread on 22 December 2026. The A
 
 ## Why are so many African countries at level C or D?
 
-Because level A requires a published national box office, and very few exist: for 45 of 55 countries our searches found none. That is not laziness on our side, it is an absence in the sources.
+Because level A requires a published national box office, and very few exist: for 45 of 55 countries our searches found none. The gap is in the sources.
 
 There are three concrete causes. First, the screen count is tiny. Cameroon has only three cinemas left and no official tracking. Côte d'Ivoire has 15 screens. In Kinshasa, the last movie theater closed in 2004, according to Wikipedia, and many former cinemas became churches.
 
@@ -99,7 +99,7 @@ Third, when a body does track the box office, it is young. In Côte d'Ivoire, ON
 
 No. A C means no audience data exists, not that the film is weak. For these countries we pick a recognized film and label it for what it is: an editorial choice.
 
-That covers Mali's *Yeelen* (1987), Angola's *Sambizanga* (1972), Burkina Faso's *Wend Kuuni* (1982) or DR Congo's *Viva Riva!* (2010). These are often the best known abroad, which is exactly the bias: we pick what travels, not what the country saw. The site says so on every card.
+That covers Mali's *Yeelen* (1987), Angola's *Sambizanga* (1972), Burkina Faso's *Wend Kuuni* (1982) or DR Congo's *Viva Riva!* (2010). These are often the best known abroad, which introduces a bias: we pick what travels rather than what the country saw. The site says so on every card.
 
 The gap with a D is clear. A D is a last resort: a TMDB entry with almost no votes (zero to 21 in our cases, like *Congo Boy* for the Central African Republic), so barely a choice at all. If you know better, we want the correction.
 
@@ -107,13 +107,13 @@ For the general principle, the [Method](/en/methode/) page explains the four lev
 
 ## How reliable are the seven level-A films?
 
-Each has a flaw, which we display. Read them as orders of magnitude.
+Each has a flaw, which we display, so read them as orders of magnitude.
 
 *Mr. Bones 2* (South Africa, 2008) is credited with R70.8 million by a press release from the distributor Videovision, repeated by Wikipedia. No admissions figure. *Behind The Scenes* (Nigeria, 2025) made NGN 2.76 billion, but inflation distorts any comparison with older films. In Egypt, *Sons of Rizk 3* (2024, EGP 260.2 million) sits behind a richer film, *7 Dogs* (2026, EGP 272.9 million), which we set aside because it is a Saudi production with an Egyptian cast.
 
 In Morocco, *Jouj Rouah* (2026) passes 500,000 admissions according to the national film center (CCM), a rounded number for a film still in theaters. In Cameroon, *Paris at All Costs* (2007) rests on an estimate of 70,000 admissions, with no official statistics. In Côte d'Ivoire, *Marabout Chéri* made 35,312, but tracking only started in 2019. In Senegal, *So Long a Letter* (2025) set "a historic admissions record", per the director's notice, with no figure: it is our shakiest A.
 
-Note the scale: Côte d'Ivoire's biggest hit sold 35,312 tickets. For a 15-screen market that is a hit. By the standard of a European release, it is a small film.
+Côte d'Ivoire's biggest hit sold 35,312 tickets: a lot for a 15-screen market, little for a European release.
 
 ## Which African countries have figures, and which are close?
 
@@ -127,6 +127,6 @@ In Kenya, *Rafiki* (2018) is cited as "the second most profitable Kenyan film ev
 
 By bringing a source: a bulletin from a national film center, a distributor release with figures, a reliable theater trade report. One line with its link is enough.
 
-The site's repository is public (github.com/alexis-morain/around-the-world), and proposed corrections are handled there as issues. The countries closest to an A are those where a figure is already quoted in the press, like Tunisia, Kenya or Ethiopia. FESPACO, held every two years in Ouagadougou since 1969, does not publish a box office: it is a festival, not an audience ranking.
+The site's repository is public (github.com/alexis-morain/around-the-world), and proposed corrections are handled there as issues. The countries closest to an A are those where a figure is already quoted in the press, like Tunisia, Kenya or Ethiopia. FESPACO, held every two years in Ouagadougou since 1969, does not publish a box office, being a festival and not an audience ranking.
 
 If you want a place to start, the cards for [Nigeria](/en/country/ng/), [Senegal](/en/country/sn/) and [Morocco](/en/country/ma/) show the three most different cases.

@@ -14,12 +14,12 @@ faq:
   - q: "Les films étrangers marchent-ils en Chine ?"
     a: "Peu dans les premières places : sur les 50 plus gros succès en Chine continentale, sept seulement sont étrangers, tous américains. Le meilleur est Zootopia 2 (2025, 4,59 milliards de yuans), devant Avengers: Endgame (2019, 4,25 milliards). Les films chinois dominent largement le haut du classement."
   - q: "Quel livre chinois est le plus lu en Chine ?"
-    a: "Le Monde ordinaire (平凡的世界), roman de Lu Yao paru en 1986. Le Liaoning Daily lui attribuait 18 millions d'exemplaires cumulés en 2019. C'est un chiffre de presse, non audité : le site le classe A, avec cette réserve. Le site garde le niveau A parce qu'un chiffre existe, et affiche la réserve sur la fiche du pays."
+    a: "Le Monde ordinaire (平凡的世界), roman de Lu Yao paru en 1986. Le Liaoning Daily lui attribuait 18 millions d'exemplaires cumulés en 2019. C'est un chiffre de presse, non audité : le site le classe A, avec cette réserve."
 ---
 
 Le film chinois le plus vu de Chine est *Ne Zha 2* (哪吒之魔童闹海, 2025) : 15,46 milliards de yuans de recettes en Chine continentale. Le deuxième, *The Battle at Lake Changjin* (2021), plafonne à 5,78 milliards. Aucun autre film de l'histoire du pays ne s'approche de ce niveau.
 
-C'est le choix que fait Around the World pour la Chine, avec le niveau A : un box-office national publié et sourcé. Voici ce que le chiffre veut dire, ce qu'il cache, et ce que les Chinois lisent et regardent à côté.
+C'est le choix que fait Around the World pour la Chine, avec le niveau A : un box-office national publié et sourcé. Voici ce que le chiffre veut dire et ce que les Chinois lisent et regardent à côté.
 
 ## Ne Zha 2 est-il vraiment le plus gros film de l'histoire de la Chine ?
 
@@ -27,9 +27,9 @@ Oui, avec 15 462 580 000 yuans de recettes, soit 2,7 fois le deuxième du 
 
 Selon Wikipédia, c'est aussi le film le plus rentable jamais réalisé sur un seul territoire. Il a dépassé les deux milliards de dollars dans le monde le 9 mars 2025, premier film d'animation et premier film non américain à y arriver.
 
-Le film en est aussi l'histoire : *Ne Zha* (2019), le premier volet, a déjà fait 5,04 milliards de yuans. La suite a donc triplé la mise d'un film qui était déjà un des plus gros succès du pays, avec la même histoire d'un enfant-démon qui refuse son destin. Et elle est sortie en pleine Fête du Printemps.
+*Ne Zha* (2019), le premier volet, avait déjà fait 5,04 milliards de yuans. La suite a triplé ce score, avec la même histoire d'un enfant-démon qui refuse son destin, en pleine Fête du Printemps.
 
-Les entrées fonctionnent de la même façon : un billet n'est pas une personne, et une famille qui voit le film deux fois compte deux fois. C'est une autre raison de toujours nommer la mesure à côté du chiffre.
+Les entrées ont leur propre limite : un billet n'est pas une personne, et une famille qui voit le film deux fois compte deux fois. C'est une autre raison de toujours nommer la mesure à côté du chiffre.
 
 Notre source est la liste des plus gros succès en Chine continentale de Wikipédia, qui s'appuie sur les chiffres publiés du marché (consultée le 22 décembre 2026). Le chiffre est en recettes, pas en entrées : nous le disons à chaque fiche pays, parce qu'un yuan de 2017 et un yuan de 2025 ne s'achètent pas la même place.
 
@@ -51,9 +51,9 @@ Le premier *Ne Zha* figure donc à la cinquième place : le même personnage oc
 
 Environ 325 millions d'entrées en Chine selon Endata, la base du groupe EntGroup, citée par Wikipédia. Cela en ferait le film d'animation le plus vu en salle de l'histoire, devant *Le Livre de la jungle* (1967).
 
-Ce chiffre vaut pour un marché de plus d'un milliard d'habitants, mais il reste étonnant : une entrée pour quatre habitants, en quelques semaines. À l'étranger, le film a fait des scores bien plus modestes. Aux États-Unis, il a réalisé 7,2 millions de dollars lors de son premier week-end, et environ 2,06 millions d'entrées au total d'après JP Box-Office.
+Ce chiffre vaut pour un marché de plus d'un milliard d'habitants : une entrée pour quatre habitants, en quelques semaines. À l'étranger, le film a fait des scores bien plus modestes. Aux États-Unis, il a réalisé 7,2 millions de dollars lors de son premier week-end, et environ 2,06 millions d'entrées au total d'après JP Box-Office.
 
-La Chine s'est donc offert un record sur son propre marché, avec peu de monde dans les salles étrangères. C'est exactement la différence entre un classement mondial et un classement national, que nous détaillons dans [l'article sur le box-office mondial](/blog/box-office-mondial/).
+La Chine s'est donc offert un record sur son propre marché, avec peu de monde dans les salles étrangères. C'est la différence entre un classement mondial et un classement national, que nous détaillons dans [l'article sur le box-office mondial](/blog/box-office-mondial/).
 
 ## Que trouve-t-on entre la cinquième et la dixième place du box-office chinois ?
 
@@ -71,15 +71,15 @@ Pour un amateur de cinéma, cela veut dire que le palmarès mondial passe à cô
 
 ## Quel livre et quelle série représentent la Chine sur le site ?
 
-Le livre est *Le Monde ordinaire* (平凡的世界, 1986) de Lu Yao, la série est *Scissor Seven* (刺客伍六七, 2018), une série d'animation. Les deux ont un niveau de fiabilité différent, et il faut les lire ainsi.
+Le livre est *Le Monde ordinaire* (平凡的世界, 1986) de Lu Yao, la série est *Scissor Seven* (刺客伍六七, 2018), une série d'animation. Les deux ont un niveau de fiabilité différent.
 
 *Le Monde ordinaire* est classé A : le Liaoning Daily lui donnait 18 millions d'exemplaires cumulés en 2019 ([source](http://epaper.lnd.com.cn/lswbepaper/pad/con/201911/11/content_51246.html)). C'est un chiffre de presse, non audité, et d'autres sources parlent de deux à trois millions de coffrets, une autre unité. Nous l'avons retenu à la place du classique *Le Rêve dans le pavillon rouge*, pour lequel nous n'avions pas de chiffre comparable.
 
-*Scissor Seven* est classée B : 799 votes sur TMDB. Ce n'est pas une audience mesurée mais un volume de votes, à lire comme un indice. Plutôt que de faire semblant, le site affiche le niveau B.
+*Scissor Seven* est classée B : 799 votes sur TMDB. C'est un volume de votes, pas une audience mesurée : à lire comme un indice.
 
 ## Quel film chinois voir si l'on préfère la note au box-office ?
 
-*Adieu ma concubine* (霸王别姬, 1993) de Chen Kaige, le film chinois le mieux noté sur Letterboxd selon la liste que nous utilisons. Ce n'est pas le plus vu, et personne ne prétend le contraire.
+Le film chinois le mieux noté sur Letterboxd, selon la liste que nous utilisons, est *Adieu ma concubine* (霸王别姬, 1993) de Chen Kaige.
 
 Le site affiche cette ligne « Le mieux noté sur Letterboxd » sous le film d'un pays quand ce film est national et différent du film le plus vu. Pour la Chine, cela donne deux soirées complémentaires : *Ne Zha 2* pour comprendre ce que la Chine regarde en famille, *Adieu ma concubine* pour comprendre ce que les cinéphiles du monde entier aiment dans son cinéma.
 

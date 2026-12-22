@@ -17,7 +17,7 @@ faq:
     a: "No. Level A covers sourced sales, national polls and books set by a school syllabus. So Long a Letter is A because it is on the Senegalese syllabus, and its 750,000 copies are worldwide, not Senegalese. Each country page says what its A rests on."
 ---
 
-A read around the world challenge works best with the book each country reads, not the one a foreign critic prefers. Around the World lists 171, 32 of them at level A. Here is how they break down, a twelve-month route to get started, and what each level lets you conclude.
+A read around the world challenge works best with the book each country actually reads. Around the World lists 171, 32 of them at level A. Here is how they break down, a twelve-month route to get started, and what each level lets you conclude.
 
 ## How many books does the site list, and at which level?
 
@@ -51,13 +51,13 @@ Twelve level A books, one per month, across four continents, alternating short a
 | November | Vietnam | *The Tale of Kieu* | Nguyễn Du, 1820 | compulsory on the school syllabus |
 | December | Argentina | *Martín Fierro* | José Hernández, 1872 | 63,000 copies in 1873 alone |
 
-The order puts a short text in winter, Russia in July for the length, and two poems at the end. It is not the only possible order. The pages for [Japan](/en/country/jp/), [Senegal](/en/country/sn/) and [France](/en/country/fr/) give the details of each source.
+The order puts a short text in winter, Russia in July for the length, and two poems at the end. The pages for [Japan](/en/country/jp/), [Senegal](/en/country/sn/) and [France](/en/country/fr/) give the details of each source.
 
 ## Why does So Long a Letter open the route?
 
 It is a short, widely taught novel, and it shows the limit of a level A well: its 750,000 copies are worldwide, not Senegalese.
 
-The Senegal entry says it: the novel is on the school syllabus, which is what puts it at A, but there is no national reading figure. The site chose it over *Les Contes d'Amadou Koumba*, which has no reading source. In this challenge it is the clearest case of a book the country assigns rather than chooses, which does not mean it is read less. [Vietnam](/en/country/vn/) follows the same logic with *The Tale of Kieu*, a compulsory text on the literature syllabus.
+The Senegal entry says it: the novel is on the school syllabus, which is what puts it at A, but there is no national reading figure. The site chose it over *Les Contes d'Amadou Koumba*, which has no reading source. In this challenge it is the clearest case of a book the country assigns. [Vietnam](/en/country/vn/) follows the same logic with *The Tale of Kieu*, a compulsory text on the literature syllabus.
 
 ## Which books rest on a poll rather than on sales?
 
@@ -75,16 +75,16 @@ In South Korea the ranking comes from a single bookseller, Yes24, over ten years
 
 Reader blogs and newspaper lists pick a representative or admired book, and the site picks the most-read book when the data exists.
 
-Blogs and lists built around reading a book from every country, or the BBC's *Reading the world in 196 books*, are excellent for discovering a literature, because a reader picks a book they loved. Our choice is more mechanical and sometimes old, like *Martín Fierro* (1872). It answers a different question: what does this country have in common with itself? An honest challenge can mix the two: an A book for the country as it reads, a book of your own taste for what you want to find there.
+Blogs and lists built around reading a book from every country, or the BBC's *Reading the world in 196 books*, are excellent for discovering a literature, because a reader picks a book they loved. Our choice is more mechanical and sometimes old, like *Martín Fierro* (1872). It asks what the country has in common with itself. An honest challenge can mix the two: an A book for the country as it reads, a book of your own taste for what you want to find there.
 
 ## What if you want a shorter or a harder route?
 
 For a shorter route, keep six months: Senegal, Japan, Indonesia, Mexico, the United States and Argentina, three continents with the shortest A books first.
 
-For a harder one, add the United Kingdom (*The Lord of the Rings*, BBC Big Read), South Africa (*Circles in a Forest*, an Afrikaans novel on the syllabus) and Choukri's *Le Pain nu*, second in the Moroccan study. You can also go below A: a B book has at least ten Wikipedia articles behind it, so it is well known, though not necessarily well read. Whatever the route, write down the level next to each title. At the end of the year you will know not only what you read, but how much each book actually says about the country it comes from.
+For a harder one, add the United Kingdom (*The Lord of the Rings*, BBC Big Read), South Africa (*Circles in a Forest*, an Afrikaans novel on the syllabus) and Choukri's *Le Pain nu*, second in the Moroccan study. You can also go below A: a B book has at least ten Wikipedia articles behind it, so it is well known, though not necessarily well read. Whatever the route, write down the level next to each title. At the end of the year you will have read twelve books and know what each one says about the country it comes from.
 
 ## How do you track the challenge without an account?
 
 Tick "seen" and "my list" on each country page: tracking stays in your browser, with no sign-up.
 
-In the [book catalogue](/en/catalogue/?tab=book) you can filter by level to keep only the A books, then mark each one as you finish it. The site's draw ("Pick a country") is for those who would rather let chance choose the month's country. If a month does not suit you, swap the country: the challenge loses nothing by being moved.
+In the [book catalogue](/en/catalogue/?tab=book) you can filter by level to keep only the A books, then mark each one as you finish it. The site's draw ("Pick a country") is for those who would rather let chance choose the month's country. If a month does not suit you, swap the country.

@@ -41,7 +41,7 @@ The site's research note names two more recent rivals: *Saltön* (2017) at 1.6 m
 
 It tells how Norwegian resistance sabotaged the Vemork heavy-water plant while Germany tried to build an atomic bomb. NRK co-produced it with Denmark and the United Kingdom, and it was shot in Norwegian, German and English.
 
-A methodological point: *Tande på programmet* (2 million in 1992) drew more, but it is an entertainment show, not fiction. We set it aside, and the choice is ours.
+A methodological point: *Tande på programmet* (2 million in 1992) drew more, but it is an entertainment show and not fiction. We set it aside, and the choice is ours.
 
 ## Finland and Iceland: what the site knows less well
 
@@ -55,15 +55,15 @@ For Iceland, *Katla* (2021), about what emerges from the ice a year after a subg
 
 Each country has its own body, and the figures do not line up. In Sweden the numbers come from MMS, the body cited for *Svensson, Svensson* and for recent series. In Norway they come from TNS Gallup, relayed by NRK. In Finland it is Finnpanel, which mostly publishes annual reach. In Denmark, *Matador*'s record reaches us through the press, not through a measurement body's release that we could open.
 
-That is why a level A series does not mean "perfect measurement": it means a measured audience or an explicit source. Level B covers thinner cases, where the site relies on at least 50 TMDB votes or a weaker source.
+A level A series means a measured audience or an explicit source, with no guarantee of perfect measurement. Level B covers thinner cases, where the site relies on at least 50 TMDB votes or a weaker source.
 
-Comparing a 1996 episode in Sweden with a 2015 average of live viewings in Norway means comparing two eras of television: live television on one side, replays and web on the other. The three series are the most-watched in their own country by their own measure, not by one common measure.
+Comparing a 1996 episode in Sweden with a 2015 average of live viewings in Norway means comparing two eras of television: live television on one side, replays and web on the other. The three series are the most-watched in their own country by their own measure, for lack of a common one.
 
 ## Why The Killing and The Bridge are not on the list
 
 Because the site ranks by national audience. According to [Wikipedia](https://en.wikipedia.org/wiki/Nordic_noir), *The Killing*, *The Bridge*, *Trapped* and *Bordertown* are the most-cited examples of Nordic noir on screen. They are the series known abroad. In the site's sources, none beats the figures above in its own country.
 
-The same gap exists for books: [the most-read book of the North is not a crime novel either](/en/blog/nordic-noir-books/). Nordic viewers mostly watch family sitcoms, period sagas and war dramas.
+The same gap exists for books: [the most-read book of the North is not a crime novel either](/en/blog/nordic-noir-books/). The three leading series are a period saga, a family sitcom and a war drama.
 
 To set this against another national television, see [Turkish series](/en/blog/turkish-series/) and [Korean dramas](/en/blog/best-korean-dramas/), measured with the same rule.
 

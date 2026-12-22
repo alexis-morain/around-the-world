@@ -86,4 +86,4 @@ C'est la limite de toute recherche sur le film arabe : hors de ces trois pays, 
 
 Le livre retenu est *La Trilogie du Caire* (الثلاثية, 1956 et 1957), de Naguib Mahfouz : n°1 de la liste des 100 meilleurs romans arabes du XXe siècle établie en 2001 par l'Union des écrivains arabes. C'est un classement arabe, pas égyptien, et un classement de qualité, pas de ventes. Le site le met au niveau B. Mahfouz est aussi présenté comme un best-seller du monde arabe par le Guardian, en 2006.
 
-Les listes de notes racontent autre chose. Sur TMDB, le film égyptien le plus voté est *Gare centrale* (باب الحديد, 1958, 155 votes) : un grand film, vu par les cinéphiles. Letterboxd ou IMDb disent ce qu'on admire, pas ce que l'Égypte a payé pour voir. Les deux questions se complètent, et la [méthode](/methode/) explique laquelle nous posons.
+Les listes de notes racontent autre chose. Sur TMDB, le film égyptien le plus voté est *Gare centrale* (باب الحديد, 1958, 155 votes). Letterboxd ou IMDb disent ce qu'on admire, pas ce que l'Égypte a payé pour voir. La [méthode](/methode/) explique laquelle de ces deux questions nous posons.

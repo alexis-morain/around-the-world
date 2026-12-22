@@ -14,12 +14,12 @@ faq:
   - q: "Do Hollywood movies do well in China?"
     a: "Some do, but few reach the top. Only seven of the 50 highest-grossing films in mainland China are foreign, all American. The best is Zootopia 2 (2025, CN¥4.59 billion), ahead of Avengers: Endgame (2019, CN¥4.25 billion). Chinese films hold most of the top of the list."
   - q: "What is the most read book in China?"
-    a: "Ordinary World (平凡的世界), a 1986 novel by Lu Yao. The Liaoning Daily credited it with 18 million copies in 2019. That is a press figure, not an audited one, and our site rates it A with that caveat. The site keeps it at A because a figure exists, and shows the caveat on the country card."
+    a: "Ordinary World (平凡的世界), a 1986 novel by Lu Yao. The Liaoning Daily credited it with 18 million copies in 2019. That is a press figure, not an audited one, and our site rates it A with that caveat."
 ---
 
 Of all Chinese movies, the highest grossing in China is *Ne Zha 2* (哪吒之魔童闹海, 2025), with CN¥15.46 billion at the mainland box office. The runner-up, *The Battle at Lake Changjin* (2021), stopped at CN¥5.78 billion. Nothing in Chinese cinema history comes close.
 
-This is the pick Around the World makes for China, at level A: a published, sourced national box office. Here is what the number means, what it hides, and what the Chinese read and watch beyond cinema.
+This is the pick Around the World makes for China, at level A: a published, sourced national box office. Here is what the number means and what the Chinese read and watch beyond cinema.
 
 ## Is Ne Zha 2 really the biggest movie in Chinese history?
 
@@ -27,9 +27,9 @@ Yes. It grossed CN¥15,462,580,000, 2.7 times the next film in the list of top-g
 
 Per Wikipedia, it is also the highest-grossing film ever in a single territory. It passed $2 billion worldwide on 9 March 2025, the first animated film and the first non-American film to do so.
 
-The film's own history helps. *Ne Zha* (2019), the first part, already made CN¥5.04 billion. The sequel tripled that, with the same story of a demon child who refuses his fate, in the middle of the Spring Festival.
+*Ne Zha* (2019), the first part, had already made CN¥5.04 billion. The sequel tripled that, with the same story of a demon child who refuses his fate, in the middle of the Spring Festival.
 
-Admissions work the same way: a ticket is not a person, and a family that sees the film twice counts twice. That is another reason we always name the measure next to the number.
+Admissions have their own limit: a ticket is not a person, and a family that sees the film twice counts twice. That is another reason we always name the measure next to the number.
 
 Our source is Wikipedia's list of highest-grossing films in mainland China, built on published market figures (read on 22 December 2026). The figure is gross, not admissions, and we say so on every country page: a yuan in 2017 does not buy what a yuan buys in 2025.
 
@@ -53,7 +53,7 @@ About 325 million admissions in China, according to Endata, the EntGroup databas
 
 That is one ticket for roughly every four people in the country, within a few weeks. Abroad the film did far less. In the United States it opened to $7.2 million and sold about 2.06 million tickets in total, per JP Box-Office.
 
-China gave itself a record on its own market, with few people in foreign theaters. That is exactly the gap between a global ranking and a national one, which we go through in [our piece on the world box office](/en/blog/highest-grossing-films-by-country/).
+China gave itself a record on its own market, with few people in foreign theaters. That is the gap between a global ranking and a national one, which we go through in [our piece on the world box office](/en/blog/highest-grossing-films-by-country/).
 
 ## What sits between fifth and tenth place in Chinese box-office history?
 
@@ -71,15 +71,15 @@ For a viewer in the US or UK, that means a worldwide chart misses the point: mos
 
 ## Which book and series stand for China on the site?
 
-The book is *Ordinary World* (平凡的世界, 1986) by Lu Yao, and the series is *Scissor Seven* (刺客伍六七, 2018), an animated show. Their reliability levels differ, and you should read them that way.
+The book is *Ordinary World* (平凡的世界, 1986) by Lu Yao, and the series is *Scissor Seven* (刺客伍六七, 2018), an animated show. Their reliability levels differ.
 
 *Ordinary World* is level A: the Liaoning Daily gave it 18 million copies in 2019 ([source](http://epaper.lnd.com.cn/lswbepaper/pad/con/201911/11/content_51246.html)). It is a press figure, not an audited one, and other sources speak of two to three million boxed sets, a different unit. We chose it over the classic *Dream of the Red Chamber*, for which we had no comparable number.
 
-*Scissor Seven* is level B: 799 votes on TMDB. That is a count of votes, not a measured audience, so read it as a hint. Rather than pretend, the site shows the B.
+*Scissor Seven* is level B: 799 votes on TMDB. That is a count of votes, not a measured audience, so read it as a hint.
 
 ## Which Chinese movie should you watch if you trust ratings over box office?
 
-*Farewell My Concubine* (霸王别姬, 1993), by Chen Kaige, the best-rated Chinese film on Letterboxd in the list we use. It is not the most-watched, and nobody claims otherwise.
+The best-rated Chinese film on Letterboxd, in the list we use, is *Farewell My Concubine* (霸王别姬, 1993), by Chen Kaige.
 
 Under each country's film, the site shows a "Best rated on Letterboxd" line when that film is national and different from the most-watched one. For China, that gives two complementary evenings: *Ne Zha 2* to see what China watches with its family, *Farewell My Concubine* to see what film lovers abroad value in its cinema.
 

@@ -43,7 +43,7 @@ Au Danemark, *La Chute du roi* (1901) de Johannes V. Jensen est arrivé en tête
 
 En Suède, *Les Émigrants* de Vilhelm Moberg est le n°1 du vote des téléspectateurs de l'émission *Röda rummet* de SVT en 1998 : environ 17 000 votants, pour le livre suédois du siècle, devant *Aniara* et *Röde Orm* ([Project Runeberg](https://runeberg.org/admin/19980525.html)). Attention : le vote porte sur la suite entière de quatre romans. Le premier tome, *Utvandrarna*, date de 1949, et c'est lui que le site affiche.
 
-Dans les deux cas, ce sont des sondages sur le « livre du siècle », pas des ventes. Ils disent ce que les gens veulent défendre, ce qui n'est pas tout à fait ce qu'ils lisent le soir.
+Dans les deux cas, ce sont des sondages sur le « livre du siècle » et non des ventes : ils disent ce que les gens veulent défendre plus que ce qu'ils lisent le soir.
 
 ## Finlande, Norvège, Islande : trois choix plus fragiles
 
@@ -59,13 +59,11 @@ Par celui qui vous tente, mais l'ordre a son importance. *Les Sept Frères* est 
 
 *La Chute du roi* est le plus exigeant, moderniste, avec un roi historique en toile de fond. L'*Edda*, enfin, est moins un roman qu'un manuel de poésie nordique traditionnelle et une présentation de la mythologie, à lire par extraits.
 
-Aucun de ces livres n'est un livre de vacances. Un polar, lui, se lit d'une traite.
-
 ## Et si on veut quand même un polar nordique ?
 
 Alors il faut le chercher à côté de ces cinq livres, et il y a de quoi faire. [Wikipédia](https://en.wikipedia.org/wiki/Nordic_noir) cite Maj Sjöwall et Per Wahlöö, dont la série Martin Beck a ouvert la voie, Henning Mankell et Stieg Larsson en Suède, Jo Nesbø et Karin Fossum en Norvège, Jussi Adler-Olsen et Peter Høeg au Danemark, Arnaldur Indriðason en Islande, Matti Rönkä en Finlande.
 
-Dans les sources du site, aucun d'eux n'arrive en tête d'un vote national du livre du siècle ni d'un classement de tirages. Cela ne les disqualifie pas : cela dit que le polar nordique est un très bon produit d'export et un genre populaire, pas l'œuvre qu'un pays met en avant quand on lui demande son livre.
+Dans les sources du site, aucun d'eux n'arrive en tête d'un vote national du livre du siècle ni d'un classement de tirages. Cela ne les disqualifie pas : le polar nordique est un très bon produit d'export et un genre populaire, mais les pays nordiques ne le mettent pas en avant quand on leur demande leur livre.
 
 Un conseil de lecture : prendre le livre du site pour un pays, puis un polar du même pays. La différence de ton, entre le roman national et le roman noir, en dit plus long que chacun des deux seul. Le [défi lecture tour du monde](/blog/defi-lecture-tour-du-monde/) propose la même idée à l'échelle de la planète.
 

@@ -82,7 +82,7 @@ Those figures cover mainland China only. *Ne Zha 2* is also sixth worldwide, ahe
 
 ## In which countries does Hollywood keep first place?
 
-In five of the thirteen: France, Spain, Germany, Indonesia and the Philippines. In each, the best local film sits behind at least one American blockbuster, sometimes by a small margin. We say so: the site shows its limits instead of picking the cases that suit it.
+In five of the thirteen: France, Spain, Germany, Indonesia and the Philippines. In each, the best local film sits behind at least one American blockbuster, sometimes by a small margin.
 
 | Country | American film on top | Best local film we picked | Gap |
 |---|---|---|---|
@@ -94,7 +94,7 @@ In five of the thirteen: France, Spain, Germany, Indonesia and the Philippines. 
 
 Spanish and Philippine figures are revenue in current money, which favors recent films. For the Philippines, Wikipedia's list gives ₱1.6bn to *Hello, Love, Again*, but that total includes overseas: we keep the domestic estimate. The German figure for *The Trapp Family* is an estimate for West Germany.
 
-In France we picked *Welcome to the Sticks* as the most-watched national film, and the country page says that *Titanic* is ahead. The same pattern holds wherever a local film beats everything except one American blockbuster.
+In France we picked *Welcome to the Sticks* as the most-watched national film, and the country page says that *Titanic* is ahead.
 
 ## What does inflation change in the worldwide ranking?
 
@@ -104,8 +104,8 @@ The nominal dollar favors recent films, sold at much higher ticket prices than i
 
 ## Should you trust the worldwide chart or the national ones?
 
-The national ones, if you want to know what a country watches. The worldwide chart answers another question: where does Hollywood earn the most money?
+The national ones, if you want to know what a country watches. The worldwide chart shows where Hollywood earns the most money.
 
-India shows that even a national ranking needs a rule. India has several film industries, not one, and lists mix net and gross figures. Our [article on the highest grossing Indian movie](/en/blog/highest-grossing-indian-movie/) shows how *Pushpa 2* comes out ahead depending on the method.
+India shows that even a national ranking needs a rule. India has several film industries, and lists mix net and gross figures. Our [article on the highest grossing Indian movie](/en/blog/highest-grossing-indian-movie/) shows how *Pushpa 2* comes out ahead depending on the method.
 
 For the full method, the [Method](/en/methode/) page details levels A to D. To see a country, the [South Korea](/en/country/kr/), [Japan](/en/country/jp/) or [China](/en/country/cn/) page gives the most-watched film, book and series, and our [article on Korean movies](/en/blog/korean-movies/) goes deeper on *The Admiral*.

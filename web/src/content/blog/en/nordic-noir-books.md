@@ -43,7 +43,7 @@ In Denmark, Johannes V. Jensen's *The Fall of the King* (1901) topped two reader
 
 In Sweden, Vilhelm Moberg's *The Emigrants* came first in the 1998 viewers' vote of SVT's *Röda rummet*, with about 17,000 voters, for the Swedish book of the century, ahead of *Aniara* and *Röde Orm* ([Project Runeberg](https://runeberg.org/admin/19980525.html)). One caveat: the vote covers the whole four-novel series. The first volume, *Utvandrarna*, dates from 1949, and that is the one the site shows.
 
-Both are "book of the century" polls, not sales. They tell you what people wanted to defend, which is not quite what they read at night.
+Both are "book of the century" polls and not sales: they show what people wanted to defend more than what they read at night.
 
 ## Finland, Norway, Iceland: three more fragile picks
 
@@ -59,13 +59,11 @@ With the one that tempts you, though the order matters. *Seven Brothers* is the 
 
 *The Fall of the King* is the most demanding, modernist, with a historical king in the background. The *Prose Edda*, finally, is less a novel than a handbook of traditional Nordic poetry and a presentation of its mythology, best read in extracts.
 
-None of these is a holiday read. A crime novel, by contrast, is read in one sitting.
-
 ## And if you still want a Nordic noir book?
 
 Then look next to these five, and there is plenty. [Wikipedia](https://en.wikipedia.org/wiki/Nordic_noir) names Maj Sjöwall and Per Wahlöö, whose Martin Beck series broke new ground, Henning Mankell and Stieg Larsson in Sweden, Jo Nesbø and Karin Fossum in Norway, Jussi Adler-Olsen and Peter Høeg in Denmark, Arnaldur Indriðason in Iceland and Matti Rönkä in Finland.
 
-In the site's sources, none of them comes first in a national book-of-the-century vote or in a print-run ranking. That does not disqualify them. It says Nordic noir is an excellent export and a popular genre, not the work a country puts forward when asked for its book.
+In the site's sources, none of them comes first in a national book-of-the-century vote or in a print-run ranking. That does not disqualify them: Nordic noir is an excellent export and a popular genre, but the Nordic countries do not put it forward when asked for their book.
 
 A reading tip: take the site's book for a country, then a crime novel from the same country. The difference in tone between the national novel and the noir says more than either alone. The [read-around-the-world challenge](/en/blog/read-around-the-world-challenge/) applies the same idea at planetary scale.
 

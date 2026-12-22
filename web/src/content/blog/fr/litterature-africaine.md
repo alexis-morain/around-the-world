@@ -25,7 +25,7 @@ Le site retient le livre le plus lu du pays, avec un niveau de fiabilité : A p
 
 Le biais est visible d'emblée : les preuves de lecture sont rares en Afrique. Peu de pays publient des classements de ventes. Le programme scolaire devient alors la meilleure mesure disponible : un livre étudié en classe est lu par toute une génération, même si le plaisir n'y est pas toujours.
 
-Nous l'écrivons sans détour : parfois le « plus lu » du site est le « plus enseigné ».
+Parfois, le « plus lu » du site est le « plus enseigné ».
 
 ## La littérature africaine pays par pays : le livre et son niveau
 
@@ -104,7 +104,7 @@ Chacun a une limite que le site écrit sur la fiche. Les 750 000 exemplaires de
 
 Parce qu'aucun chiffre national n'existe pour le Nigeria : le roman de Chinua Achebe (1958) est retenu pour sa présence sur 38 versions de Wikipédia. Il est pourtant l'un des livres les plus traduits au monde, en plus de cinquante langues, selon [Wikipédia](https://en.wikipedia.org/wiki/Things_Fall_Apart).
 
-C'est tout le sens du niveau B : un choix défendable, pas une mesure. Un sondage de lecteurs nigérians ou la liste des textes imposés par les examens, comme celle du WAEC que le site utilise pour le Ghana, pourraient changer la réponse. Nous préférons l'écrire plutôt que de faire passer un classique célèbre pour le livre le plus lu.
+Le niveau B est un choix défendable, sans mesure à l'appui. Un sondage de lecteurs nigérians ou la liste des textes imposés par les examens, comme celle du WAEC que le site utilise pour le Ghana, pourraient changer la réponse. Nous préférons l'écrire plutôt que de faire passer un classique célèbre pour le livre le plus lu.
 
 Pour le Ghana, le site retient *Le Mariage d'Anansewa* d'Efua Sutherland (1975), seule œuvre d'une autrice ghanéenne inscrite en prose ou théâtre à la [liste harmonisée WAEC 2026-2030](https://www.waecnigeria.org/sites/default/files/2023-06/LITERATURE-IN-ENG%202026-2030.pdf), au programme du WASSCE passé au Ghana. Niveau B.
 
@@ -112,7 +112,7 @@ Pour le Ghana, le site retient *Le Mariage d'Anansewa* d'Efua Sutherland (1975),
 
 Trois livres arabes viennent de classements ou de chiffres qui dépassent le pays. En Algérie, *Mémoires de la chair* d'Ahlam Mosteghanemi (1994) a dépassé le million d'exemplaires dans le monde arabe, hors éditions pirates selon le site de l'autrice, et 2,3 millions pour l'ensemble de son œuvre selon Forbes (2006). En Égypte, *La Trilogie du Caire* de Naguib Mahfouz est n°1 de la liste des 100 meilleurs romans arabes du XXe siècle de l'Union des écrivains arabes (2001). Au Soudan, *Saison de la migration vers le nord* de Tayeb Salih est élu « roman arabe le plus important du XXe siècle » en 2001 par l'Académie littéraire arabe de Damas.
 
-Ces classements sont **panarabes** : écrivains et critiques, pas lecteurs soudanais. Le site le dit sur chaque fiche, et marque les trois en niveau B. Pour comparer, le [cinéma africain](/blog/cinema-africain/) pose les mêmes questions de fiabilité pays par pays, et le [défi lecture tour du monde](/blog/defi-lecture-tour-du-monde/) donne le livre de tous les continents.
+Ces classements sont panarabes : ce sont ceux d'écrivains et de critiques, non de lecteurs soudanais. Le site le dit sur chaque fiche, et marque les trois en niveau B. Pour comparer, le [cinéma africain](/blog/cinema-africain/) pose les mêmes questions de fiabilité pays par pays, et le [défi lecture tour du monde](/blog/defi-lecture-tour-du-monde/) donne le livre de tous les continents.
 
 ## Comment utiliser ce tableau pour lire
 

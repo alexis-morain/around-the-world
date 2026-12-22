@@ -19,8 +19,6 @@ faq:
 
 Les meilleures séries étrangères, au sens du site, sont celles que leur pays d'origine a le plus regardées. Nous en comptons 43 en niveau A sur 123 séries nationales, chacune avec une audience chiffrée et une source.
 
-C'est l'article qui clôt le semestre de ce journal. Il rassemble le tableau complet, dit comment le lire, et renvoie vers les articles où un pays ou un genre est traité en détail.
-
 ## Qu'appelle-t-on les meilleures séries étrangères ?
 
 Une série étrangère est une série qui n'est pas du pays du lecteur : pour un Français, *Dolmen* (France) n'est pas dans la liste, *Oshin* (Japon) si. La question « laquelle regarder » reçoit en général deux réponses : une note (IMDb, Rotten Tomatoes) ou un classement de plateforme.

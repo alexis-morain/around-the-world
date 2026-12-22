@@ -53,11 +53,11 @@ It is the sequel to José Padilha's film, which won the Golden Bear in Berlin in
 
 A Brazil that goes to see popular comedies and franchise films before auteur cinema. *Minha Mãe É uma Peça 3* (2019), fourth in the ranking with 10,979,552 admissions, is the third part of a hit comedy, and *Dona Flor and Her Two Husbands* (1976) stayed alone above ten million until 2010.
 
-The Brazilian film the world knows is not that one. *City of God* (*Cidade de Deus*, 2002) is the country's most-voted film on TMDB, with 8,551 votes at the time of our snapshot. It is not among the five films above ten million admissions, and we do not claim otherwise.
+The Brazilian film the world knows is not that one. *City of God* (*Cidade de Deus*, 2002) is the country's most-voted film on TMDB, with 8,551 votes at the time of our snapshot. It is not among the five films above ten million admissions.
 
-*Elite Squad 2* is no mass hit without quality either: it is rated 8.0 on IMDb (93,624 votes) and 91% on Rotten Tomatoes, according to the data on our page. The most-watched film and the best-known abroad are two different films, but the first holds its own next to the second.
+*Elite Squad 2* is also well rated: 8.0 on IMDb (93,624 votes) and 91% on Rotten Tomatoes, according to the data on our page.
 
-IMDb, Letterboxd and SensCritique rank by rating, and they do that job well. Our ranking answers a different question: which film did Brazilians see in the largest numbers?
+IMDb, Letterboxd and SensCritique rank by rating, and they do that job well. Our ranking counts the films Brazilians saw in the largest numbers.
 
 ## How does Brazil's record compare with the rest of Latin America?
 
@@ -87,7 +87,7 @@ Availability changes fast: the [Brazil page](/en/country/br/) links to JustWatch
 
 Three, which we show on the page. The admissions list comes from Portuguese Wikipedia, a collaborative table, not from an open registry: level A says the source exists and is cited, not that it is perfect. The call on *Nada a Perder* and *Os Dez Mandamentos* is an editorial choice that others might not make.
 
-The third limit: the book rests on a single survey, *Retratos da Leitura no Brasil 2024*, and the series on a single year of audience. They are good sources, but not a consensus of several measurements. When a better source appears, we change the page and say so.
+The third limit: the book rests on a single survey, *Retratos da Leitura no Brasil 2024*, and the series on a single year of audience. They are good sources, but not a consensus of several measurements.
 
 ## What about Brazil's book and series?
 

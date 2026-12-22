@@ -44,7 +44,7 @@ Source: [Wikipedia, "Korean drama"](https://en.wikipedia.org/wiki/Korean_drama),
 
 Netflix counts subscriber households around the world; Nielsen Korea counts Korean households watching live television. The two numbers cannot be compared. Netflix reported 142 million households for *Squid Game* in four weeks after its September 17, 2021 release ([RTÉ](https://www.rte.ie/entertainment/2021/1020/1254767-142-million-viewers-worldwide-have-seen-squid-game/), quoting Netflix's shareholder letter).
 
-That figure comes from the platform itself, not from an independent auditor. It says the series travelled, not that it gathered the country around a screen. A series can be a global phenomenon without breaking any audience record in Seoul, and the reverse is just as true.
+That figure comes from the platform itself, not from an independent auditor. It says the series travelled. A series can be a global phenomenon without breaking any audience record in Seoul, and the reverse is just as true.
 
 It is the same split we found for Turkey: our [article on Turkish series](/blog/turkish-series/) sets the audience measured at home against export success.
 
@@ -74,9 +74,9 @@ Neither measure is wrong. They count two different things, and a page that annou
 
 ## Why isn't Squid Game in Korean audience rankings?
 
-Because the Nielsen Korea tables we use cover series broadcast on television, and *Squid Game* (오징어 게임) is a Netflix production, launched on September 17, 2021. Those rankings concern television: it is not part of them.
+Because the Nielsen Korea tables we use cover series broadcast on television, and *Squid Game* (오징어 게임) is a Netflix production, launched on September 17, 2021.
 
-That takes nothing away from its success: Lee Jung-jae won the 2022 Emmy for lead actor in a drama series, the first actor to win it for a non-English-language performance. Other Korean series have followed the same road abroad: *Kingdom* (season two) entered Netflix's top 10 in March 2020, and *It's Okay to Not Be Okay* spent several weeks in India's top 10 in August 2020 (Wikipedia).
+Lee Jung-jae won the 2022 Emmy for lead actor in a drama series, the first actor to win it for a non-English-language performance. Other Korean series have followed the same road abroad: *Kingdom* (season two) entered Netflix's top 10 in March 2020, and *It's Okay to Not Be Okay* spent several weeks in India's top 10 in August 2020 (Wikipedia).
 
 If you want to know what Korea watches at home, those top 10s will not tell you. If you want to know what the world watches in Korean, they are the right numbers.
 
@@ -86,7 +86,7 @@ Yes, but something different from what cable ratings say: it measures what South
 
 Our method keeps the highest measured audience for each country. For South Korea that gives a series from 1997 and 1998, which is not what someone wants when they look for a series tonight. We stand by it: the [Method](/en/methode/) page explains the rule, and level A means "measured audience with a source", not "watch this first". Our source for this series is that same Wikipedia table, which relies on Nielsen Korea: we did not open the original measurement.
 
-Other lists do better at other jobs. IMDb and Rotten Tomatoes rank by rating, and Netflix ranks by recent views on its own platform. We answer a different question: what did the country actually watch?
+Other lists do better at other jobs. IMDb and Rotten Tomatoes rank by rating, and Netflix ranks by recent views on its own platform. We look at what the country actually watched.
 
 ## Which Korean drama should you watch tonight?
 

@@ -19,7 +19,7 @@ faq:
     a: "Au Vietnam, Kim-Vân-Kiêu (Truyện Kiều, 1820), œuvre obligatoire du programme de littérature. Aux Philippines, Noli me tangere (1887), de José Rizal, lu par obligation légale (loi Rizal, Republic Act 1425). Ce sont des classiques imposés à l'école, sans chiffre de ventes : niveau A, mais pour une raison scolaire."
 ---
 
-Le film vietnamien le plus vu est *Mưa đỏ* (« Red Rain », 2025), de Đặng Thái Huyền : 714 milliards de dông de recettes et 8,88 millions d'entrées dans la liste utilisée par le site, au niveau A. Aux Philippines, le record est *Hello, Love, Again* (2024), à 1,6 milliard de pesos dans le monde, et à environ 1 milliard sur le seul marché local, une estimation. Deux records récents, deux chiffres à lire avec des précautions.
+Le film vietnamien le plus vu est *Mưa đỏ* (« Red Rain », 2025), de Đặng Thái Huyền : 714 milliards de dông de recettes et 8,88 millions d'entrées dans la liste utilisée par le site, au niveau A. Aux Philippines, le record est *Hello, Love, Again* (2024), à 1,6 milliard de pesos dans le monde, et à environ 1 milliard sur le seul marché local, une estimation.
 
 ## Quel est le film vietnamien le plus vu de l'histoire ?
 
@@ -49,13 +49,13 @@ Avec prudence. La liste de Wikipédia prévient qu'il ne s'agit pas d'un suivi o
 | *Nhà bà Nữ* (« The House of No Man ») | 2023 | 475 | idem | hors site |
 | *Thỏ ơi* (« Bunny!! ») | 2026 | 450 | idem | hors site |
 
-Le niveau A tient à la source nommée, pas à l'exactitude du dernier chiffre. Notre [méthode](/methode/) le dit : A signifie sourcé, pas certifié.
+Le niveau A tient à la source nommée, pas à l'exactitude du dernier chiffre : notre [méthode](/methode/) précise que A signifie sourcé, pas certifié.
 
 ## Quel est le film philippin le plus rentable ?
 
 *Hello, Love, Again* (2024), avec Kathryn Bernardo et Alden Richards : 1,6 milliard de pesos dans le monde, annoncé par [ABS-CBN](https://www.abs-cbn.com/entertainment/showbiz/movies-series/2025/2/26/-hello-love-again-grosses-p1-6-billion-worldwide-0831) en février 2025. Sorti le 13 novembre 2024 dans 656 salles, c'est la plus large sortie jamais faite pour un film philippin. Il a fait 85 millions de pesos le premier jour et 566 millions au 18 novembre, d'après [Wikipédia](https://en.wikipedia.org/wiki/Hello,_Love,_Again).
 
-Mais 1,6 milliard est un chiffre mondial. Le site retient le marché philippin : environ 1 milliard de pesos, une estimation (1,6 milliard moins 600 millions à l'international). Sa note le présente comme le premier film philippin au-dessus du milliard. *Rewind* (2023) suit avec 848 millions de pesos de recettes nationales, un chiffre publié par Deadline en janvier 2024 (cité par [Wikipédia](https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_the_Philippines)). Le niveau A tient à cette hiérarchie, pas à la précision du chiffre national.
+Mais 1,6 milliard est un chiffre mondial. Le site retient le marché philippin : environ 1 milliard de pesos, une estimation (1,6 milliard moins 600 millions à l'international). Sa note le présente comme le premier film philippin au-dessus du milliard. *Rewind* (2023) suit avec 848 millions de pesos de recettes nationales, un chiffre publié par Deadline en janvier 2024 (cité par [Wikipédia](https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_the_Philippines)). Le niveau A repose sur cette hiérarchie.
 
 La liste philippine de Wikipédia range les films locaux au chiffre mondial et les films étrangers au chiffre national : elle compare des choses différentes. *Avengers: Endgame* a fait 1,8 milliard de pesos aux Philippines, donc plus que *Hello, Love, Again* à armes égales. Le titre de plus gros succès ne vaut que pour les films philippins.
 

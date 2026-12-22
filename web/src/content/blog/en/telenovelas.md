@@ -17,7 +17,7 @@ faq:
     a: "The site ranks by national audience. Rebelde (Mexico) and Pablo Escobar (Colombia) were first picked automatically, then replaced by series with a measured audience or a press source behind them."
 ---
 
-The most-watched telenovela in a country is measured in rating points, and at least four passed 27 points on average or 50 points on a single episode: *Cuna de Lobos* in Mexico, *Yo soy Betty, la fea* in Colombia, *Avenida Brasil* in Brazil and *Valientes* in Argentina. None of them compares cleanly with another, and this article shows why, with the numbers and where they come from.
+The most-watched telenovela in a country is measured in rating points, and at least four passed 27 points on average or 50 points on a single episode: *Cuna de Lobos* in Mexico, *Yo soy Betty, la fea* in Colombia, *Avenida Brasil* in Brazil and *Valientes* in Argentina. None compares cleanly with another; the article gives the numbers and where they come from.
 
 ## Which telenovelas dominated their country's television?
 
@@ -37,7 +37,7 @@ Venezuela's B says nothing about audience: it comes from the number of votes on 
 
 *Cuna de Lobos* (1986) is the telenovela Mexico says stopped the country: its final episode reportedly hit a 73% rating, with Mexico City streets deserted.
 
-The source is a news article that gives the figure without naming a ratings institute. That is why the Mexican entry says so: press source only. The site chose it over *Rebelde*, which had been picked automatically. Other titles, such as *Los ricos también lloran* and *El derecho de nacer*, are also cited as records, and we have no official ranking to settle it. The 73% is the most dramatic number on this list and the hardest to verify. Read it as a well-documented legend, not as an institute measurement.
+The source is a news article that gives the figure without naming a ratings institute. That is why the Mexican entry says so: press source only. The site chose it over *Rebelde*, which had been picked automatically. Other titles, such as *Los ricos también lloran* and *El derecho de nacer*, are also cited as records, and we have no official ranking to settle it. The 73% is the most dramatic number on this list and the hardest to verify: a well-documented legend more than an institute measurement.
 
 ## What do the numbers say about Betty la fea in Colombia?
 
@@ -55,13 +55,13 @@ It is not an all-time record. UOL points out that *A Favorita* ended at 55 point
 
 *Valientes* (2009-2010, Canal 13) averaged 27.3 rating points, making it the top prime-time fiction in Argentina from 1999 to 2018 according to the Wikipedia ES ranking, which relies on IBOPE data.
 
-The entry names an alternative: *Los Roldán* averaged 33.1 points in its first season (Telefe, 2004) but 22.2 over the full run. So it depends on what you measure, one season or the whole series. The ranking only covers 1999-2018, which leaves out earlier years. *Valientes* does not hold an absolute record. It holds the best figure over the documented period. The site would rather say that than display a clean ranking that does not exist.
+The entry names an alternative: *Los Roldán* averaged 33.1 points in its first season (Telefe, 2004) but 22.2 over the full run. So it depends on what you measure, one season or the whole series. The ranking only covers 1999-2018, which leaves out earlier years. *Valientes* does not hold an absolute record, only the best figure over the documented period. The site would rather say that than display a clean ranking that does not exist.
 
 ## Why do the records fall on one particular episode?
 
 Because a telenovela ends, and the ending concentrates the audience: two of the three records on the list are final episodes.
 
-*Cuna de Lobos* peaked on its last episode, and so did *Avenida Brasil* (50.9 points on 19 October 2012, after an earlier record of 49 points on 8 October, when Tufão exposes Carminha). *Betty* is the exception: its 54.7 peak falls on episode 162, the one where Armando finds Betty's diary, not on the finale. That is what separates these shows from an endless soap: the audience knows the story ends and waits for the date. It is not a rule, it is a tendency the list suggests. It also explains why a series' average and its peak tell two different stories: *Betty* averaged 17.4 points against 54.7 at the top.
+*Cuna de Lobos* peaked on its last episode, and so did *Avenida Brasil* (50.9 points on 19 October 2012, after an earlier record of 49 points on 8 October, when Tufão exposes Carminha). *Betty* is the exception: its 54.7 peak falls on episode 162, the one where Armando finds Betty's diary, not on the finale. That is what separates these shows from an endless soap: the audience knows the story ends and waits for the date. The list suggests a tendency, not a rule. It also explains why a series' average and its peak tell two different stories: *Betty* averaged 17.4 points against 54.7 at the top.
 
 ## And Venezuela, where the audience is not measured?
 
