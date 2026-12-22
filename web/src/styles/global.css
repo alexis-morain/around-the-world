@@ -29,7 +29,7 @@
   --accent: #c4361c;
   --accent-hover: #a52c15;
   --accent-ink: #fffaf5;
-  --land: #bfb8a3;
+  --land: #948c75;
   --land-hover: #c4361c;
   --land-none: #e8e4d8;
   --land-stroke: #f5f4f0;
@@ -55,7 +55,7 @@
   --accent: #ef6a4f;
   --accent-hover: #ff8366;
   --accent-ink: #121110;
-  --land: #4b473f;
+  --land: #676155;
   --land-none: #1d1b18;
   --land-stroke: #121110;
   color-scheme: dark;
@@ -284,11 +284,11 @@ button, input, select { font: inherit; color: inherit; }
 .tp-foot { display: flex; justify-content: space-between; gap: .5em; font-family: var(--mono); font-stretch: 100%; font-size: max(7.5cqi, 9px); opacity: .9; }
 
 /* Couverture de livre typographique : six teintes, quatre mises en page, choisies d'après le pays et le titre */
-.tbook { --b-bg: #6e1f2b; --b-ink: #f6e7d8; --b-acc: #c4513d; position: absolute; inset: 0; display: block; container-type: inline-size; overflow: hidden; background: var(--b-bg); color: var(--b-ink); font-stretch: 75%; }
-.tbook[data-tone="1"] { --b-bg: #17383c; --b-ink: #e8efe6; --b-acc: #4f9a8c; }
-.tbook[data-tone="2"] { --b-bg: #b9822a; --b-ink: #1c130a; --b-acc: #f1d9a0; }
-.tbook[data-tone="3"] { --b-bg: #26402e; --b-ink: #efe9d6; --b-acc: #b9c46a; }
-.tbook[data-tone="4"] { --b-bg: #e6dcc8; --b-ink: #2a1d16; --b-acc: #a8442f; }
+.tbook { --b-bg: #5e2a2c; --b-ink: #f2e6da; --b-acc: #a45a4a; position: absolute; inset: 0; display: block; container-type: inline-size; overflow: hidden; background: var(--b-bg); color: var(--b-ink); font-stretch: 75%; }
+.tbook[data-tone="1"] { --b-bg: #22393b; --b-ink: #e8ece6; --b-acc: #6f8f87; }
+.tbook[data-tone="2"] { --b-bg: #a68a5f; --b-ink: #1c150d; --b-acc: #d9c8a4; }
+.tbook[data-tone="3"] { --b-bg: #2d3f33; --b-ink: #ece8da; --b-acc: #9ba579; }
+.tbook[data-tone="4"] { --b-bg: #e4ded1; --b-ink: #2a1f18; --b-acc: #b4553d; }
 .tbook[data-tone="5"] { --b-bg: #3b2f2a; --b-ink: #f4ece4; --b-acc: #d9a066; }
 /* le dos du livre : deux bandes d'ombre et de lumière */
 .tbook::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; box-shadow: inset 3.4cqi 0 0 rgb(0 0 0 / .22), inset 4.2cqi 0 0 rgb(255 255 255 / .06); }
@@ -417,11 +417,11 @@ button, input, select { font: inherit; color: inherit; }
 .details p { margin: 0 0 .7rem; font-size: .92rem; color: var(--text-2); line-height: 1.55; overflow-wrap: anywhere; }
 .details b { color: var(--text); font-weight: 600; }
 
-/* ---------- Modale : la seule ombre du site, nette ---------- */
+/* ---------- Modale : filet encre et voile, sans ombre ---------- */
 .sheet {
   width: min(64rem, 100% - 2rem); max-width: none; max-height: calc(100dvh - 3rem); margin: 1.5rem auto auto; padding: 0;
   border: 1px solid var(--text); background: var(--bg); color: var(--text); overflow: auto; overscroll-behavior: contain;
-  box-shadow: 10px 10px 0 rgb(21 19 15 / .28);
+  box-shadow: none;
 }
 .sheet::backdrop { background: rgb(21 19 15 / .6); }
 .sheet[open] { animation: sheet-in .28s var(--ease) both; }
