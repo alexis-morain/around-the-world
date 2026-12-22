@@ -54,9 +54,10 @@ Every manual call is written down with its reason, in French: [`data/overrides.j
 - A catalogue with three tabs (films, books, series) you can filter by continent, decade and reliability, then sort.
 - "Seen" and "My list" for every work. The map colours countries by what you have seen, read or watched. Everything stays in your browser (localStorage), no account, nothing sent anywhere.
 - The whole film list as a Letterboxd import file ([English notes](https://aroundtheworld.morain.fr/en/around-the-world-films.csv), [French notes](https://aroundtheworld.morain.fr/around-the-world-films.csv)): create a list on Letterboxd, choose "Import", drop the file.
+- A journal ([/en/blog/](https://aroundtheworld.morain.fr/en/blog/), French at [/blog/](https://aroundtheworld.morain.fr/blog/)): one piece every Tuesday on a national cinema, literature or TV, with the audience figures and their sources. Posts are dated markdown files in `web/src/content/blog/`; a weekly GitHub Action rebuilds the site so each one goes live on its date.
 - French and English, light and dark themes.
 
-Built with [Astro](https://astro.build/) and Tailwind CSS in `web/`, static output, deployed on Vercel from `main`. The old addresses (onefilmpercountry.morain.fr, the GitHub Pages site) redirect there. Fonts (Big Shoulders Display, Schibsted Grotesk) are self-hosted.
+Built with [Astro](https://astro.build/) and Tailwind CSS in `web/`, static output, deployed on Vercel from `main`. The old addresses (onefilmpercountry.morain.fr, the GitHub Pages site) redirect there. Fonts (Archivo, IBM Plex Mono) are self-hosted.
 
 ```bash
 cd web
@@ -110,6 +111,8 @@ Around the World is free, open source and made by one person in their spare time
 Un film, un livre et une série par pays : le film national le plus vu en salle dans le pays, le livre le plus lu et la série la plus regardée, en version originale. 199 pays et territoires, une carte du monde interactive, les notes des films, les bandes-annonces, les couvertures et les résumés.
 
 Les autres listes « un par pays » classent à la note ou à la réputation. Celle-ci classe à l'audience nationale quand la donnée existe (entrées, ventes, audiences télé), et affiche la fiabilité de chaque choix, de A (source chiffrée) à C ou D (choix par défaut). La méthode complète est dans [`docs/methode.md`](docs/methode.md), les arbitrages manuels dans [`data/overrides.json`](data/overrides.json) et [`data/overrides_livres_series.json`](data/overrides_livres_series.json).
+
+Un journal ([/blog/](https://aroundtheworld.morain.fr/blog/)) publie chaque mardi un article sur un cinéma, une littérature ou une télévision nationale, chiffres et sources à l'appui.
 
 Les films se récupèrent dans Letterboxd : [fichier à importer](https://aroundtheworld.morain.fr/around-the-world-films.csv) dans une nouvelle liste, bouton « Import ».
 
