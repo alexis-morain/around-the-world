@@ -1,0 +1,234 @@
+{
+ "_doc": "Bandes-annonces YouTube trouvées hors TMDB (22/12/2026, oEmbed vérifié). Appliquées par export_site.py si le film n'a pas de bande-annonce TMDB et que le titre original correspond.",
+ "AG": {
+  "title": "The Sweetest Mango",
+  "key": "ENy3wASDafE",
+  "confiance": "haute",
+  "video_title": "THE SWEETEST MANGO | trailer | ttff/19",
+  "channel": "ttfilmfestival"
+ },
+ "AO": {
+  "title": "Sambizanga",
+  "key": "CUU5TwKSa20",
+  "confiance": "haute",
+  "video_title": "SAMBIZANGA | Trailer | Transit Filmfest",
+  "channel": "Transit Filmfest"
+ },
+ "AT": {
+  "title": "Hinterholz 8",
+  "key": "IleoJTLjUJk",
+  "confiance": "haute",
+  "video_title": "Hinterholz 8  | Trailer | CANAL+",
+  "channel": "CANAL+ Austria"
+ },
+ "BH": {
+  "title": "الحاجز",
+  "key": "3Lm17gXFg00",
+  "confiance": "haute",
+  "video_title": "الإعلان الرسمي لفيلم \"الحاجز\" | \"The Barrier\" Official Trailer",
+  "channel": "CCAMC"
+ },
+ "BO": {
+  "title": "Mi socio",
+  "key": "wMoiesLIDG4",
+  "confiance": "haute",
+  "video_title": "Mi Socio de 1982 | Remasterizada | Trailer",
+  "channel": "Paolo Agazzi"
+ },
+ "BS": {
+  "title": "Children of God",
+  "key": "8eJu4u5nsU0",
+  "confiance": "haute",
+  "video_title": "Children Of God - Trailer",
+  "channel": "Three Dollar Bill Cinema"
+ },
+ "BZ": {
+  "title": "Let Us Make Eve",
+  "key": "dnb1VqSAbTY",
+  "confiance": "moyenne",
+  "video_title": "Let Us Make Eve Trailer ",
+  "channel": "Black Films Rock TV"
+ },
+ "CL": {
+  "title": "Stefan v/s Kramer",
+  "key": "0XQ9Wh6FRUM",
+  "confiance": "haute",
+  "video_title": "STEFAN VS KRAMER TRAILER OFICIAL",
+  "channel": "Plaza Espectáculos"
+ },
+ "CR": {
+  "title": "Maikol Yordan de viaje perdido",
+  "key": "8wxwaTmsB-4",
+  "confiance": "haute",
+  "video_title": "Trailer oficial Maikol Yordan de Viaje Perdido",
+  "channel": "Media Docena Oficial"
+ },
+ "CZ": {
+  "title": "Pyšná princezna",
+  "key": "V6L7Gycc1aQ",
+  "confiance": "haute",
+  "video_title": "Pyšná princezna | Trailer",
+  "channel": "Česká televize"
+ },
+ "DE": {
+  "title": "Die Trapp-Familie",
+  "key": "0i0V1D3hZr8",
+  "confiance": "haute",
+  "video_title": "Die Trapp-Familie - Film Trailer (1956)",
+  "channel": "The Julie Andrews Archive"
+ },
+ "DK": {
+  "title": "Olsen-banden ser rødt",
+  "key": "ZgHDCTQIJ8o",
+  "confiance": "haute",
+  "video_title": "Olsen-banden ser rødt (1976) - Trailer",
+  "channel": "Nordisk Film+"
+ },
+ "ES": {
+  "title": "Ocho apellidos vascos",
+  "key": "YfopzNHLp4o",
+  "confiance": "haute",
+  "video_title": "EIGHT BASQUE SURNAMES - HD Trailer",
+  "channel": "Universal Spain"
+ },
+ "HN": {
+  "title": "¿Quién paga la cuenta?",
+  "key": "hKoRhM5AbZU",
+  "confiance": "haute",
+  "video_title": "TRAILER OFICIAL - ¿QUIÉN PAGA LA CUENTA? (2013)",
+  "channel": "GUACAMAYAFILMS"
+ },
+ "HU": {
+  "title": "Hogyan éljek nélküled?",
+  "key": "o_kIE7zg7Pw",
+  "confiance": "haute",
+  "video_title": "Hogyan tudnék élni nélküled? - Előzetes",
+  "channel": "Nemzeti Filmintézet"
+ },
+ "IL": {
+  "title": "אסקימו לימון",
+  "key": "cwsy2VRXsmk",
+  "confiance": "haute",
+  "video_title": "Lemon Popsicle trailer (Cannon Films)",
+  "channel": "CannonFilms"
+ },
+ "IN": {
+  "title": "పుష్ప 2: ది రూల్",
+  "key": "g3JUbgOHgdw",
+  "confiance": "haute",
+  "video_title": "Pushpa 2 The Rule Trailer (Telugu) | Allu Arjun | Sukumar | Rashmika Mandanna | Fahadh Faasil | DSP",
+  "channel": "Mythri Movie Makers"
+ },
+ "IR": {
+  "title": "هفتاد سی",
+  "key": "QnGYHvYzaVs",
+  "confiance": "haute",
+  "video_title": "فیلم سینمایی هفتاد سی - تیزر | Haftad Si - Teaser",
+  "channel": "Televika"
+ },
+ "KW": {
+  "title": "شهر زي العسل",
+  "key": "urZayBxDiLM",
+  "confiance": "haute",
+  "video_title": "شهر زي العسل | المقدمة الرسمية | Netflix",
+  "channel": "Netflix MENA"
+ },
+ "LR": {
+  "title": "Murder in the Cassava Patch",
+  "key": "vQncMrN-AzM",
+  "confiance": "moyenne",
+  "video_title": "Murder in the Cassava Patch Trailer #3 directed by Yor-El Francis",
+  "channel": "PEPPERBIRDFILMS"
+ },
+ "LU": {
+  "title": "Baby(a)lone",
+  "key": "c3HgVQ2jlV8",
+  "confiance": "haute",
+  "video_title": "Baby (A)lone trailer",
+  "channel": "Stockholm International Film Festival"
+ },
+ "MA": {
+  "title": "جوج رواح (Jouj Rouah)",
+  "key": "xBowlOSMpMk",
+  "confiance": "moyenne",
+  "video_title": "Official teaser trailer for the movie 2 Souls",
+  "channel": "Connexion Média"
+ },
+ "MH": {
+  "title": "Ainikien jidjid ilo boñ",
+  "key": "q5cJIC7aGPY",
+  "confiance": "moyenne",
+  "video_title": "The Sound of Crickets at Night - GIFF 2012 Official Selection",
+  "channel": "guamfilmfestival"
+ },
+ "MK": {
+  "title": "Бал-Кан-Кан",
+  "key": "XLH2Dz_wglw",
+  "confiance": "haute",
+  "video_title": "Balcancan Trailer",
+  "channel": "Darko Mitrevski"
+ },
+ "MW": {
+  "title": "The Road to Sunrise",
+  "key": "CX7QHhqj5H4",
+  "confiance": "haute",
+  "video_title": "The Road To Sunrise - Official Trailer",
+  "channel": "C. Shemu Joyah"
+ },
+ "NO": {
+  "title": "Flåklypa Grand Prix",
+  "key": "q5MF6OocKPg",
+  "confiance": "haute",
+  "video_title": "Flåklypa Grand Prix - Trailer",
+  "channel": "True Content Entertainment"
+ },
+ "SK": {
+  "title": "Sviňa",
+  "key": "bF8oWhZ2huk",
+  "confiance": "haute",
+  "video_title": "Sviňa (2020) oficiální HD trailer",
+  "channel": "CinemArtCZ"
+ },
+ "SL": {
+  "title": "Tangled With the Boss",
+  "key": "wRKeroXC270",
+  "confiance": "haute",
+  "video_title": "Tangled With The Boss  (Official Trailer) | Sierra Leone Movie |",
+  "channel": "SIERRATUBE"
+ },
+ "SY": {
+  "title": "المخدوعون",
+  "key": "tP9bGOA461w",
+  "confiance": "haute",
+  "video_title": "The Dupes (1972) Trailer المخدوعون",
+  "channel": "METAAMDB"
+ },
+ "TG": {
+  "title": "Le coup de grâce",
+  "key": "sESUilkkowQ",
+  "confiance": "haute",
+  "video_title": "Bande Annonce LE COUP DE GRACE, Un film de Steven AF",
+  "channel": "DAAYEK PRODUCTION"
+ },
+ "TR": {
+  "title": "Recep İvedik 5",
+  "key": "3TpBMUQfSOU",
+  "confiance": "haute",
+  "video_title": "Recep İvedik 5 - Fragman (Official - HD)",
+  "channel": "Şahan Gökbakar"
+ },
+ "UA": {
+  "title": "Скажене весілля",
+  "key": "ljtlpH2Xzzs",
+  "confiance": "haute",
+  "video_title": "Скажене Весілля (прем'єра 4.10.2018) | Офіційний трейлер",
+  "channel": "Скажене Різдво "
+ },
+ "YE": {
+  "title": "I'm Nojoum, Age 10 and Divorced",
+  "key": "LqJg647u-iY",
+  "confiance": "haute",
+  "video_title": "I Am Nojoom, Age 10 And Divorced: Official Trailer (2014) | R. Mohammed, S. Alkainaie, A. Alkhader",
+  "channel": "Filmzie"
+ }
+}

@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-22",
+  "BD": {
+    "candidats": [
+      {
+        "titre": "Borbaad / Barbaad (বরবাদ)",
+        "annee": "2025",
+        "valeur_nationale": "Environ 57,58 crore ৳ au Bangladesh à 26 jours (chiffre dérivé : total 58,61 crore moins 1,03 crore d'outre-mer, annoncé par la production). À 10 jours : 32,48 crore ৳ au Bangladesh, sans l'étranger. Le total de 75 crore ৳ à 29 jours est un chiffre production, mondial, à ne pas utiliser.",
+        "source_url": "https://www.24updatenews.com/article/151648",
+        "page_ouverte": true,
+        "note": "Page ouverte : le tableau imprime « 90 lakh » dans la cellule Bangladesh, coquille évidente (58,61 - 1,03 = 57,58). Le chiffre à 10 jours vient de https://www.24updatenews.com/article/151022 (extrait de recherche seulement). Le Daily Star (25 jours : 62,57 crore, https://www.thedailystar.net/entertainment/tv-film/news/eid-releases-rack-big-numbers-the-box-office-3881096) n'a pas pu être ouvert (extrait seulement) et ne dit pas si l'étranger est inclus. Tous ces chiffres viennent de la production (Real Energy Production) : il n'existe pas de box-office officiel au Bangladesh."
+      },
+      {
+        "titre": "Toofan",
+        "annee": "2024",
+        "valeur_nationale": "Plus de 35 crore ৳ au Bangladesh et plus de 21 crore ৳ à l'étranger (total 56 crore ৳). Autre relevé, BMR (12 multiplexes seulement) : 15,39 crore ৳.",
+        "source_url": "https://unb.com.bd/category/Entertainment/top-bangladeshi-movies-of-2024-dhallywoods-biggest-box-office-hits/150941",
+        "page_ouverte": false,
+        "note": "Extrait de recherche seulement. Le 35 crore correspond à la fin de la 3e semaine selon Wikipedia (https://en.wikipedia.org/wiki/Toofan_(2024_film)), donc plancher plutôt que total national final. BMR : https://www.unb.com.bd/category/Entertainment/bmr-reveals-highest-grossing-2024-bangladeshi-films-toofan-tops-list/152244 (extrait seulement)."
+      },
+      {
+        "titre": "Priyotoma",
+        "annee": "2023",
+        "valeur_nationale": "41,23 crore ৳ (UNB, 2 nov. 2023) ; environ 42 crore ৳ (The Business Standard, janv. 2024). Les sources ne séparent pas explicitement le national de l'étranger, mais la première version de 26,95 crore à 4 semaines vient de la production pour les salles du pays.",
+        "source_url": "https://www.unb.com.bd/category/entertainment/top-10-highest-earning-bangladeshi-films/124928",
+        "page_ouverte": false,
+        "note": "Extraits de recherche seulement. Wikipedia donne 44 crore ৳ monde. Reste derrière Barbaad et Toofan en national."
+      },
+      {
+        "titre": "Monpura",
+        "annee": "2009",
+        "valeur_nationale": "17 crore ৳ (liste Wikipédia bengali, 10e rang, rang mondial annoncé à la sortie)",
+        "source_url": "https://bn.wikipedia.org/wiki/সর্বোচ্চ_আয়কারী_বাংলাদেশী_চলচ্চিত্রের_তালিকা",
+        "page_ouverte": false,
+        "note": "Extrait de recherche seulement ; nettement sous Barbaad, Toofan et Priyotoma, aucune raison de le retenir."
+      }
+    ],
+    "recommandation": "Garder Barbaad en A, mais remplacer la valeur actuelle (75 crore ৳ mondial) par le chiffre bangladais : environ 57,6 crore ৳ à 26 jours (58,61 total moins 1,03 outre-mer), source 24updatenews du 25/04/2025, chiffres de la production. Barbaad reste devant Toofan (plus de 35 crore ৳ au Bangladesh) et Priyotoma (41 à 42 crore ৳, étranger probablement inclus), même en retenant le plus bas des chiffres de Barbaad (32,48 crore à 10 jours, déjà au niveau de Toofan fini). Mentionner dans la note que c'est un chiffre de production, sans box-office officiel au Bangladesh, et que le contrôle du chiffre dérivé repose sur une page ouverte au tableau fautif (coquille 90 lakh). Si vous refusez un chiffre dérivé, repli : 32,48 crore ৳ au Bangladesh en 10 jours (extrait de recherche seulement)."
+  },
+  "LA": {
+    "production": "Laos et Thaïlande : coproduction Lao Art Media (Vientiane) et Sparta Creative (Thaïlande). Budget d'environ 20 millions de bahts selon la presse lao, moins de 200 000 $ selon Variety. Premier film commercial tourné au Laos depuis 1975.",
+    "realisateur": "Deux : Anousone Sirisackda (laotien, formé à Kiev, producteur et coréalisateur) et Sakchai Deenan (thaïlandais, crédité réalisateur principal par Wikipédia).",
+    "langue": "Lao et thaï (Variety : « both Thai and Lao »). Wikidata et EIDR donnent le lao comme langue originale ; d'autres bases la codent en thaï. Le festival de Vesoul la présente comme version originale lao.",
+    "verdict": "discutable",
+    "alternatives": [
+      {
+        "titre": "Huk Aum Lum (Love is just right)",
+        "annee": "2013",
+        "tmdb_id": 234763,
+        "source_url": "https://asiawa.jpf.go.jp/en/culture/features/asiahundred08/3/",
+        "note": "Comédie romantique lao tournée avec des acteurs lao, environ 500 millions de kips de recettes au Laos selon l'un de ses réalisateurs (Kino), cité dans l'entretien de la Japan Foundation (page non ouverte, extrait de recherche). Coproduction éventuelle non vérifiée."
+      },
+      {
+        "titre": "Wrecked / ກ່ອງກ່ອຍ",
+        "annee": "2026",
+        "tmdb_id": null,
+        "source_url": "https://muan.space/wrecked-2026-box-office-record-2026/",
+        "note": "Film d'horreur de Lao New Wave Cinema (réal. Anysay Keola) avec Hollywood Thailand ; annoncé comme le film lao au plus gros total de l'histoire : plus de 833 millions de kips au 23/07/2026 (extrait de recherche, chiffre déclaré par la production). Coproduction thaïe : même problème de caractère national, id TMDB non trouvé."
+      },
+      {
+        "titre": "Chanthaly",
+        "annee": "2013",
+        "tmdb_id": 220287,
+        "source_url": "https://www.researchgate.net/publication/324356653_The_Future_of_Lao_Cinema_The_New_Wave",
+        "note": "Film lao de Mattie Do (réalisatrice américano-lao, production lao, tourné au Laos) ; article de Visual Anthropology cité : les recettes de Chanthaly et At the Horizon montrent leur popularité, mais pas de chiffre vu. Peu de poids pour une audience."
+      },
+      {
+        "titre": "At the Horizon",
+        "annee": "2012",
+        "tmdb_id": 331167,
+        "source_url": "https://asiawa.jpf.go.jp/en/culture/features/asiahundred08/3/",
+        "note": "Premier long métrage de Anysay Keola, film lao indépendant, langue lao. Peu de données d'audience."
+      }
+    ],
+    "note": "Sabaidee Luang Prabang a bien un chiffre d'audience national : plus de 300 millions de kips en 7 jours à l'ITECC de Vientiane, 400 millions attendus (KPL, 2008, repris sur le forum https://laomate.activeboard.com/t18295442/sabaidee-luang-prabang-big-success-beyond-expectation/, extrait de recherche). Le film répond à l'essentiel de la définition (production lao à moitié, coréalisateur lao, tournage au Laos, dialogues en lao), mais l'autre moitié est thaïe (co-réalisateur, société, marché principal visé selon Srisakda). Je recommande de le garder en C si l'on tolère les coproductions minoritaires, en le signalant ; sinon Wrecked (2026) serait le plus gros succès lao national, mais il est lui aussi coproduit avec une société thaïe. Aucun film lao 100 % national avec chiffre sourcé n'a été trouvé. L'entrée forum donne un chiffre en kips pour le pays, ce qui ferait de ce film un candidat A faible (Laos seul) : à décider."
+  },
+  "GM": {
+    "production": "Gambie : Manding Morry Entertainment (Serre Kunde) avec le Children and Community Initiative for Development et MANFOPA ; tournage en Gambie, première gambienne en 2013.",
+    "realisateur": "Ibrahim Ceesay (gambien), qui produit aussi ; scénario de Momodou S. Jallow d'après le livre de la Gambienne Janet Badjan-Young ; chef opérateur Alhagie Manka ; distribution gambienne (Mariama Colley, John Charles Njie).",
+    "langue": "Mandingue et anglais (IMDb). Le code yoruba de TMDB et Letterboxd est une erreur de saisie, sans doute due à ses prix Nollywood and African Film Critics Awards.",
+    "verdict": "national",
+    "alternatives": [],
+    "note": "Wikipedia, IMDb, la bibliothèque de Stanford (https://searchworks.stanford.edu/view/11832632, page non ouverte) et The Point (https://thepoint.gm/africa/gambia/article/gambian-actress-nominated-for-an-african-oscar-award, extrait) confirment un film gambien. Il a gagné « Best Indigenous Film » aux Nollywood and African Film Critics Awards en 2013, ce qui explique l'étiquette nigériane. Garder en C. Corriger la langue (mandingue/anglais) dans l'affichage si le site la lit sur TMDB. TMDB : https://www.themoviedb.org/movie/757684. Aucun chiffre d'audience trouvé."
+  },
+  "AO": {
+    "production": "France et Angola, tournage à Brazzaville (République populaire du Congo) pendant sept semaines, montage à Paris. Société Isabelle Films (France), avance sur recettes du CNC (380 000 francs), budget d'environ 100 000 $. Sources officielles variables : Angola/France/Congo (Wikipedia, BFI), Angola/France (Criterion, Film Foundation, Cinema Ritrovato), France/Angola (Wikipédia fr). Cinemateca Portuguesa : « produção franco-congolesa ».",
+    "realisateur": "Sarah Maldoror, Française d'origine guadeloupéenne, vivant à Paris. Scénario de Maurice Pons (Français), de Mário Pinto de Andrade (Angolais, dirigeant du MPLA) et d'elle ; chef opérateur Claude Agostini (Français). Acteurs en grande partie des militants angolais ou congolais non professionnels.",
+    "langue": "Portugais, kimbundu et lingala, parlés par les acteurs dans leur propre langue (Criterion, Film Foundation, Cinema Ritrovato). Le lingala est réel (acteurs congolais), pas une erreur de codage ; le portugais et le kimbundu sont des langues d'Angola.",
+    "verdict": "discutable, plutôt non national selon la définition de la méthode (production et équipe créative principalement française)",
+    "alternatives": [
+      {
+        "titre": "The Great Kilapy (O Grande Kilapy)",
+        "annee": "2012",
+        "tmdb_id": 127923,
+        "source_url": "https://pt.wikipedia.org/wiki/O_Grande_Kilapy",
+        "note": "Zézé Gamboa (réalisateur angolais), langue portugaise, sorti dans les salles d'Angola le 9/07/2013 ; film lusoangolo-brésilien (financement européen et brésilien). Aucun chiffre d'audience trouvé pour l'Angola. Production partagée, donc pas un cas plus propre que Sambizanga."
+      },
+      {
+        "titre": "Mutu Mbi",
+        "annee": "2022",
+        "tmdb_id": 1051556,
+        "source_url": "https://angorussia.com/mutu-mbi-e-o-filme-angolano-mais-visto-nos-cinemas-nacionais/",
+        "note": "Thriller angolais, réal. Levis Albano, production Mbanji Studios / Tellas ; annoncé « le film angolais le plus vu dans les salles nationales » (puis, dans la citation, deuxième), sans chiffre d'entrées : déclaration de l'acteur Sílvio Nascimento, extrait de recherche. Candidat le plus net au niveau B/A si un chiffre est trouvé."
+      },
+      {
+        "titre": "Hollow City (Na Cidade Vazia)",
+        "annee": "2004",
+        "tmdb_id": 242289,
+        "source_url": "https://www.unesco.org/creativity/sites/default/files/medias/fichiers/2023/01/379165eng.pdf",
+        "note": "Maria João Ganga (Angolaise), un des trois films de la relance de 2004 selon l'UNESCO. Notoriété, pas d'audience."
+      },
+      {
+        "titre": "The Hero (O Herói)",
+        "annee": "2004",
+        "tmdb_id": 218202,
+        "source_url": "https://www.unesco.org/creativity/sites/default/files/medias/fichiers/2023/01/379165eng.pdf",
+        "note": "Zézé Gamboa, Prix du jury à Sundance 2005 ; financement angolais, coproduction (Portugal, France) non vérifiée. Notoriété, pas d'audience."
+      },
+      {
+        "titre": "Nzinga, Queen of Angola (Njinga, Rainha de Angola)",
+        "annee": "2013",
+        "tmdb_id": 279650,
+        "source_url": "https://www.dn.pt/arquivo/diario-de-noticias/epico-angolano-feito-por-um-portugues.html",
+        "note": "Production Semba Comunicação (Angola), mais réalisateur et équipe portugais : non national par la méthode. Salles pleines en Angola en 2013 (« o maior filme angolano de sempre » selon le DN), sans chiffre officiel."
+      }
+    ],
+    "note": "L'Angola n'a pas de statistiques d'entrées fiables : l'UNESCO cite Assaltos em Luanda, A Zungueira, A Última Squad, A Única Filha (films vidéo très populaires, sans chiffres) comme les plus vus. Sambizanga est un film d'importance historique, premier long métrage de fiction lié à l'Angola, mais il ne remplit pas la condition « équipe créative principalement du pays ». Si l'on tient à un film angolais, Mutu Mbi (2022) est le meilleur candidat de notoriété nationale, à vérifier avec un chiffre. Aucun chiffre vérifié trouvé : rester en C avec mention du choix éditorial, ou basculer sur Mutu Mbi."
+  },
+  "BW": {
+    "production": "Afrique du Sud : Heyns Films (Africultures), tourné avec des subventions du gouvernement sud-africain ; Neil Parsons (Botswana Cinema Studies) classe Ngaka parmi les six longs métrages tournés au Kalahari en 1966-1980, tous par des sociétés sud-africaines.",
+    "realisateur": "Simon « Mabunu » Sabela (né à Durban, Afrique du Sud, premier réalisateur noir sud-africain selon Ulwazi) ; scénario de Bernard Buys (IMDb).",
+    "langue": "Setswana d'après Parsons (« first feature made in Setswana ») ; TMDB code le zoulou (zu), ce qui est sans doute la langue de la série de films de Sabela. À vérifier : certains éléments de la distribution sont zoulous (Ndaba Mhlongo).",
+    "verdict": "non national",
+    "alternatives": [
+      {
+        "titre": "Mpho le Mphonyana",
+        "annee": "2014",
+        "tmdb_id": null,
+        "source_url": "https://en.wikipedia.org/wiki/Cinema_of_Botswana",
+        "note": "Long métrage de Lawrence Lekolwane (Botswood Studios, Botswana) ; langue setswana. Pas d'audience trouvée, aucune fiche TMDB trouvée par la recherche."
+      },
+      {
+        "titre": "Pelo e ja Serati",
+        "annee": "2015",
+        "tmdb_id": null,
+        "source_url": "https://en.wikipedia.org/wiki/Cinema_of_Botswana",
+        "note": "Idem (Lekolwane). Pas de chiffre."
+      },
+      {
+        "titre": "O Bone O Ja Sereto",
+        "annee": "",
+        "tmdb_id": null,
+        "source_url": "https://wisc.pb.unizin.org/lctlresources/chapter/film-analysis-o-bone-o-ja-sereto/",
+        "note": "Série de films en setswana décrite comme production botswanaise (« Botswana production ») par une page de l'Université du Wisconsin, premier d'une série en 5 parties ; année et réalisateur inconnus, pas d'audience. À creuser."
+      },
+      {
+        "titre": "Rradijo (série de vidéos)",
+        "annee": "2009",
+        "tmdb_id": null,
+        "source_url": "https://www.sundaystandard.info/botswanaocos-direct-to-dvd-movies-gaining-popularity/",
+        "note": "Comédie directe en DVD de Radikgang Madiane : environ 150 000 exemplaires vendus au Botswana et en Afrique du Sud (Sunday Standard, 2009, extrait). Seul chiffre de diffusion trouvé pour un film botswanais, mais ce n'est pas du cinéma en salles, plus proche d'une série : à écarter pour le film."
+      }
+    ],
+    "note": "Pas de film botswanais avec chiffre de box-office national trouvé. Parsons note que le Botswana attend toujours un long métrage de fiction complet (en 2004). Ngaka est une production sud-africaine subventionnée par l'apartheid : à retirer de la liste « nationale » ou à garder avec une mention explicite. Autre piège : The Gods Must Be Crazy (1980), souvent présenté comme botswanais, est sud-africain ; ne pas le retenir. Aucune fiche TMDB botswanaise sûre trouvée (Ngaka est 1186418, Ngwanaka 1181539, tous deux sud-africains)."
+  }
+}

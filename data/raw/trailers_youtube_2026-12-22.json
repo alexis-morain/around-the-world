@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-22",
+ "films": {
+  "DE": {
+   "key": "0i0V1D3hZr8",
+   "video_title": "Die Trapp-Familie - Film Trailer (1956)",
+   "channel": "The Julie Andrews Archive",
+   "confiance": "haute",
+   "note": "Trailer d'époque posté par une archive de fan"
+  },
+  "AO": {
+   "key": "CUU5TwKSa20",
+   "video_title": "SAMBIZANGA | Trailer | Transit Filmfest",
+   "channel": "Transit Filmfest",
+   "confiance": "haute",
+   "note": "Trailer du Transit Filmfest"
+  },
+  "AG": {
+   "key": "ENy3wASDafE",
+   "video_title": "THE SWEETEST MANGO | trailer | ttff/19",
+   "channel": "ttfilmfestival",
+   "confiance": "haute",
+   "note": "Trailer du festival ttff/19"
+  },
+  "AT": {
+   "key": "IleoJTLjUJk",
+   "video_title": "Hinterholz 8  | Trailer | CANAL+",
+   "channel": "CANAL+ Austria",
+   "confiance": "haute",
+   "note": "Chaîne CANAL+ Austria"
+  },
+  "BS": {
+   "key": "8eJu4u5nsU0",
+   "video_title": "Children Of God - Trailer",
+   "channel": "Three Dollar Bill Cinema",
+   "confiance": "haute",
+   "note": "Trailer, Three Dollar Bill Cinema"
+  },
+  "BH": {
+   "key": "3Lm17gXFg00",
+   "video_title": "الإعلان الرسمي لفيلم \"الحاجز\" | \"The Barrier\" Official Trailer",
+   "channel": "CCAMC",
+   "confiance": "haute",
+   "note": "Annonce officielle"
+  },
+  "BZ": {
+   "key": "dnb1VqSAbTY",
+   "video_title": "Let Us Make Eve Trailer ",
+   "channel": "Black Films Rock TV",
+   "confiance": "moyenne",
+   "note": "Chaîne de diffusion de films noirs, titre exact"
+  },
+  "BO": {
+   "key": "wMoiesLIDG4",
+   "video_title": "Mi Socio de 1982 | Remasterizada | Trailer",
+   "channel": "Paolo Agazzi",
+   "confiance": "haute",
+   "note": "Chaîne du réalisateur Paolo Agazzi, version remasterisée"
+  },
+  "CL": {
+   "key": "0XQ9Wh6FRUM",
+   "video_title": "STEFAN VS KRAMER TRAILER OFICIAL",
+   "channel": "Plaza Espectáculos",
+   "confiance": "haute",
+   "note": "Trailer officiel"
+  },
+  "CR": {
+   "key": "8wxwaTmsB-4",
+   "video_title": "Trailer oficial Maikol Yordan de Viaje Perdido",
+   "channel": "Media Docena Oficial",
+   "confiance": "haute",
+   "note": "Chaîne de la production"
+  },
+  "DK": {
+   "key": "ZgHDCTQIJ8o",
+   "video_title": "Olsen-banden ser rødt (1976) - Trailer",
+   "channel": "Nordisk Film+",
+   "confiance": "haute",
+   "note": "Nordisk Film+"
+  },
+  "ES": {
+   "key": "YfopzNHLp4o",
+   "video_title": "EIGHT BASQUE SURNAMES - HD Trailer",
+   "channel": "Universal Spain",
+   "confiance": "haute",
+   "note": "Universal Spain, titre international"
+  },
+  "HN": {
+   "key": "hKoRhM5AbZU",
+   "video_title": "TRAILER OFICIAL - ¿QUIÉN PAGA LA CUENTA? (2013)",
+   "channel": "GUACAMAYAFILMS",
+   "confiance": "haute",
+   "note": "Trailer officiel 2013"
+  },
+  "HU": {
+   "key": "o_kIE7zg7Pw",
+   "video_title": "Hogyan tudnék élni nélküled? - Előzetes",
+   "channel": "Nemzeti Filmintézet",
+   "confiance": "haute",
+   "note": "Nemzeti Filmintézet ; titre du film : Hogyan tudnék élni nélküled?"
+  },
+  "MH": {
+   "key": "q5cJIC7aGPY",
+   "video_title": "The Sound of Crickets at Night - GIFF 2012 Official Selection",
+   "channel": "guamfilmfestival",
+   "confiance": "moyenne",
+   "note": "Sélection officielle de festival, extrait promo"
+  },
+  "IN": {
+   "key": "g3JUbgOHgdw",
+   "video_title": "Pushpa 2 The Rule Trailer (Telugu) | Allu Arjun | Sukumar | Rashmika Mandanna | Fahadh Faasil | DSP",
+   "channel": "Mythri Movie Makers",
+   "confiance": "haute",
+   "note": "Mythri Movie Makers, version telugu"
+  },
+  "IR": {
+   "key": "QnGYHvYzaVs",
+   "video_title": "فیلم سینمایی هفتاد سی - تیزر | Haftad Si - Teaser",
+   "channel": "Televika",
+   "confiance": "haute",
+   "note": "Teaser sur la chaîne Televika"
+  },
+  "IL": {
+   "key": "cwsy2VRXsmk",
+   "video_title": "Lemon Popsicle trailer (Cannon Films)",
+   "channel": "CannonFilms",
+   "confiance": "haute",
+   "note": "Cannon Films"
+  },
+  "KW": {
+   "key": "urZayBxDiLM",
+   "video_title": "شهر زي العسل | المقدمة الرسمية | Netflix",
+   "channel": "Netflix MENA",
+   "confiance": "haute",
+   "note": "Netflix MENA"
+  },
+  "LR": {
+   "key": "vQncMrN-AzM",
+   "video_title": "Murder in the Cassava Patch Trailer #3 directed by Yor-El Francis",
+   "channel": "PEPPERBIRDFILMS",
+   "confiance": "moyenne",
+   "note": "Trailer #3 de la chaîne du réalisateur"
+  },
+  "LU": {
+   "key": "c3HgVQ2jlV8",
+   "video_title": "Baby (A)lone trailer",
+   "channel": "Stockholm International Film Festival",
+   "confiance": "haute",
+   "note": "Trailer du festival de Stockholm"
+  },
+  "MK": {
+   "key": "XLH2Dz_wglw",
+   "video_title": "Balcancan Trailer",
+   "channel": "Darko Mitrevski",
+   "confiance": "haute",
+   "note": "Chaîne du réalisateur Darko Mitrevski"
+  },
+  "MW": {
+   "key": "CX7QHhqj5H4",
+   "video_title": "The Road To Sunrise - Official Trailer",
+   "channel": "C. Shemu Joyah",
+   "confiance": "haute",
+   "note": "Chaîne du réalisateur"
+  },
+  "MA": {
+   "key": "xBowlOSMpMk",
+   "video_title": "Official teaser trailer for the movie 2 Souls",
+   "channel": "Connexion Média",
+   "confiance": "moyenne",
+   "note": "Teaser du film sous le titre « 2 Souls »"
+  },
+  "NO": {
+   "key": "q5MF6OocKPg",
+   "video_title": "Flåklypa Grand Prix - Trailer",
+   "channel": "True Content Entertainment",
+   "confiance": "haute",
+   "note": "True Content Entertainment"
+  },
+  "SL": {
+   "key": "wRKeroXC270",
+   "video_title": "Tangled With The Boss  (Official Trailer) | Sierra Leone Movie |",
+   "channel": "SIERRATUBE",
+   "confiance": "haute",
+   "note": "Trailer officiel"
+  },
+  "SK": {
+   "key": "bF8oWhZ2huk",
+   "video_title": "Sviňa (2020) oficiální HD trailer",
+   "channel": "CinemArtCZ",
+   "confiance": "haute",
+   "note": "Distributeur CinemArt"
+  },
+  "SY": {
+   "key": "tP9bGOA461w",
+   "video_title": "The Dupes (1972) Trailer المخدوعون",
+   "channel": "METAAMDB",
+   "confiance": "haute",
+   "note": "Trailer 1972, chaîne d'archives de films"
+  },
+  "CZ": {
+   "key": "V6L7Gycc1aQ",
+   "video_title": "Pyšná princezna | Trailer",
+   "channel": "Česká televize",
+   "confiance": "haute",
+   "note": "Česká televize"
+  },
+  "TG": {
+   "key": "sESUilkkowQ",
+   "video_title": "Bande Annonce LE COUP DE GRACE, Un film de Steven AF",
+   "channel": "DAAYEK PRODUCTION",
+   "confiance": "haute",
+   "note": "Chaîne de la production"
+  },
+  "TR": {
+   "key": "3TpBMUQfSOU",
+   "video_title": "Recep İvedik 5 - Fragman (Official - HD)",
+   "channel": "Şahan Gökbakar",
+   "confiance": "haute",
+   "note": "Chaîne de Şahan Gökbakar"
+  },
+  "UA": {
+   "key": "ljtlpH2Xzzs",
+   "video_title": "Скажене Весілля (прем'єра 4.10.2018) | Офіційний трейлер",
+   "channel": "Скажене Різдво ",
+   "confiance": "haute",
+   "note": "Trailer officiel"
+  },
+  "YE": {
+   "key": "LqJg647u-iY",
+   "video_title": "I Am Nojoom, Age 10 And Divorced: Official Trailer (2014) | R. Mohammed, S. Alkainaie, A. Alkhader",
+   "channel": "Filmzie",
+   "confiance": "haute",
+   "note": "Filmzie, trailer officiel"
+  }
+ },
+ "non_trouves": {
+  "AD": "seule vidéo trouvée = film espagnol homonyme (En temporada baja)",
+  "BJ": "aucune bande-annonce fiable trouvée",
+  "BW": "aucune bande-annonce fiable trouvée",
+  "CM": "homonyme probable (Paris à tout prix de Reem Kherici)",
+  "KM": "aucune bande-annonce fiable trouvée",
+  "CG": "aucune bande-annonce fiable trouvée",
+  "ER": "aucune bande-annonce fiable trouvée",
+  "SZ": "homonyme (Umshana Kama Lume)",
+  "GM": "aucune bande-annonce fiable trouvée",
+  "GH": "pas de trailer, seulement film complet ou extraits",
+  "GD": "Blinded Filmin = autre film",
+  "GN": "résultat = autre film (L'Absence, lycée)",
+  "GQ": "aucune bande-annonce fiable trouvée",
+  "GY": "aucune bande-annonce fiable trouvée",
+  "HT": "film complet seulement",
+  "KG": "seulement film complet ou remake 2024",
+  "KI": "aucune bande-annonce fiable trouvée",
+  "LI": "aucune vidéo fiable",
+  "MV": "aucune bande-annonce fiable trouvée",
+  "MC": "aucune bande-annonce fiable trouvée",
+  "NR": "aucune bande-annonce fiable trouvée",
+  "UZ": "aucune bande-annonce fiable trouvée",
+  "RO": "seulement spot publicitaire, film complet, fan made",
+  "GB": "aucune bande-annonce fiable trouvée",
+  "EH": "aucune bande-annonce fiable trouvée",
+  "SM": "Agape 2024 non reliable au film",
+  "VC": "aucune bande-annonce fiable trouvée",
+  "ST": "aucune bande-annonce fiable trouvée",
+  "SC": "aucune bande-annonce fiable trouvée",
+  "SO": "aucune bande-annonce fiable trouvée",
+  "SS": "aucune bande-annonce fiable trouvée",
+  "TJ": "aucune bande-annonce fiable trouvée",
+  "TD": "aucune bande-annonce fiable trouvée",
+  "TM": "aucune bande-annonce fiable trouvée",
+  "TV": "aucune bande-annonce fiable trouvée",
+  "VU": "aucune bande-annonce fiable trouvée",
+  "ZW": "seulement « The Flame », autre film"
+ }
+}

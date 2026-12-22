@@ -1,0 +1,891 @@
+{
+ "_doc": "Résumés français traduits de l'anglais (TMDB ou Wikipédia EN), 22/12/2026. Appliqués par export_site.py seulement si le texte anglais actuel est identique à `en` et qu'il n'existe pas de résumé français. La fiche affiche « Résumé traduit de l'anglais ».",
+ "book:AE": {
+  "en": "Shahenda is the first Emirati novel by the Emirati writer Rashid Abdullah Al Nuaimi.",
+  "fr": "Shahenda est le premier roman émirati, écrit par l’écrivain émirati Rashid Abdullah Al Nuaimi."
+ },
+ "book:AF": {
+  "en": "The mathnawi Hadiqat al-Haqiqa va Shari'at al-Tariqa or Elahi-Nameh is an early Sufi book of poetry written in the Persian language, composed by Sanai Ghaznavi, with an Irfan theme. Sanai started composing it in the year 1130 AD and finished it in the year 1131 AD. The book has ten thousand verses in ten chapters; The subjects of this book, in addition to praising Allah, the Last Prophet of Islam, his family and companions, are about intellect, knowledge, wisdom and love.",
+  "fr": "Le mathnawi Hadiqat al-Haqiqa va Shari’at al-Tariqa, ou Elahi-Nameh, est l’un des premiers recueils de poésie soufie écrits en persan, composé par Sanai Ghaznavi sur le thème de l’irfan. Sanai a commencé à le composer en 1130 et l’a terminé en 1131. Le livre compte dix mille vers répartis en dix chapitres. Outre la louange d’Allah, du dernier prophète de l’islam, de sa famille et de ses compagnons, il traite de l’intellect, de la connaissance, de la sagesse et de l’amour."
+ },
+ "book:AG": {
+  "en": "Unburnable is a 2006 novel written by Antiguan author Marie-Elena John and published by HarperCollins/Amistad. It is John's debut novel. Part historical fiction, murder mystery, and neo-slave narrative, Unburnable is a multi-generational saga that follows the African Diaspora in the United States and the Caribbean, offering a reinterpretation of black history. John was an Africa Development specialist in New York City and Washington, D.C., prior to turning to writing. Since publication of Unburnable, she has worked with the United Nations, currently serving as Senior Racial Justice Lead at UN Women.",
+  "fr": "Unburnable est un roman de 2006 de l’autrice antiguaise Marie-Elena John, publié par HarperCollins/Amistad. C’est son premier roman. Mêlant fiction historique, roman policier et récit néo-esclavagiste, Unburnable est une saga sur plusieurs générations qui suit la diaspora africaine aux États-Unis et dans les Caraïbes et propose une réinterprétation de l’histoire des Noirs. Avant de se consacrer à l’écriture, John était spécialiste du développement en Afrique à New York et à Washington. Depuis la parution d’Unburnable, elle a travaillé avec les Nations unies et occupe aujourd’hui le poste de responsable principale de la justice raciale à ONU Femmes."
+ },
+ "book:AM": {
+  "en": "Wounds of Armenia is an 1841 historical novel by Khachatur Abovian. Written in the Araratian (Yerevan) dialect, Wounds of Armenia is considered Abovian's masterpiece. It is Abovian's debut novel, the first Armenian novel and the first modern Eastern Armenian literary work. Thanks to Wounds of Armenia, Abovian is acknowledged as the founder of the modern Eastern Armenian language.",
+  "fr": "Wounds of Armenia est un roman historique de 1841 de Khachatur Abovian. Écrit dans le dialecte de l’Ararat (Erevan), il est considéré comme le chef-d’œuvre d’Abovian. C’est son premier roman, le premier roman arménien et la première œuvre littéraire moderne en arménien oriental. Grâce à Wounds of Armenia, Abovian est reconnu comme le fondateur de l’arménien oriental moderne."
+ },
+ "book:AO": {
+  "en": "\nLuuanda is a book by the Angolan writer José Luandino Vieira published in 1963 by Edições 70 in Lisbon, Portugal; an English translation by Tamara L. Bender was published by Heinemann in 1980. The book is a collection of three stories, \"Grandma Xíxi and Her Grandson Zeca Santos,\" \"The Tale of the Thief and the Parrot,\" and \"The Tale of the Chicken and the Egg.\"",
+  "fr": "Luuanda est un livre de l’écrivain angolais José Luandino Vieira, publié en 1963 par Edições 70 à Lisbonne, au Portugal. Une traduction anglaise de Tamara L. Bender a paru chez Heinemann en 1980. Le livre réunit trois récits : « Grand-mère Xíxi et son petit-fils Zeca Santos », « Histoire du voleur et du perroquet » et « Histoire de la poule et de l’œuf »."
+ },
+ "book:AZ": {
+  "en": "Iblis is a verse play, tragedy in four acts of an Azerbaijani poet and playwright Huseyn Javid, written in 1918. Ideological credo of Javid is revealed in the play, a mystic flaw is strongly expressed and the poet's thoughts about a problem of human's happiness followed by the imperialistic war are reflected in the poem.",
+  "fr": "Iblis est une pièce en vers, une tragédie en quatre actes du poète et dramaturge azerbaïdjanais Huseyn Javid, écrite en 1918. La pièce révèle le credo idéologique de Javid : une faille mystique y est fortement exprimée, et le poème reflète les réflexions du poète sur le problème du bonheur humain, dans le sillage de la guerre impérialiste."
+ },
+ "book:BB": {
+  "en": "In the Castle of My Skin is the debut novel by Barbadian writer George Lamming, originally published in 1953 by Michael Joseph in England, and subsequently published by McGraw-Hill in the United States. The novel won the Somerset Maugham Award and was championed by prominent writers such as Jean-Paul Sartre and Richard Wright, the latter writing an introduction to the book's U.S. edition.",
+  "fr": "In the Castle of My Skin est le premier roman de l’écrivain barbadien George Lamming, publié à l’origine en 1953 par Michael Joseph en Angleterre, puis par McGraw-Hill aux États-Unis. Le roman a reçu le prix Somerset Maugham et a été défendu par de grands écrivains comme Jean-Paul Sartre et Richard Wright, ce dernier ayant écrit une introduction pour l’édition américaine."
+ },
+ "book:BD": {
+  "en": "Lajja (Shame) is a novel in Bengali by Taslima Nasrin, a writer of Bangladesh. The word lajja/lôjja means \"shame\" in Bengali and many other Indo-Aryan languages. The book was written about the violence, rape, looting and killings of Bengali Hindus that took place in December 1992 after the destruction of Babri Masjid took place in India. The book was first published in 1993 in Bengali and was subsequently banned in Bangladesh. It nonetheless sold 50,000 copies in the six months after its publication, though Taslima fled her native Bangladesh after receiving death threats from Islamic groups.",
+  "fr": "Lajja (« Honte ») est un roman en bengali de Taslima Nasrin, écrivaine du Bangladesh. Le mot lajja/lôjja signifie « honte » en bengali et dans beaucoup d’autres langues indo-aryennes. Le livre porte sur les violences, les viols, les pillages et les meurtres subis par les hindous bengalis en décembre 1992, après la destruction de la mosquée Babri en Inde. Publié pour la première fois en 1993 en bengali, il a ensuite été interdit au Bangladesh. Il s’est pourtant vendu à 50 000 exemplaires dans les six mois suivant sa parution, alors que Taslima a fui son pays natal après avoir reçu des menaces de mort de groupes islamistes."
+ },
+ "book:BI": {
+  "en": "Baho! is a novel by Roland Rugero published in France in 2012, and translated into English by Christopher Schaefer in 2015. It is the first Burundian novel to be translated into English. The story is set in the fictional village of Hariho, following a young mute boy named Nyamuragi. When his attempts to find a bathroom are misunderstood as sexual advances, Nyamuragi finds himself voiceless due both to his disability and the hasty persecution of his wrongful convictions.",
+  "fr": "Baho! est un roman de Roland Rugero publié en France en 2012 et traduit en anglais par Christopher Schaefer en 2015. C’est le premier roman burundais traduit en anglais. L’histoire se déroule dans le village imaginaire de Hariho et suit un jeune garçon muet, Nyamuragi. Quand ses tentatives pour trouver des toilettes sont prises pour des avances sexuelles, Nyamuragi se retrouve sans voix, à la fois à cause de son handicap et de la hâte avec laquelle on le persécute pour des condamnations injustes."
+ },
+ "book:BO": {
+  "en": "Raza de Bronce is a 1919 novel by the Bolivian writer Alcides Arguedas. It is considered one of the most important novels in Bolivian literature, and has been recognized as such by a number of critical studies as well as by the Bolivian government. The novel was published by Prometeo; a French translation appeared in 1919 but as of 2023, no English translation exists.",
+  "fr": "Raza de Bronce est un roman de 1919 de l’écrivain bolivien Alcides Arguedas. Il est considéré comme l’un des romans les plus importants de la littérature bolivienne, ce que reconnaissent plusieurs études critiques ainsi que le gouvernement bolivien. Le roman a été publié par Prometeo ; une traduction française a paru en 1919, mais en 2023 il n’existe aucune traduction anglaise."
+ },
+ "book:BW": {
+  "en": "A Question of Power is a novel by the South African-born Motswana writer Bessie Head, first published in London, England, in 1973. The novel follows Elizabeth as she leaves South Africa to live in Botswana and experiences power relationships. Encyclopædia Britannica describes it as a \"frankly autobiographical account of disorientation and paranoia in which the heroine survives by sheer force of will\".",
+  "fr": "Question de pouvoirs est un roman de l’écrivaine motswana née en Afrique du Sud Bessie Head, publié pour la première fois à Londres, en Angleterre, en 1973. Il suit Elizabeth, qui quitte l’Afrique du Sud pour vivre au Botswana et y fait l’expérience des rapports de pouvoir. L’Encyclopædia Britannica le décrit comme un « récit franchement autobiographique de désorientation et de paranoïa dans lequel l’héroïne survit par la seule force de sa volonté »."
+ },
+ "book:BY": {
+  "en": "King Stakh's Wild Hunt is a novel by author Uladzimir Karatkievich published in 1964. It is based on the Wild Hunt, a motif that occurs in the folklore of various Northern and Eastern European cultures.",
+  "fr": "La Chasse sauvage du roi Stakh est un roman de l’écrivain Ouladzimir Karatkievitch, publié en 1964. Il s’inspire de la Chasse sauvage, un motif présent dans le folklore de diverses cultures d’Europe du Nord et de l’Est."
+ },
+ "book:BZ": {
+  "en": "In Times Like These is the second novel from Belizean-American author Zee Edgell, published in 1991.",
+  "fr": "In Times Like These est le deuxième roman de l’autrice belizo-américaine Zee Edgell, publié en 1991."
+ },
+ "book:CA": {
+  "en": "Anne of Green Gables is a 1908 novel by the Canadian author Lucy Maud Montgomery. Written for all ages, it has been considered a classic children's novel since the mid-20th century. Set in the late 19th century, the novel recounts the adventures of an 11-year-old orphan girl Anne Shirley sent by mistake to two middle-aged siblings, Matthew and Marilla Cuthbert, who had originally intended to adopt a boy to help them on their farm in the fictional town of Avonlea in Prince Edward Island, Canada. The novel recounts how Anne makes her way through life with the Cuthberts, in school, and within the town.",
+  "fr": "Anne… la maison aux pignons verts est un roman de 1908 de l’autrice canadienne Lucy Maud Montgomery. Écrit pour tous les âges, il est considéré comme un classique de la littérature pour enfants depuis le milieu du XXe siècle. Situé à la fin du XIXe siècle, il raconte les aventures d’Anne Shirley, une orpheline de 11 ans envoyée par erreur chez deux célibataires d’âge mûr, frère et sœur, Matthew et Marilla Cuthbert, qui voulaient à l’origine adopter un garçon pour les aider à la ferme, dans la ville imaginaire d’Avonlea, sur l’Île-du-Prince-Édouard, au Canada. Le roman raconte comment Anne fait son chemin dans la vie avec les Cuthbert, à l’école et dans la ville."
+ },
+ "book:CM": {
+  "en": "Houseboy is a novel in the form of a diary written by Ferdinand Oyono, first published in 1956 in French as Une vie de boy and translated into English in 1966 by John Reed for Heinemann's African Writers Series.",
+  "fr": "Une vie de boy est un roman sous forme de journal écrit par Ferdinand Oyono, publié pour la première fois en 1956 en français, puis traduit en anglais en 1966 par John Reed, sous le titre Houseboy, pour la African Writers Series de Heinemann."
+ },
+ "book:CN": {
+  "en": "Ordinary World is a novel by Chinese author Lu Yao. It consists of three volumes with a total of 1.1 million Chinese characters. In 1991, it was awarded the Third Mao Dun Literature Prize.",
+  "fr": "Le Monde ordinaire est un roman de l’écrivain chinois Lu Yao. Il compte trois volumes, pour un total de 1,1 million de caractères chinois. Il a reçu en 1991 le troisième prix de littérature Mao Dun."
+ },
+ "book:CR": {
+  "en": "Cocorí is Costa Rican author Joaquín Gutiérrez's most popular children's book, perhaps only topped by La Hoja de Aire. Published in 1947, the short novel ranks among the most outstanding children's stories in Costa Rica, though it is no longer mandatory but suggested reading in primary schools. It has been translated into ten languages, and adapted for the theater several times in Germany, Czech Republic, Mexico and seven other countries.",
+  "fr": "Cocorí est le livre pour enfants le plus populaire de l’auteur costaricien Joaquín Gutiérrez, peut-être seulement dépassé par La Hoja de Aire. Publié en 1947, ce court roman compte parmi les meilleures histoires pour enfants du Costa Rica, même s’il n’est plus obligatoire à l’école primaire, seulement conseillé. Il a été traduit en dix langues et adapté plusieurs fois pour le théâtre en Allemagne, en République tchèque, au Mexique et dans sept autres pays."
+ },
+ "book:CV": {
+  "en": "Chiquinho is a Capeverdean novel written by Baltasar Lopes da Silva in 1936 and published in 1947. The story is named after the nickname of the island of São Nicolau in which the characters originated. It is probably the most well known literary work from Cape Verde, and marked the beginning of the typical literature in Cape Verde along with local themes in Creole culture. Along with Claridade, Baltasar Lopes participated with Manuel Lopes and Jorge Barbosa with founded members of the review and the name was the movement in the main activists of the same.",
+  "fr": "Chiquinho est un roman capverdien écrit par Baltasar Lopes da Silva en 1936 et publié en 1947. Il porte le surnom de l’île de São Nicolau, d’où les personnages sont originaires. C’est probablement l’œuvre littéraire la plus connue du Cap-Vert, et elle a marqué le début de la littérature typique du Cap-Vert, avec des thèmes locaux issus de la culture créole. Avec la revue Claridade, Baltasar Lopes a participé, aux côtés de Manuel Lopes et de Jorge Barbosa, membres fondateurs de la revue, dont le nom a aussi désigné le mouvement de ses principaux militants."
+ },
+ "book:CZ": {
+  "en": "Saturnin is a 1942 humorous novel by Zdeněk Jirotka, with characters such as the dangerous servant Saturnin, the annoying Aunt Kateřina and her son Milouš, Uncle František, Doctor Vlach, and the narrator's grandfather.",
+  "fr": "Saturnin est un roman humoristique de 1942 de Zdeněk Jirotka, avec des personnages comme le dangereux serviteur Saturnin, l’agaçante tante Kateřina et son fils Milouš, l’oncle František, le docteur Vlach et le grand-père du narrateur."
+ },
+ "book:DM": {
+  "en": "Good Morning, Midnight is a 1939 modernist novel by the author Jean Rhys. Often considered a continuation of Rhys's three other early novels, Quartet (1928), After Leaving Mr. Mackenzie (1931) and Voyage in the Dark (1934), it is experimental in design and deals with a woman's feelings of vulnerability, depression, loneliness and desperation during the years between the two World Wars.",
+  "fr": "Bonjour minuit est un roman moderniste de 1939 de l’autrice Jean Rhys. Souvent considéré comme le prolongement des trois autres premiers romans de Rhys, Quartet (1928), After Leaving Mr. Mackenzie (1931) et Voyage in the Dark (1934), il est expérimental dans sa construction et traite du sentiment de vulnérabilité, de la dépression, de la solitude et du désespoir d’une femme pendant l’entre-deux-guerres."
+ },
+ "book:EE": {
+  "en": "Truth and Justice I-V, written in 1926–1933, is a pentalogy by A. H. Tammsaare, considered to be one of the major works of Estonian literature and \"The Estonian Novel\".",
+  "fr": "Vérité et Justice I-V, écrit de 1926 à 1933, est une pentalogie d’A. H. Tammsaare, considérée comme l’une des grandes œuvres de la littérature estonienne et comme « le roman estonien »."
+ },
+ "book:ES": {
+  "en": "Cathedral of the Sea is a 2006 historical novel by Spanish author Ildefonso Falcones. The action takes place in 14th century Barcelona at the height of the city's trade and military power in the Mediterranean, during the construction of Santa Maria del Mar serving as background to the story.",
+  "fr": "La Cathédrale de la mer est un roman historique de 2006 de l’auteur espagnol Ildefonso Falcones. L’action se déroule à Barcelone au XIVe siècle, à l’apogée de sa puissance commerciale et militaire en Méditerranée. La construction de Santa Maria del Mar sert de toile de fond à l’histoire."
+ },
+ "book:FI": {
+  "en": "Seitsemän veljestä is the first and only novel by Aleksis Kivi, the national author of Finland. It is widely regarded as the first significant novel written in Finnish and by a Finnish-speaking author, and is considered a real pioneer of Finnish realistic folklore. Some people still regard it as the greatest Finnish novel ever written, and in time it has even gained the status of a \"national novel of Finland\". The deep significance of the work for Finnish culture has even been quoted internationally, and in a BBC article by Lizzie Enfield, for example, which describes Kivi's Seitsemän veljestä as \"the book that shaped a Nordic identity.\"",
+  "fr": "Les Sept Frères (Seitsemän veljestä) est le premier et unique roman d’Aleksis Kivi, l’auteur national de la Finlande. Il est largement considéré comme le premier roman important écrit en finnois et par un auteur finnophone, et comme un véritable pionnier du folklore réaliste finlandais. Certains le tiennent encore pour le plus grand roman finlandais jamais écrit, et il a fini par acquérir le statut de « roman national de la Finlande ». L’importance profonde de l’œuvre pour la culture finlandaise a même été citée à l’étranger, par exemple dans un article de la BBC signé Lizzie Enfield, qui décrit Seitsemän veljestä de Kivi comme « le livre qui a façonné une identité nordique »."
+ },
+ "book:GM": {
+  "en": "Chaff on the Wind (1986) is the first novel by Gambian author Ebou Dibba. Set in the Gambia, it was published by Macmillan Education. Some of the characters reappear in his second novel, Fafa.",
+  "fr": "Chaff on the Wind (1986) est le premier roman de l’auteur gambien Ebou Dibba. Situé en Gambie, il a été publié par Macmillan Education. Certains personnages reviennent dans son deuxième roman, Fafa."
+ },
+ "book:GQ": {
+  "en": "La Bastarda is a 2016 Spanish-language novel by Trifonia Melibea Obono. The book is banned in Equatorial Guinea. The book tells the story of Okomo, an orphan who was born a bastard whose mother died during childbirth, and lives in a traditional village in Equatorial Guinea that is about a day's walk from Gabon. She is forced to confront her culture's attitudes about gender roles, requirements for women to have sex for the purpose of reproduction at the direction of men, and sexuality. After being outed, she eventually retreats to the sanctuary of the freedom of the forest.",
+  "fr": "La bastarda est un roman de 2016 en espagnol de Trifonia Melibea Obono. Le livre est interdit en Guinée équatoriale. Il raconte l’histoire d’Okomo, une orpheline née bâtarde, dont la mère est morte en couches, et qui vit dans un village traditionnel de Guinée équatoriale à environ une journée de marche du Gabon. Elle est forcée d’affronter les attitudes de sa culture sur les rôles de genre, l’obligation faite aux femmes d’avoir des rapports sexuels à des fins de reproduction sous la direction des hommes, et la sexualité. Une fois dévoilée au grand jour, elle finit par se réfugier dans la liberté de la forêt."
+ },
+ "book:GT": {
+  "en": "El Señor Presidente is a 1946 novel written in Spanish by Nobel Prize-winning Guatemalan writer and diplomat Miguel Ángel Asturias. A landmark text in Latin American literature, El Señor Presidente explores the nature of political dictatorship and its effects on society. Asturias makes early use of a literary technique now known as magic realism. One of the most notable works of the dictator novel genre, El Señor Presidente developed from an earlier Asturias short story, written to protest social injustice in the aftermath of a devastating earthquake in the author's home town.",
+  "fr": "Monsieur le Président (El Señor Presidente) est un roman de 1946 écrit en espagnol par l’écrivain et diplomate guatémaltèque Miguel Ángel Asturias, prix Nobel. Texte majeur de la littérature latino-américaine, il explore la nature de la dictature politique et ses effets sur la société. Asturias y emploie très tôt une technique littéraire aujourd’hui connue sous le nom de réalisme magique. Parmi les œuvres les plus notables du genre du roman de dictateur, il est issu d’une nouvelle antérieure d’Asturias, écrite pour protester contre l’injustice sociale au lendemain d’un tremblement de terre dévastateur dans la ville natale de l’auteur."
+ },
+ "book:GY": {
+  "en": "The Murderer is a 1978 novel by Guyanese writer Roy A. K. Heath. The author's second novel, it was first published in London by Allison and Busby, with Margaret Busby as editor, and was the winner of the Guardian Fiction Prize.",
+  "fr": "The Murderer est un roman de 1978 de l’écrivain guyanien Roy A. K. Heath. Deuxième roman de l’auteur, il a d’abord été publié à Londres par Allison and Busby, avec Margaret Busby comme éditrice, et a remporté le Guardian Fiction Prize."
+ },
+ "book:HK": {
+  "en": "The Legend of the Condor Heroes (射鵰英雄傳) is a wuxia novel by Chinese writer Jin Yong. It is the first part of the Condor Trilogy and is followed by The Return of the Condor Heroes and The Heaven Sword and Dragon Saber. It was first serialized between 1 January 1957 and 19 May 1959 in the newspaper Hong Kong Commercial Daily. Jin Yong revised the novel twice, first in the 1970s and later in the 2000s.",
+  "fr": "La Légende du héros chasseur d’aigles (射鵰英雄傳) est un roman wuxia de l’écrivain chinois Jin Yong. C’est le premier volet de la trilogie du Condor, suivi de The Return of the Condor Heroes et de The Heaven Sword and Dragon Saber. Il a d’abord paru en feuilleton du 1er janvier 1957 au 19 mai 1959 dans le quotidien Hong Kong Commercial Daily. Jin Yong a révisé le roman à deux reprises, d’abord dans les années 1970, puis dans les années 2000."
+ },
+ "book:HN": {
+  "en": "El dinosaurio is a flash fiction written by the Honduras-born Guatemalan writer Augusto Monterroso, published as a part of the book Obras completas , in 1959. It is considered one of the shortest stories in Spanish, and its whole text is the following:Cuando despertó, el dinosaurio todavía estaba allí.",
+  "fr": "Le Dinosaure (El dinosaurio) est un texte de micro-fiction de l’écrivain guatémaltèque né au Honduras Augusto Monterroso, publié en 1959 dans le recueil Obras completas. Il est considéré comme l’une des histoires les plus courtes en espagnol, et son texte complet est le suivant : « Cuando despertó, el dinosaurio todavía estaba allí. »"
+ },
+ "book:HU": {
+  "en": "\nEclipse of the Crescent Moon is a historical novel by the Hungarian writer Géza Gárdonyi. It was first published in 1899 and is one of the most popular and widely recognized novels in Hungary.",
+  "fr": "Les Étoiles d’Eger (titre anglais : Eclipse of the Crescent Moon) est un roman historique de l’écrivain hongrois Géza Gárdonyi. Publié pour la première fois en 1899, c’est l’un des romans les plus populaires et les plus connus en Hongrie."
+ },
+ "book:IQ": {
+  "en": "Frankenstein in Baghdad is a 2013 novel by Iraqi writer Ahmed Saadawi. The novel was translated into English by Jonathan Wright. The novel is a wartime spin on Mary Shelley's 1818 novel Frankenstein; or, The Modern Prometheus. The novel has won several awards – it won the IPAF award for 2014, making Saadawi the first Iraqi writer to win the prize, and the 2017 Grand Prix de l'Imaginaire.",
+  "fr": "Frankenstein à Bagdad est un roman de 2013 de l’écrivain irakien Ahmed Saadawi, traduit en anglais par Jonathan Wright. C’est une version en temps de guerre du Frankenstein ou le Prométhée moderne de Mary Shelley (1818). Le roman a remporté plusieurs prix : l’IPAF en 2014, ce qui fait de Saadawi le premier écrivain irakien à recevoir ce prix, et le Grand prix de l’Imaginaire en 2017."
+ },
+ "book:JO": {
+  "en": "Cities of Salt is a petrofiction novel by Abdul Rahman Munif. It was first published in Lebanon in 1984 and was immediately recognized as a major work of Arab literature. It was translated into English by Peter Theroux. The novel, and the quintet of which it is the first volume, describes the far-reaching effects of the discovery of huge reserves of oil under a once-idyllic oasis somewhere on the Arabian peninsula.",
+  "fr": "Villes de sel est un roman de « pétro-fiction » d’Abdul Rahman Munif, publié pour la première fois au Liban en 1984 et immédiatement reconnu comme une œuvre majeure de la littérature arabe. Il a été traduit en anglais par Peter Theroux. Le roman, premier volume d’un quintette, décrit les effets considérables de la découverte d’énormes réserves de pétrole sous une oasis autrefois idyllique, quelque part dans la péninsule arabique."
+ },
+ "book:KG": {
+  "en": "Jamila is the first major novel by Chinghiz Aitmatov, published originally in Russian in 1958. The novelette brought international fame to Aitmatov, when it came to the attention of Louis Aragon, who translated it into French and in a preface lauded it as the \"world's most beautiful love story\".",
+  "fr": "Djamilia est le premier grand roman de Tchinguiz Aïtmatov, publié à l’origine en russe en 1958. Cette nouvelle longue a valu à Aïtmatov une renommée internationale lorsqu’elle est parvenue à l’attention de Louis Aragon, qui l’a traduite en français et l’a saluée dans une préface comme « la plus belle histoire d’amour du monde »."
+ },
+ "book:KR": {
+  "en": "Human Acts is a South Korean novel written by Han Kang. The novel draws upon the suppression of the Gwangju Uprising in May 1980 by the recently installed government of coup d'état leader Chun Doo-hwan. In the novel, the death of a young boy, Dong-ho, and its defining role in the lives of his friends and family members, allows for a multidimensional analysis of the long-term impact of the crisis on the residents of Gwangju. Human Acts won Korea's Manhae Prize for Literature and Italy's Premio Malaparte.",
+  "fr": "Celui qui revient est un roman sud-coréen de Han Kang. Il s’appuie sur la répression du soulèvement de Gwangju, en mai 1980, par le gouvernement récemment installé de Chun Doo-hwan, auteur d’un coup d’État. Dans le roman, la mort d’un jeune garçon, Dong-ho, et le rôle déterminant qu’elle joue dans la vie de ses amis et des membres de sa famille permettent une analyse à plusieurs dimensions des effets à long terme de la crise sur les habitants de Gwangju. Le roman a reçu le prix de littérature Manhae en Corée et le Premio Malaparte en Italie."
+ },
+ "book:KW": {
+  "en": "The Bamboo Stalk is a 2012 novel by Kuwaiti writer Saud Alsanousi, for which he won the State Prize for Literature in Kuwait in 2012, and the International Prize for Arabic Fiction in 2013, making Alsanousi the youngest Arab writer and first Kuwaiti author to receive this prestigious award.",
+  "fr": "The Bamboo Stalk est un roman de 2012 de l’écrivain koweïtien Saud Alsanousi. Il lui a valu le Prix d’État de littérature du Koweït en 2012 et le Prix international de la fiction arabe en 2013, ce qui fait d’Alsanousi le plus jeune écrivain arabe et le premier auteur koweïtien à recevoir cette prestigieuse récompense."
+ },
+ "book:LA": {
+  "en": "Sang Sinxay is a Lao epic poem written by Pang Kham. It tells the story of the hero Sinxay (ສິນໄຊ) who goes on a quest to rescue his aunt Soumountha (ສູມຸນທາ) who was abducted by the demon Nyak Koumphan (ຍັກກູມພັນ). The poem is believed to have been written sometime between the mid-16th and the end of the 17th century in the Lao kingdom of Lan Xang. Sang Sinxay is considered one of the three masterpieces of Lao literature. The poem is popular in Laos and in the Isan region of Thailand, where its scenes are also depicted on numerous temples.",
+  "fr": "Sang Sinxay est un poème épique lao écrit par Pang Kham. Il raconte l’histoire du héros Sinxay (ສິນໄຊ), qui part sauver sa tante Soumountha (ສູມຸນທາ), enlevée par le démon Nyak Koumphan (ຍັກກູມພັນ). On pense que le poème a été écrit entre le milieu du XVIe siècle et la fin du XVIIe siècle dans le royaume lao du Lan Xang. Sang Sinxay est considéré comme l’un des trois chefs-d’œuvre de la littérature lao. Le poème est populaire au Laos et dans la région d’Isan, en Thaïlande, où ses scènes sont aussi représentées sur de nombreux temples."
+ },
+ "book:LB": {
+  "en": "The Prophet is a book of 26 prose poetry fables written in English by the Lebanese-American poet and writer Kahlil Gibran. It was originally published in 1923 by Alfred A. Knopf. It is Gibran's best-known work. The Kahlil Gibran Collective says that The Prophet has been translated into over 100 languages, and is one of the best selling books of all time. By the 2010s, it had surpassed 10 million copies sold in its American edition alone. It has never been out of print.",
+  "fr": "Le Prophète est un livre de 26 fables en prose poétique, écrit en anglais par le poète et écrivain libano-américain Kahlil Gibran. Il a été publié à l’origine en 1923 par Alfred A. Knopf. C’est l’œuvre la plus connue de Gibran. Selon le Kahlil Gibran Collective, Le Prophète a été traduit dans plus de 100 langues et compte parmi les livres les plus vendus de tous les temps. Dans les années 2010, il avait dépassé les 10 millions d’exemplaires vendus dans sa seule édition américaine. Il n’a jamais été épuisé."
+ },
+ "book:LK": {
+  "en": "The Seven Moons of Maali Almeida is a 2022 novel by Sri Lankan author Shehan Karunatilaka and winner of the 2022 Booker Prize. The Seven Moons of Maali Almeida was published on 4 August 2022 by the small independent London publisher Sort of Books (ISBN 978-1908745903). An earlier version of the novel was originally published in the Indian subcontinent as Chats with the Dead in 2020.",
+  "fr": "Les Sept Lunes de Maali Almeida est un roman de 2022 de l’auteur sri-lankais Shehan Karunatilaka, lauréat du Booker Prize 2022. Il a été publié le 4 août 2022 par la petite maison d’édition indépendante londonienne Sort of Books (ISBN 978-1908745903). Une version antérieure du roman avait d’abord paru dans le sous-continent indien sous le titre Chats with the Dead en 2020."
+ },
+ "book:LR": {
+  "en": "Murder in the Cassava Patch is a 1968 novella by Liberian novelist Bai T. Moore. It is required reading for every Liberian high school student, and is widely regarded as a Liberian literary classic in what is a developing literary tradition. It is based on a historic murder.",
+  "fr": "Meurtre dans le champ de manioc est une nouvelle de 1968 du romancier libérien Bai T. Moore. Elle figure au programme obligatoire de tous les lycéens libériens et est largement considérée comme un classique de la littérature libérienne, dans une tradition littéraire en développement. Elle s’inspire d’un meurtre réel."
+ },
+ "book:LY": {
+  "en": "Chewing Gum is the debut novel of Libyan writer Mansour Bushnaf, first published in Arabic 2008 in Cairo. It was banned by the Gaddafi regime in Libya. It was first published in English in 2014 by DARF Publishers with a translation by Mona Zaki.",
+  "fr": "Chewing-gum est le premier roman de l’écrivain libyen Mansour Bushnaf, publié d’abord en arabe en 2008 au Caire. Il a été interdit par le régime de Kadhafi en Libye. Il a paru pour la première fois en anglais en 2014 chez DARF Publishers, dans une traduction de Mona Zaki."
+ },
+ "book:ME": {
+  "en": "“The Ray of the Microcosm” is a romantic, cosmic-religious poem, written in 1845 by Prince-Bishop and poet Petar II Petrović-Njegoš. It is written in the decasyllabic meter of Serb epic poetry. Njegoš’s religious poetic thought achieved its highest artistic shape in this work.",
+  "fr": "« The Ray of the Microcosm » est un poème romantique, cosmique et religieux, écrit en 1845 par le prince-évêque et poète Petar II Petrović-Njegoš. Il est composé en décasyllabes, le mètre de la poésie épique serbe. La pensée poétique religieuse de Njegoš y atteint sa forme artistique la plus haute."
+ },
+ "book:MK": {
+  "en": "Freud's Sister is a Macedonian novel written about the life of Sigmund Freud’s sister, Adolfina. Written by Goce Smilevski, it was originally published in Macedonia in 2011 and won the EU Prize for Literature in 2010 before it was published. It was subsequently translated by Christiana Kramer into English and published in the United States of America in 2012. This novel follows the life story of Adolfina from childhood until her death in a concentration camp in 1938 at Terezin.",
+  "fr": "La Liste de Freud (titre anglais : Freud’s Sister) est un roman macédonien consacré à la vie d’Adolfina, la sœur de Sigmund Freud. Écrit par Goce Smilevski, il a d’abord été publié en Macédoine en 2011 et a remporté le Prix de littérature de l’Union européenne en 2010, avant même sa publication. Il a ensuite été traduit en anglais par Christiana Kramer et publié aux États-Unis en 2012. Le roman suit la vie d’Adolfina de l’enfance jusqu’à sa mort dans un camp de concentration en 1938 à Terezin."
+ },
+ "book:ML": {
+  "en": "The Strange Destiny of Wangrin, or The Fortunes of Wangrin, originally published as L'Étrange Destin de Wangrin, is a non-fiction novel written by Malian novelist and scholar Amadou Hampâté Bâ published in 1973.",
+  "fr": "L’Étrange Destin de Wangrin (en anglais The Strange Destiny of Wangrin ou The Fortunes of Wangrin) est un roman de non-fiction écrit par le romancier et érudit malien Amadou Hampâté Bâ, publié en 1973."
+ },
+ "book:MN": {
+  "en": "\nThe Rejected Girl is a novel by Mongolian author Tsendiin Damdinsüren written in 1929. One of the more notable early Mongolian novels, it was made into a film in the 1960s.",
+  "fr": "Gologdson huuhen (en anglais The Rejected Girl) est un roman de l’auteur mongol Tsendiin Damdinsüren, écrit en 1929. L’un des romans mongols anciens les plus notables, il a été adapté au cinéma dans les années 1960."
+ },
+ "book:MX": {
+  "en": "The Underdogs is a novel by Mexican author Mariano Azuela which tells the story of a group of commoners who are dragged into the Mexican Revolution and the changes in their psyche due to living through the conflict. It is heavily influenced by the author's experiences during the revolution, where he participated as a medical officer for Pancho Villa's Northern Division. The novel was the first of its kind to be translated into English, as part of a project sponsored by the Mexican Government and the Mexican Renaissance intellectual movement to promote Mexico as a literature-creating country. It had been previously well received by American critics like Earl K. James from the New York Times in 1928 so the translation project went on and was released in 1929 by Brentano's Books, at the time, the largest bookstore chain in the US. It has been considered \"The Novel of the Mexican Revolution\" since 1924, when journalist Francisco Monterde wrote about it for the Excélsior as an example of virile and modern post-revolutionary literature.",
+  "fr": "Ceux d’en bas est un roman de l’auteur mexicain Mariano Azuela qui raconte l’histoire d’un groupe de gens du peuple entraînés dans la Révolution mexicaine, et les changements de leur psychisme au contact du conflit. Il est fortement influencé par l’expérience de l’auteur pendant la révolution, où il a servi comme médecin militaire dans la Division du Nord de Pancho Villa. Le roman a été le premier de son genre à être traduit en anglais, dans le cadre d’un projet soutenu par le gouvernement mexicain et par le mouvement intellectuel de la Renaissance mexicaine pour présenter le Mexique comme un pays producteur de littérature. Il avait été bien accueilli auparavant par des critiques américains comme Earl K. James du New York Times en 1928, de sorte que le projet de traduction s’est poursuivi et a abouti en 1929 chez Brentano’s Books, alors la plus grande chaîne de librairies des États-Unis. Il est considéré comme « le roman de la Révolution mexicaine » depuis 1924, quand le journaliste Francisco Monterde en a parlé dans l’Excélsior comme d’un exemple de littérature post-révolutionnaire virile et moderne."
+ },
+ "book:MY": {
+  "en": "Hikayat Abdullah is a major literary work by Abdullah bin Abdul Kadir, a Malacca-born Munshi of Singapore, composed in the hikayat genre. It was completed in 1843 and first published in 1849, making it one of the first Malay literary texts to be published commercially. Abdullah's authorship was prominently displayed in this text and the contents were conveyed in simple, contemporary Malay. Unlike typical classical Malay literary works that contain mythical and legendary stories, Abdullah's work dealt with social realism. The book was published in Latin script in 1915 by William Shellabear.",
+  "fr": "Hikayat Abdullah est une œuvre littéraire majeure d’Abdullah bin Abdul Kadir, munshi de Singapour né à Malacca, composée dans le genre hikayat. Achevée en 1843 et publiée pour la première fois en 1849, elle est l’un des premiers textes littéraires malais publiés commercialement. La paternité d’Abdullah était mise en avant dans ce texte, et le contenu était exprimé dans un malais simple et contemporain. Contrairement aux œuvres littéraires malaises classiques, qui contiennent des récits mythiques et légendaires, celle d’Abdullah relevait du réalisme social. Le livre a été publié en caractères latins en 1915 par William Shellabear."
+ },
+ "book:NI": {
+  "en": "Azul is a collection of short stories and poetry by Nicaraguan poet Rubén Darío. It was published in 1888 as Darío's first major work and a major work of the Modernismo literary movement. He is commonly considered the initiator of literary modernism, a thesis that has been supported by personalities such as Octavio Paz, Ángel Rama or Darío himself. However, the works Ismaelillo (1882) by Martí and Cuentos Fragiles (1883) by Gutiérrez Nájera are viewed as precursors of this movement.",
+  "fr": "Azul est un recueil de nouvelles et de poèmes du poète nicaraguayen Rubén Darío. Publié en 1888, c’est la première œuvre majeure de Darío et une œuvre majeure du mouvement littéraire du Modernismo. On le considère couramment comme l’initiateur du modernisme littéraire, une thèse soutenue par des personnalités comme Octavio Paz, Ángel Rama ou Darío lui-même. Toutefois, Ismaelillo (1882) de Martí et Cuentos Fragiles (1883) de Gutiérrez Nájera sont vus comme des précurseurs de ce mouvement."
+ },
+ "book:NL": {
+  "en": "The Discovery of Heaven is a 1992 novel by Dutch writer Harry Mulisch. It is considered Mulisch's masterpiece and was voted best book in the Dutch language in a 2007 poll among the readers of NRC Handelsblad.",
+  "fr": "La Découverte du ciel est un roman de 1992 de l’écrivain néerlandais Harry Mulisch. Il est considéré comme le chef-d’œuvre de Mulisch et a été élu meilleur livre en néerlandais lors d’un sondage de 2007 auprès des lecteurs du NRC Handelsblad."
+ },
+ "book:NP": {
+  "en": "Bhanubhakta Ramayana, commonly known as Ramayan, is the Nepali translation of Valmiki Ramayana by Adikavi Bhanubhakta Acharya. It was posthumously published in its complete form in 1887. It is widely considered to be the first Nepali epic. The prose style of the epic has been termed Bhanubhaktiya Laya since it was completely original in Nepali literature, being the first work. Due to this distinction, the author, poet Bhanubhakta Acharya is known as Adikavi in Nepal.",
+  "fr": "Bhanubhakta Ramayana, couramment appelé Ramayan, est la traduction népalaise du Ramayana de Valmiki par Adikavi Bhanubhakta Acharya. Il a été publié à titre posthume sous sa forme complète en 1887. Il est largement considéré comme la première épopée népalaise. Le style en prose de l’épopée a été appelé Bhanubhaktiya Laya, car il était entièrement original dans la littérature népalaise, dont il est la première œuvre. Pour cette raison, l’auteur, le poète Bhanubhakta Acharya, est connu au Népal sous le nom d’Adikavi."
+ },
+ "book:NZ": {
+  "en": "The Tattooist of Auschwitz is a 2018 Holocaust novel by New Zealand novelist Heather Morris. The book tells the story of how Slovak Jew Lale Sokolov, who was imprisoned at Auschwitz in 1942, fell in love with a girl he was tattooing at the concentration camp. The story is based on the real lives of Sokolov and his wife, Gita Furman. There has been mixed criticism of the book, with some complimenting the novel's compelling story based on real-life events, while claims of factual inaccuracies that may lead to miseducation around historical events have been made by the Auschwitz Memorial Research Center.",
+  "fr": "Le tatoueur d’Auschwitz est un roman de 2018 sur la Shoah de la romancière néo-zélandaise Heather Morris. Le livre raconte comment Lale Sokolov, un juif slovaque emprisonné à Auschwitz en 1942, est tombé amoureux d’une jeune fille qu’il tatouait dans le camp de concentration. L’histoire s’appuie sur la vie réelle de Sokolov et de sa femme, Gita Furman. Le livre a reçu un accueil critique mitigé : certains louent une histoire captivante fondée sur des faits réels, tandis que le Centre de recherche du Mémorial d’Auschwitz a dénoncé des inexactitudes factuelles susceptibles de mal informer sur des événements historiques."
+ },
+ "book:OM": {
+  "en": "Celestial Bodies is a 2010 novel by Omani author Jokha Alharthi. The novel follows the lives of three sisters and their unhappy marriages in al-Awafi, Oman.",
+  "fr": "Les Corps célestes est un roman de 2010 de l’autrice omanaise Jokha Alharthi. Il suit la vie de trois sœurs et leurs mariages malheureux à al-Awafi, à Oman."
+ },
+ "book:PA": {
+  "en": "De mangos y abarricoques is a play by Panamanian writer Javier Stanziola. The play won the Ricardo Miró National Literature Contest in 1996. The plot follows a young man named Fabricio, who leaves Panama for Miami in order to live his life as a gay man without the fear of his family finding out. However, he is later forced to confront his mother and brother when they come to visit him.",
+  "fr": "De mangos y albaricoques est une pièce de théâtre de l’auteur panaméen Javier Stanziola. Elle a remporté le Concours national de littérature Ricardo Miró en 1996. L’intrigue suit un jeune homme, Fabricio, qui quitte le Panama pour Miami afin de vivre sa vie d’homme gay sans craindre que sa famille l’apprenne. Il est pourtant forcé plus tard d’affronter sa mère et son frère quand ils viennent lui rendre visite."
+ },
+ "book:PK": {
+  "en": "Pir-e-Kamil or Peer-e-Kamil is a novel written by Pakistani writer Umera Ahmad. It was first published in Urdu in 2004 and in English in 2011. The book deals with the turning points in intervening lives of two people: a runaway girl named Imama Hashim; and a boy named Salar Sikander with an IQ of more than 150. The story spans a time period of around ten years. It is Ahmad's most popular work. It is followed by a sequel, Aab-e-Hayat.",
+  "fr": "Pir-e-Kamil ou Peer-e-Kamil est un roman de l’écrivaine pakistanaise Umera Ahmad. Il a d’abord été publié en ourdou en 2004, puis en anglais en 2011. Le livre traite des tournants dans les vies entremêlées de deux personnes : une fugueuse, Imama Hashim, et un garçon au QI supérieur à 150, Salar Sikander. L’histoire couvre environ dix ans. C’est l’œuvre la plus populaire d’Ahmad. Elle a une suite, Aab-e-Hayat."
+ },
+ "book:PL": {
+  "en": "The Doll is a realist novel by the Polish writer Bolesław Prus, first published in periodical form between 1887 and 1889, and released as a book in 1890. The story centers on Stanisław Wokulski, a successful merchant whose unrequited love for the aristocratic Izabela Łęcka exposes the social inequalities, class divisions, and contradictions of 19th-century Warsaw. The novel's title has a dual referent as it derives from a minor episode involving a stolen toy, while also serving as a metaphorical reference to the novel's principal female character.",
+  "fr": "La Poupée est un roman réaliste de l’écrivain polonais Bolesław Prus, publié d’abord en feuilleton entre 1887 et 1889, puis en livre en 1890. L’histoire est centrée sur Stanisław Wokulski, un marchand prospère dont l’amour non partagé pour l’aristocrate Izabela Łęcka met au jour les inégalités sociales, les divisions de classe et les contradictions de la Varsovie du XIXe siècle. Le titre du roman a un double référent : il vient d’un épisode mineur impliquant un jouet volé, tout en servant de référence métaphorique au principal personnage féminin du roman."
+ },
+ "book:PS": {
+  "en": "\nMen in the Sun is a novel by Palestinian author Ghassan Kanafani (1936–72), originally published in 1962. Men in the Sun follows three Palestinian refugees seeking to travel from the refugee camps in Iraq, where they cannot find work, to Kuwait where they hope to find work as laborers in the oil boom.",
+  "fr": "Des hommes dans le soleil est un roman de l’écrivain palestinien Ghassan Kanafani (1936-1972), publié à l’origine en 1962. Il suit trois réfugiés palestiniens qui cherchent à se rendre des camps de réfugiés d’Irak, où ils ne trouvent pas de travail, au Koweït, où ils espèrent travailler comme ouvriers dans le boom pétrolier."
+ },
+ "book:SA": {
+  "en": "Girls of Riyadh, or Banat al-Riyadh, is a novel by Rajaa Alsanea. The book, written in the form of e-mails, recounts the personal lives of four young Saudi girls, Lamees, Michelle, Gamrah, and Sadeem.",
+  "fr": "Les Filles de Riyad (Banat al-Riyadh) est un roman de Rajaa Alsanea. Écrit sous forme de courriels, il raconte la vie privée de quatre jeunes Saoudiennes, Lamees, Michelle, Gamrah et Sadeem."
+ },
+ "book:SG": {
+  "en": "Crazy Rich Asians is a 2013 satirical romantic comedy novel by Kevin Kwan. Kwan stated that his intention in writing the novel was to \"introduce a contemporary Asia to a North American audience\". He claimed the novel was loosely based on his own childhood in Singapore. The novel became a bestseller and was followed by two sequels, China Rich Girlfriend in 2015 and Rich People Problems in 2017. A film adaptation of the novel was released on August 15, 2018.",
+  "fr": "Crazy Rich à Singapour (en anglais Crazy Rich Asians) est un roman de comédie romantique satirique de 2013 de Kevin Kwan. Kwan a déclaré avoir voulu, en l’écrivant, « présenter une Asie contemporaine à un public nord-américain ». Il affirme que le roman s’inspire librement de sa propre enfance à Singapour. Le roman est devenu un best-seller et a été suivi de deux suites, China Rich Girlfriend en 2015 et Rich People Problems en 2017. Une adaptation cinématographique est sortie le 15 août 2018."
+ },
+ "book:SI": {
+  "en": "\"Zdravljica\" is a carmen figuratum poem by the 19th-century Romantic Slovene poet France Prešeren, inspired by the ideals of Liberté, égalité, fraternité. It was written in 1844 and published with some changes in 1848. Four years after it was written, Slovenes living within Habsburg Empire interpreted the poem in spirit of the 1848 March Revolution as political promotion of the idea of a united Slovenia. In it, the poet also declares his belief in a free-thinking Slovene and Slavic political awareness. In 1989, it was adopted as the regional anthem of Slovenia, becoming the national anthem upon independence in 1991. Zdravljica was awarded the European Heritage Label in 2020.",
+  "fr": "« Zdravljica » est un poème de type carmen figuratum du poète romantique slovène du XIXe siècle France Prešeren, inspiré par les idéaux de Liberté, égalité, fraternité. Il a été écrit en 1844 et publié avec quelques modifications en 1848. Quatre ans après son écriture, les Slovènes vivant dans l’Empire des Habsbourg l’ont interprété, dans l’esprit de la révolution de Mars 1848, comme la promotion politique de l’idée d’une Slovénie unie. Le poète y déclare aussi sa foi en une conscience politique slovène et slave de libre pensée. En 1989, il a été adopté comme hymne régional de la Slovénie, puis est devenu l’hymne national à l’indépendance en 1991. Zdravljica a reçu le label du patrimoine européen en 2020."
+ },
+ "book:SK": {
+  "en": "Marína is the name of a Slovak romantic poem by Andrej Sládkovič written in the Winter of 1844 and published two years later in 1845 in Pest. Alongside his lyrico-epical work, Detvan, it is considered the pinnacle of his poetic career. It has been translated into German, Polish, Hungarian and French. The work has components of both love and reflexive poetry. Still, balladic themes are also present, which surge from his sorrowful love for Mária Geržová. In the year 1845, on one of the meetings of the Tatrín association, this piece was considered too ''un-Slavic''. Now it is considered to be one of the central works of Slovak Romanticism.",
+  "fr": "Marína est le titre d’un poème romantique slovaque d’Andrej Sládkovič, écrit à l’hiver 1844 et publié deux ans plus tard, en 1845, à Pest. Avec son œuvre lyrico-épique Detvan, il est considéré comme le sommet de sa carrière poétique. Il a été traduit en allemand, en polonais, en hongrois et en français. L’œuvre comporte des éléments de poésie amoureuse et de poésie réflexive. On y trouve aussi des thèmes de ballade, qui surgissent de son chagrin d’amour pour Mária Geržová. En 1845, lors d’une réunion de l’association Tatrín, ce texte a été jugé trop « non slave ». Il est aujourd’hui considéré comme l’une des œuvres centrales du romantisme slovaque."
+ },
+ "book:SL": {
+  "en": "Beneath the Tamarind Tree styled as  Beneath the Tamarind Tree — A Story of Courage, Family, and the Lost Schoolgirls of Boko Haram is a 2019 non-fiction social novel by Isha Sesay. The novel was written when Sesay was a journalist at CNN International. It gave the details about the 2014 Chibok schoolgirls kidnapping by Boko Haram.",
+  "fr": "Beneath the Tamarind Tree, dont le titre complet est Beneath the Tamarind Tree: A Story of Courage, Family, and the Lost Schoolgirls of Boko Haram, est un roman social de non-fiction de 2019 d’Isha Sesay. Le livre a été écrit alors que Sesay était journaliste à CNN International. Il donne des détails sur l’enlèvement des lycéennes de Chibok par Boko Haram en 2014."
+ },
+ "book:SO": {
+  "en": "\nAfbakayle is a 1905 poem by the Sayid Mohammed Abdullah Hassan made while he was in exile. The poem is a political poem which primarily deals with the topic of treachery and two-facedness, known as jeesjeesnimo in Somali. According to scholar Abdulqadir Sheik Abdi, the poem is a direct denunciation of those described as \"friendly tribes\" by the British, whom he describes as the Sayid's sworn arch-enemies. A repeated mantra in the poem used to describe the Somali colonial collaborators is naga ajoon waayey, meaning won't even flinch.",
+  "fr": "Afbakayle est un poème de 1905 du Sayid Mohammed Abdullah Hassan, composé pendant son exil. C’est un poème politique qui traite principalement de la trahison et de la duplicité, appelées jeesjeesnimo en somali. Selon le chercheur Abdulqadir Sheik Abdi, le poème est une dénonciation directe de ceux que les Britanniques qualifiaient de « tribus amies », et que Abdi décrit comme les ennemis jurés du Sayid. Un refrain répété dans le poème, utilisé pour désigner les collaborateurs coloniaux somaliens, est naga ajoon waayey, qui signifie « ne cillera même pas »."
+ },
+ "book:SS": {
+  "en": "\nThey Poured Fire on Us From the Sky: The True Story of Three Lost Boys of Sudan (2005) is a book co-authored with Judy A. Bernstein. It is the autobiographical story of brothers Benson Deng and Alephonsion Deng, and their cousin Benjamin Ajak. It describes their ordeal during the Second Sudanese Civil War as they flee as refugees across Sudan, Ethiopia, and Kenya before arriving at a refugee camp in Kenya. There they sign up to take part in the Lost Boys of Sudan program and resettle in America.",
+  "fr": "They Poured Fire on Us From the Sky: The True Story of Three Lost Boys of Sudan (2005) est un livre coécrit avec Judy A. Bernstein. C’est le récit autobiographique des frères Benson Deng et Alephonsion Deng, et de leur cousin Benjamin Ajak. Il décrit leur épreuve pendant la seconde guerre civile soudanaise, quand ils fuient comme réfugiés à travers le Soudan, l’Éthiopie et le Kenya avant d’arriver dans un camp de réfugiés au Kenya. Ils s’y inscrivent au programme des Lost Boys of Sudan et se réinstallent en Amérique."
+ },
+ "book:SV": {
+  "en": "El Jetón is the final novel published by Salvadoran writer Arturo Ambrogi shortly before his death in 1936. It is considered a classic in Salvadoran literature.",
+  "fr": "El Jetón est le dernier roman publié par l’écrivain salvadorien Arturo Ambrogi, peu avant sa mort en 1936. Il est considéré comme un classique de la littérature salvadorienne."
+ },
+ "book:SY": {
+  "en": "Sail and Storm is a novel written by Syrian writer Hanna Mina published by The House of Literature. It was listed as one of the 100 Best Arabic Novels by the Arab Writers Union, notably in 14th place. The novel was translated into Russian by Vladimir Shagal.",
+  "fr": "La voile et la tempête est un roman de l’écrivain syrien Hanna Mina, publié par The House of Literature. Il figure parmi les 100 meilleurs romans arabes selon l’Union des écrivains arabes, à la 14e place. Le roman a été traduit en russe par Vladimir Shagal."
+ },
+ "book:TH": {
+  "en": "Koo Kam is a Thai novel written by Thommayanti. It was adapted into a 1995 film, Sunset at Chaopraya, and a 2013 remake that shared the same name.",
+  "fr": "Khu Kam (en anglais Koo Kam) est un roman thaïlandais écrit par Thommayanti. Il a été adapté au cinéma en 1995 sous le titre Sunset at Chaopraya, puis refait en 2013 sous le même nom."
+ },
+ "book:TJ": {
+  "en": "The Diwan, or Divan, is a collection of poems written and compiled by Nasir Khusraw. Khusraw composed most of his poems in the Valley of Yumgan, a remote mountainous region in Badakhshan. The Divan contains around 11,000 verses of Khusraw's own poetry, reflecting philosophical, religious, and personal themes.",
+  "fr": "Le Diwan, ou Divan, est un recueil de poèmes écrits et compilés par Nasir Khusraw. Khusraw a composé la plupart de ses poèmes dans la vallée de Yumgan, une région montagneuse reculée du Badakhchan. Le Divan contient environ 11 000 vers de la poésie de Khusraw lui-même, qui reflètent des thèmes philosophiques, religieux et personnels."
+ },
+ "book:TL": {
+  "en": "The Crossing is a memoir by East Timorese writer Luís Cardoso. It is based on the author's experience as a child and young man in Timor, before the Indonesian invasion, and his life as an exile in Portugal during the Indonesian occupation. According to Claudiany Pereira, it helps found in literature the imagination of a new nation",
+  "fr": "The Crossing est un livre de mémoires de l’écrivain timorais Luís Cardoso. Il s’appuie sur l’expérience de l’auteur, enfant puis jeune homme au Timor avant l’invasion indonésienne, et sur sa vie d’exilé au Portugal pendant l’occupation indonésienne. Selon Claudiany Pereira, il contribue à fonder dans la littérature l’imaginaire d’une nouvelle nation."
+ },
+ "book:TR": {
+  "en": "Madonna in a Fur Coat (Turkish: Kürk Mantolu Madonna) is a novel written by Turkish author Sabahattin Ali. It was published in 1943.",
+  "fr": "La Madone au manteau de fourrure (en turc Kürk Mantolu Madonna) est un roman de l’auteur turc Sabahattin Ali. Il a été publié en 1943."
+ },
+ "book:UG": {
+  "en": "Song of Lawino is an epic poem written by Ugandan poet Okot p'Bitek. It was first published in 1966 in an English translation by the author, although Chapter 14, its final chapter, was removed. It was quickly translated into other languages. The complete poem in the original Acholi Luo language was published later in 1969. Taban Lo Liyong published an English translation of chapter 14 in 1993 as well as a new translation of the entire poem in 2001.",
+  "fr": "Chant de Lawino est un poème épique du poète ougandais Okot p’Bitek. Il a d’abord été publié en 1966 dans une traduction anglaise de l’auteur, mais le chapitre 14, son dernier chapitre, en avait été retiré. Il a rapidement été traduit dans d’autres langues. Le poème complet dans la langue originale, le luo acholi, a paru plus tard, en 1969. Taban Lo Liyong a publié une traduction anglaise du chapitre 14 en 1993, ainsi qu’une nouvelle traduction de l’ensemble du poème en 2001."
+ },
+ "book:UZ": {
+  "en": "Bygone Days is a 1925 Uzbek-language novel by Abdulla Qodiriy which is considered to be the first Uzbek novel. The novel was serialized in the magazine Inqilob from 1922–1925. A film of the same name was released by Uzbekfilm in 1969. The writer was inspired by the novels of the Lebanese writer Jurji Zaydan.",
+  "fr": "Oʻtgan kunlar (en anglais Bygone Days) est un roman de 1925 en ouzbek d’Abdulla Qodiriy, considéré comme le premier roman ouzbek. Il a paru en feuilleton dans la revue Inqilob de 1922 à 1925. Un film du même nom est sorti chez Uzbekfilm en 1969. L’écrivain s’est inspiré des romans de l’écrivain libanais Jurji Zaydan."
+ },
+ "book:YE": {
+  "en": "Suslov's Daughter is a novel by Yemeni writer Habib Abdulrab Sarori. It was longlisted for the 2015 International Prize for Arabic Fiction. In 2017, Darf Publishers published an English translation by Elisabeth Jaquette.",
+  "fr": "La Fille de Souslov est un roman de l’écrivain yéménite Habib Abdulrab Sarori. Il a figuré sur la liste longue du Prix international de la fiction arabe 2015. En 2017, Darf Publishers en a publié une traduction anglaise d’Elisabeth Jaquette."
+ },
+ "book:ZA": {
+  "en": "Circles in a Forest is a novel by Dalene Matthee, originally written and published in Afrikaans as Kringe in 'n Bos in 1984. It is the first book in her series of four \"forest novels\", set in the Knysna forest. The other three \"forest novels\" are Fiela se Kind published in 1985, Moerbeibos published in 1987 and Toorbos published in 2003. Circles in a Forest became a best-seller and has been translated into English, Portuguese, Dutch, French, Icelandic, Spanish, Hebrew, German, Swedish, Italian, Finnish and Norwegian. The novel is a coming-of-age story about an Afrikaans woodcutter named Saul Barnard, set in and around the South African town of Knysna in the nineteenth century, focusing on the impact of a gold rush on the Outeniqua forest, its Afrikaans and Khoekhoe residents and the Knysna elephants.",
+  "fr": "Cercles dans la forêt est un roman de Dalene Matthee, écrit et publié à l’origine en afrikaans sous le titre Kringe in ’n Bos en 1984. C’est le premier livre de sa série de quatre « romans de la forêt », situés dans la forêt de Knysna. Les trois autres sont Fiela se Kind (1985), Moerbeibos (1987) et Toorbos (2003). Cercles dans la forêt est devenu un best-seller et a été traduit en anglais, portugais, néerlandais, français, islandais, espagnol, hébreu, allemand, suédois, italien, finnois et norvégien. Le roman est un récit d’apprentissage consacré à un bûcheron afrikaans, Saul Barnard. Il se déroule dans la ville sud-africaine de Knysna et ses environs au XIXe siècle, et s’intéresse à l’effet de la ruée vers l’or sur la forêt d’Outeniqua, sur ses habitants afrikaans et khoekhoe et sur les éléphants de Knysna."
+ },
+ "book:ZW": {
+  "en": "Nervous Conditions is the 1988 debut novel by Zimbabwean author Tsitsi Dangarembga. The semi-autobiographical novel focuses on the story of a Shona family in post-colonial Rhodesia during the 1960s, and centers on the themes of race, colonialism, and gender.",
+  "fr": "À fleur de peau (en anglais Nervous Conditions) est le premier roman, paru en 1988, de l’autrice zimbabwéenne Tsitsi Dangarembga. Ce roman semi-autobiographique raconte l’histoire d’une famille shona dans la Rhodésie postcoloniale des années 1960 et est centré sur les thèmes de la race, du colonialisme et du genre."
+ },
+ "film:AG": {
+  "en": "Antigua's first feature film is a romantic comedy that tells the story of Lovelyanne 'Luv' Davies, who returns from Canada to Antigua and struggles to adjust to life on the small island. Following her professional turmoil and personal drama, including being caught in an unexpected love triangle.",
+  "fr": "Premier long métrage d’Antigua, cette comédie romantique raconte l’histoire de Lovelyanne « Luv » Davies, qui revient du Canada à Antigua et peine à se réadapter à la vie sur la petite île. Le film suit ses déboires professionnels et ses drames personnels, dont un triangle amoureux inattendu dans lequel elle se retrouve prise."
+ },
+ "film:AT": {
+  "en": "Herbert Krcal (Roland Düringer) and his wife Margit (Nina Proll) dream of owning a home. They prefer to do this in the \"Blue Lagoon\", a prefabricated house park in the south of Vienna, where they regularly go on pilgrimage with their son Philipp. Just as regularly, they have to recognize the bitter truth that they cannot actually afford the dream house they have visited.",
+  "fr": "Herbert Krcal (Roland Düringer) et sa femme Margit (Nina Proll) rêvent d’avoir leur maison. Ils aimeraient la trouver dans le « Blue Lagoon », un parc de maisons préfabriquées au sud de Vienne, où ils vont régulièrement en pèlerinage avec leur fils Philipp. Tout aussi régulièrement, ils doivent se rendre à l’amère évidence : ils n’ont pas les moyens de s’offrir la maison de leurs rêves qu’ils ont visitée."
+ },
+ "film:AZ": {
+  "en": "August 1922. An American journalist, Jerry Thompson, travels to the Soviet Union and arrives in Azerbaijan. He visits the settlement of Mardakan in Baku. There, he meets an elderly man at a villa. Thompson can hardly believe what he hears. Standing before him is Haji Zeynalabdin Taghiyev, a once-great oil producer, millionaire, and philanthropist who lost all his wealth after the establishment of Soviet rule. Haji recounts his life story to the guest, a journey that saw him rise from a humble mason to an influential oil industrialist.",
+  "fr": "Août 1922. Un journaliste américain, Jerry Thompson, voyage en Union soviétique et arrive en Azerbaïdjan. Il se rend dans le village de Mardakan, à Bakou. Là, il rencontre un homme âgé dans une villa. Thompson a du mal à croire ce qu’il entend. Devant lui se tient Haji Zeynalabdin Taghiyev, jadis grand producteur de pétrole, millionnaire et philanthrope, qui a perdu toute sa fortune après l’instauration du pouvoir soviétique. Haji raconte sa vie à son visiteur : le parcours d’un simple maçon devenu industriel du pétrole influent."
+ },
+ "film:BB": {
+  "en": "Shakespeare’s romantic comedy is re-told in the Caribbean and brought into the 21st Century when Theseus and Hippolyta, returning Nationals, come home to Barbados to be married during Crop Over festival time. The island’s early history, folklore, culture and stunning landscape, lends itself perfectly for the mysticism, comedy and chaos that ensues, the night before the nuptual celebrations.",
+  "fr": "La comédie romantique de Shakespeare est racontée à nouveau dans les Caraïbes et transposée au XXIe siècle : Thésée et Hippolyta, deux Barbadiens de retour au pays, rentrent à la Barbade pour se marier à l’époque du festival Crop Over. L’histoire ancienne de l’île, son folklore, sa culture et ses paysages magnifiques se prêtent parfaitement au mysticisme, à la comédie et au chaos qui s’ensuivent, la nuit précédant les noces."
+ },
+ "film:BD": {
+  "en": "After a heartbreak by Nitu, Ariyan Mirza seeks revenge, guided by his father Adib Mirza's wisdom. Their story transforms from romance to violence, culminating in courtroom confrontations over justice.",
+  "fr": "Après avoir eu le cœur brisé par Nitu, Ariyan Mirza cherche à se venger, guidé par la sagesse de son père, Adib Mirza. Leur histoire passe de la romance à la violence et culmine dans des affrontements au tribunal autour de la justice."
+ },
+ "film:BG": {
+  "en": "The great Bulgarian football player Georgi Asparuhov and his greatest love - his wife Lita go through a number of trials of life, football and the political system.",
+  "fr": "Le grand footballeur bulgare Georgi Asparouhov et son plus grand amour, sa femme Lita, traversent de nombreuses épreuves liées à la vie, au football et au système politique."
+ },
+ "film:BH": {
+  "en": "Al-Hajiz (The Barrier), the movie deals with social and emotional barriers imposed upon individuals by society and also with those that the individual imposes upon himself. The characters in the movie lack the ability to communicate with each other and therefore, fail to understand their own emotions. Hence, they fail to maintain healthy relationships with each other because of the lack of love amongst them. This failure is attributed to the surrounding environment that dose not allow for healthy relationships to grow and prosper.",
+  "fr": "Al-Hajiz (La Barrière) traite des barrières sociales et affectives que la société impose aux individus, et de celles que les individus s’imposent à eux-mêmes. Les personnages du film sont incapables de communiquer entre eux et ne parviennent donc pas à comprendre leurs propres émotions. Faute d’amour entre eux, ils n’arrivent pas à entretenir des relations saines. Cet échec est attribué à l’environnement, qui ne permet pas à de telles relations de naître et de s’épanouir."
+ },
+ "film:BN": {
+  "en": "Yasmine, a high school student from Brunei, fed up with studying and her strict father, decides to learn silat, a martial art practiced in Southeast Asia, after a boy displays his own knowledge of silat in order to impress her.",
+  "fr": "Yasmine, lycéenne de Brunei, lassée des études et de son père strict, décide d’apprendre le silat, un art martial pratiqué en Asie du Sud-Est, après qu’un garçon a montré sa maîtrise du silat pour l’impressionner."
+ },
+ "film:BO": {
+  "en": "The story of the friendship between a truck driver and a shoeshine boy who occasionally becomes his assistant when they travel together from the agro-industrial area of Santa Cruz to the high Andean basin of La Paz in a truck named \"Mi Socio\".",
+  "fr": "L’histoire de l’amitié entre un routier et un petit cireur de chaussures, qui devient parfois son assistant, lorsqu’ils voyagent ensemble de la zone agro-industrielle de Santa Cruz jusqu’au haut bassin andin de La Paz, à bord d’un camion nommé « Mi Socio »."
+ },
+ "film:BZ": {
+  "en": "A group of friends, bound together by a murder they committed as teens, journey to celebrate their friendship in Belize, only for unforeseen events to cause their inevitable demise.",
+  "fr": "Un groupe d’amis, liés par un meurtre commis à l’adolescence, part au Belize pour célébrer leur amitié, mais des événements imprévus provoquent leur perte inévitable."
+ },
+ "film:CG": {
+  "en": "A fratricide war between two tribes in the Congo in the pre-colonial period: the Tsembo and the Tsoundi. Their alliance is guaranteed by the marriage of the son and daughter of the tribes' respective rulers, but the infidelity of the wife, Hakoula, who gives herself to a slave, sparks off a war of terrible bloodshed",
+  "fr": "Une guerre fratricide entre deux tribus du Congo à l’époque précoloniale : les Tsembo et les Tsoundi. Leur alliance est garantie par le mariage du fils et de la fille de leurs chefs respectifs, mais l’infidélité de l’épouse, Hakoula, qui se donne à un esclave, déclenche une guerre terriblement sanglante."
+ },
+ "film:CL": {
+  "en": "Stefan Kramer, struggles with a deep family feud and the anger of well-known politicians and national celebrities. The comedian then faces his own ghosts and has to resort to friendship and humor to recover his love and his family.",
+  "fr": "Stefan Kramer est aux prises avec une profonde querelle familiale et la colère de politiciens et de célébrités nationales bien connus. L’humoriste affronte alors ses propres fantômes et doit recourir à l’amitié et à l’humour pour retrouver son amour et sa famille."
+ },
+ "film:CO": {
+  "en": "The Rubio family leaves their Colombian hometown of Sasaima for a vacation in Miami, where they make a splash with their colorful charm and naïveté.",
+  "fr": "La famille Rubio quitte sa ville natale colombienne de Sasaima pour des vacances à Miami, où elle fait sensation par son charme coloré et sa naïveté."
+ },
+ "film:CR": {
+  "en": "Maikol Yordan (Mario Chacón) realizes his family farm is about to be sold by the bank to the evil G.F. Malavassi (Adal Ramones). So, in order to raise money to pay the debt, Maikol Yordan takes part in contests and promotions, and wins a travel to Europe, where his big adventure begins",
+  "fr": "Maikol Yordan (Mario Chacón) apprend que la ferme familiale va être vendue par la banque au maléfique G.F. Malavassi (Adal Ramones). Pour réunir l’argent nécessaire au remboursement de la dette, Maikol Yordan participe à des concours et à des promotions, et gagne un voyage en Europe, où commence sa grande aventure."
+ },
+ "film:DK": {
+  "en": "Egon and the gang are hired to stage a robbery of an antique Chinese vase for an economically challenged baron. Naturally they fooled, which infuriates Egon. The gang tries to get back at the baron by switching the vase with a cheap Hong Kong copy. One attempt is made during the barons hunting party, where Egon ends up being bricked up in the catacombs. In another attempt, the gang has to coordinate breaking through several walls at The Royal Theater in Copenhagen with the \"Elverhøj\" overture.",
+  "fr": "Egon et sa bande sont engagés par un baron désargenté pour simuler le vol d’un vase chinois ancien. Évidemment, ils se font duper, ce qui rend Egon furieux. La bande tente de se venger du baron en remplaçant le vase par une copie bon marché de Hong Kong. Une première tentative a lieu pendant la partie de chasse du baron, et Egon se retrouve emmuré dans les catacombes. Lors d’une autre, la bande doit coordonner le percement de plusieurs murs du Théâtre royal de Copenhague avec l’ouverture d’« Elverhøj »."
+ },
+ "film:DM": {
+  "en": "Oseyi, an eight-year-old boy, lives in the village of Colihaut, in Dominica, which is the home of a particular masquerade/carnival art-form/African Retention known as the Bann Mové.",
+  "fr": "Oseyi, un garçon de huit ans, vit dans le village de Colihaut, en Dominique, berceau d’une forme particulière de mascarade et de carnaval, héritage africain connu sous le nom de Bann Mové."
+ },
+ "film:DO": {
+  "en": "Three convicted criminals escape from prison carrying only a güiro, a tambor and an accordion. During their journey, they meet with a bunch of interesting characters and are forced to use their musical skills to help them get home.",
+  "fr": "Trois criminels condamnés s’évadent de prison avec pour seuls biens un güiro, un tambour et un accordéon. Pendant leur voyage, ils rencontrent des personnages intéressants et sont forcés d’utiliser leurs talents de musiciens pour rentrer chez eux."
+ },
+ "film:EC": {
+  "en": "The film tells the story of Ariel, a 21-year-old who decides to form a rock band to compete for a prize of ten thousand dollars in a musical band contest, this as a last option when trying to get money to save their relationship and reunite with his ex-girlfriend, which breaks due to the trip she must make to Finland for an internship. Ariel with her friend Ortega, decides to make a casting to find the other members of the band, although they do not know nothing about music, thus forming a band with members that have diverse and opposite personalities.",
+  "fr": "Le film raconte l’histoire d’Ariel, 21 ans, qui décide de former un groupe de rock pour concourir à un prix de dix mille dollars lors d’un concours de groupes musicaux. C’est son dernier recours pour trouver l’argent qui sauverait sa relation et lui permettrait de retrouver son ex-petite amie, dont il s’est séparé à cause du voyage qu’elle doit faire en Finlande pour un stage. Avec son ami Ortega, Ariel organise un casting pour trouver les autres membres du groupe, bien qu’ils ne connaissent rien à la musique. Ils forment ainsi un groupe aux membres de personnalités diverses et opposées."
+ },
+ "film:EG": {
+  "en": "Years have passed since the brothers have separated in their different ways of life. But one day, a ghost from the past returns to cast a shadow over the sons of Rizk, forcing them to return to a life of crime and theft once again in order to save themselves, in a fateful operation that is the largest, most dangerous, and most important in the history of the sons of Rizk.",
+  "fr": "Des années ont passé depuis que les frères se sont séparés pour suivre des modes de vie différents. Mais un jour, un fantôme du passé revient planer sur les fils de Rizk et les force à retourner à la vie de crime et de vol pour se sauver, lors d’une opération décisive, la plus grande, la plus dangereuse et la plus importante de l’histoire des fils de Rizk."
+ },
+ "film:EH": {
+  "en": "The story of young Ahmed Tarfi might as well be the story of the Sahrawi people’s difficulties, and particularly those of the youth. The Sahrawi people are divided by a wall of more than 2000 km in length. This Moroccan wall is not only a defensive position for the occupying power, but it is also an obstacle for the cultural and social development of the original population, and also a wall of emotions and disappointments. The story of Ahmed Tarfi, despite being fictional, could very well be the story of thousands of young Sahrawis.",
+  "fr": "L’histoire du jeune Ahmed Tarfi pourrait aussi bien être celle des difficultés du peuple sahraoui, et en particulier de sa jeunesse. Le peuple sahraoui est divisé par un mur de plus de 2 000 km de long. Ce mur marocain n’est pas seulement une position défensive pour la puissance occupante : c’est aussi un obstacle au développement culturel et social de la population d’origine, et un mur d’émotions et de déceptions. L’histoire d’Ahmed Tarfi, bien que fictive, pourrait très bien être celle de milliers de jeunes Sahraouis."
+ },
+ "film:ER": {
+  "en": "Kidana, a young Eritrean man is arrested while contemplating to join the Eritrean People's Liberation Front. He is accused of being a member. He is imprisoned, tortured, and interrogated by the Ethiopian soldiers. Kidana is being rescued by some EPLF freedom fighters posing as Ethiopian soldiers.",
+  "fr": "Kidana, un jeune Érythréen, est arrêté alors qu’il envisage de rejoindre le Front populaire de libération de l’Érythrée. Il est accusé d’en être membre. Emprisonné, torturé et interrogé par les soldats éthiopiens, il est libéré par des combattants du FPLE se faisant passer pour des soldats éthiopiens."
+ },
+ "film:FJ": {
+  "en": "Coming of age story about Viki a young pacific islander attempting to escape the stifling conformity of island culture. Inspired by the myth of the Warrior Woman, Viki recovers from the death of her father and fights for justice and freedom for her community.",
+  "fr": "Récit de passage à l’âge adulte de Viki, une jeune insulaire du Pacifique qui tente d’échapper au conformisme étouffant de la culture de l’île. Inspirée par le mythe de la Femme guerrière, Viki se remet de la mort de son père et se bat pour la justice et la liberté de sa communauté."
+ },
+ "film:GB": {
+  "en": "Life in the normally tranquil high society home of Joshua Howard is disrupted by the arrival of a mysterious footman in this sparkling British romantic comedy hit. Richard acts like anything but a servant. He has aristocratic airs and graces, an expert knowledge of fine art and can play classical music and boogie-woogie on a grand piano with equal aplomb. And is that an Old Etonian tie he's wearing? Judy, is determined to discover Richard's true identity and the reason he's posing as a lowly footman. Bored with the attentions of vain movie stars and eccentric minor nobility, she's captivated by his easy-going charm and ready to fall. But will his scandalous secret come between them and true happiness?",
+  "fr": "La vie dans la maison de la haute société, d’ordinaire tranquille, de Joshua Howard est bouleversée par l’arrivée d’un mystérieux valet de pied dans cette comédie romantique britannique à succès. Richard n’a rien d’un domestique. Il a des manières et des grâces d’aristocrate, une connaissance experte des beaux-arts et sait jouer aussi bien de la musique classique que du boogie-woogie sur un piano à queue. Et est-ce une cravate d’ancien d’Eton qu’il porte ? Judy est déterminée à découvrir la véritable identité de Richard et la raison pour laquelle il se fait passer pour un simple valet. Lassée des attentions de stars de cinéma vaniteuses et de petits nobles excentriques, elle est captivée par son charme décontracté et prête à tomber amoureuse. Mais son secret scandaleux se mettra-t-il entre eux et le vrai bonheur ?"
+ },
+ "film:GD": {
+  "en": "Clara meets John at a particularly vulnerable time in her life. She is \"blinded\" by love and he becomes her world. The intense relationship then becomes violent and Clara is forced to take drastic action to protect herself and their son Chris.",
+  "fr": "Clara rencontre John à un moment particulièrement fragile de sa vie. Elle est « aveuglée » par l’amour et il devient tout son monde. La relation, intense, devient ensuite violente, et Clara est forcée de prendre des mesures radicales pour se protéger, elle et leur fils Chris."
+ },
+ "film:GH": {
+  "en": "Love collides with social class and colonialism when Aba Appiah, born to privilege, falls in love with Joe Quansah, son of a fisherman. Her father, retired civil servant Kofi Appiah, has other plans for her, and seeks to block their marriage. The resulting conflict has complex and unexpected consequences.",
+  "fr": "L’amour se heurte à la classe sociale et au colonialisme quand Aba Appiah, née dans un milieu privilégié, tombe amoureuse de Joe Quansah, fils de pêcheur. Son père, Kofi Appiah, fonctionnaire à la retraite, a d’autres projets pour elle et cherche à empêcher leur mariage. Le conflit qui en résulte a des conséquences complexes et inattendues."
+ },
+ "film:GM": {
+  "en": "It focuses on human rights issues. It provides insights into the situation of teenage girls who are given out to marriage by their parent without their consent or knowledge and how their education and future carriers are being affected along the way.",
+  "fr": "Le film porte sur les droits humains. Il éclaire la situation d’adolescentes que leurs parents marient sans leur consentement ni leur connaissance, et la façon dont leur éducation et leur avenir professionnel en sont affectés."
+ },
+ "film:GQ": {
+  "en": "Teresa, Rocío and Yolanda, which are the names that Elena Iyanga, Dina Anguesomo and Isabel Kote personify, are three adolescent students with totally different lives, but united by friendship. Teresa, the main character, is a young woman, enthusiast of the street life, fun, discotheques, dating.... Her best friend is Rocío, a well-off who is less interested in studies because she has everything. And finally Yolanda is a young woman from a very humble family whose parents are ill; she takes her studies very seriously in order to get ahead in the future, and she advises her friends to take the right path, although they do not pay attention to her. It deals with a story based on actual events, produced by the National Library of Equatorial Guinea and filmed in the country by various young film makers of different producers and different means.",
+  "fr": "Teresa, Rocío et Yolanda, noms que prennent Elena Iyanga, Dina Anguesomo et Isabel Kote, sont trois lycéennes aux vies totalement différentes mais unies par l’amitié. Teresa, le personnage principal, est une jeune femme passionnée de vie dans la rue, d’amusement, de discothèques, de rencontres... Sa meilleure amie est Rocío, issue d’un milieu aisé, qui s’intéresse peu aux études parce qu’elle a tout. Enfin, Yolanda est une jeune femme d’une famille très modeste dont les parents sont malades : elle prend ses études très au sérieux pour réussir plus tard, et conseille à ses amies de suivre le bon chemin, même si elles ne l’écoutent pas. Le film raconte une histoire inspirée de faits réels, produite par la Bibliothèque nationale de Guinée équatoriale et tournée dans le pays par plusieurs jeunes cinéastes de différentes maisons de production et avec des moyens variés."
+ },
+ "film:GW": {
+  "en": "A beautiful, intelligent and flirtatious young girl, Yonta, is secretly in love with a friend of her parents, Vicente, a hero of the war of independence. Vicente is unaware of her passion as she is of the love of a young man who sends her anonymous love letters.",
+  "fr": "Yonta, jeune fille belle, intelligente et coquette, est secrètement amoureuse d’un ami de ses parents, Vicente, héros de la guerre d’indépendance. Vicente ignore sa passion, comme elle ignore l’amour d’un jeune homme qui lui envoie des lettres d’amour anonymes."
+ },
+ "film:GY": {
+  "en": "\"If Wishes Were Horses\" is a musical comedy featuring Guyana’s premier comedian Habeeb Khan as a farmer who prefers show business, but joins the National “Feed-Yourself\" campaign. With original songs and theme music, and the dramatic and comedic skills of Khan, Mignon Lowe, Barney Johnson, Don Me Master, Lennox Greaves and director Vivian John Lee himself.",
+  "fr": "« If Wishes Were Horses » est une comédie musicale avec Habeeb Khan, le grand comique du Guyana, dans le rôle d’un fermier qui préfère le show-business mais rejoint la campagne nationale « Feed-Yourself ». Avec des chansons originales et une musique de thème, elle réunit le talent dramatique et comique de Khan, Mignon Lowe, Barney Johnson, Don Me Master, Lennox Greaves et du réalisateur Vivian John Lee lui-même."
+ },
+ "film:HN": {
+  "en": "Dora, Saul, and Salvador all with different dreams of a future realize that one way or another someone has to pay the bills.",
+  "fr": "Dora, Saul et Salvador, qui ont tous des rêves d’avenir différents, se rendent compte que, d’une façon ou d’une autre, quelqu’un doit payer les factures."
+ },
+ "film:HR": {
+  "en": "Miljenko, a successful Croatian businessman, receives the news that his company has just filed for bankruptcy. Things seem to be looking up, however, when his daughter announces not only her engagement, but also her pregnancy and upcoming nuptials. The only caveat? The love of her life is none other than the son of the Serbian prime minister.",
+  "fr": "Miljenko, homme d’affaires croate prospère, apprend que son entreprise vient de déposer le bilan. Les choses semblent pourtant s’arranger quand sa fille annonce non seulement ses fiançailles, mais aussi sa grossesse et son prochain mariage. Le seul bémol : l’amour de sa vie n’est autre que le fils du Premier ministre serbe."
+ },
+ "film:HU": {
+  "en": "Lili is a typical girl of our time: she's lonely and tries to convince herself that this is what's good for her. But one day, she finds an old package of letters in her parents' apartment, which her mother apparently didn't want to show her at all. Of course, she doesn't hesitate much, she starts reading, and the past comes alive... an unforgettable summer in the early 1990s, when three good friends are on vacation at Lake Balaton, and of them, only Eszter wants to stay faithful to her boyfriend who left her at home, who swallowed a stake. But her plans, which she usually follows with engineering precision, are slightly messed up when she meets Gergo, easygoing, funny and has another very good quality: he plays in a band and performs with his friends on the beach in Szigliget in the evenings.",
+  "fr": "Lili est une fille typique de notre époque : elle est seule et essaie de se persuader que c’est ce qui lui convient. Mais un jour, elle trouve dans l’appartement de ses parents un vieux paquet de lettres que sa mère ne voulait manifestement pas lui montrer. Bien sûr, elle n’hésite guère, elle se met à lire, et le passé reprend vie : un été inoubliable du début des années 1990, où trois bonnes amies passent des vacances au lac Balaton. L’une d’elles, Eszter, est la seule à vouloir rester fidèle à son petit ami, resté chez lui et qui a mal pris son départ. Mais ses plans, qu’elle suit d’ordinaire avec une précision d’ingénieur, sont légèrement bouleversés quand elle rencontre Gergo, décontracté, drôle, et doté d’une autre très belle qualité : il joue dans un groupe et se produit le soir avec ses amis sur la plage de Szigliget."
+ },
+ "film:ID": {
+  "en": "After repeatedly failing their missions, Detectives Bene, Boris, Jegel, and Oki are given one last chance: to go undercover in a nursing home in search of a fugitive wanted for the murder of the mayor’s child.",
+  "fr": "Après avoir échoué à plusieurs reprises dans leurs missions, les détectives Bene, Boris, Jegel et Oki reçoivent une dernière chance : infiltrer une maison de retraite à la recherche d’un fugitif recherché pour le meurtre de l’enfant du maire."
+ },
+ "film:IR": {
+  "en": "Barat is a middle-aged man who lives in a condo with his wife, son, and brother-in-law, and his neighbors. They participated in a lottery and...",
+  "fr": "Barat est un homme d’âge mûr qui vit dans une résidence avec sa femme, son fils, son beau-frère et ses voisins. Ils ont participé à une loterie et..."
+ },
+ "film:JM": {
+  "en": "Loose cannon cop Capone returns to his home town of Kingston to join a group of officers fighting organised crime in the area. On his first day he uncovers gun smuggling operation that may be connected with lead criminal Oney. However his old crew, led by Ratty, also are involved leading Capone to a choice between his job and his old crew.",
+  "fr": "Capone, flic incontrôlable, revient dans sa ville natale de Kingston pour rejoindre un groupe d’officiers qui luttent contre le crime organisé dans la région. Dès son premier jour, il découvre un trafic d’armes qui pourrait être lié au criminel Oney. Mais son ancienne bande, dirigée par Ratty, y est aussi impliquée, et Capone doit choisir entre son travail et ses anciens complices."
+ },
+ "film:KG": {
+  "en": "Longing to discover his father, a sad young boy dreams of becoming a fish and swimming to the great white ship he sees traversing Lake Issyk. Lost in his dreams, and buoyed by the pagan tales of his Central Asian grandfather, he feels a close communion with nature: so much so that when a hunter kills a stag, he too takes a final, liberating leap.",
+  "fr": "Désireux de découvrir son père, un jeune garçon triste rêve de devenir poisson et de nager jusqu’au grand navire blanc qu’il voit traverser le lac Issyk. Perdu dans ses rêves et porté par les contes païens de son grand-père d’Asie centrale, il ressent une étroite communion avec la nature, au point que, lorsqu’un chasseur tue un cerf, il fait lui aussi un dernier saut libérateur."
+ },
+ "film:KI": {
+  "en": "In order to marry the woman he loves, a village youth must prove that the curse on the men in his family has been dispelled by winning the island dance competition. He eventually learns that the curse is not black magic after all, but alcoholism.",
+  "fr": "Pour épouser la femme qu’il aime, un jeune du village doit prouver que la malédiction qui pèse sur les hommes de sa famille est levée, en remportant le concours de danse de l’île. Il finit par apprendre que la malédiction n’est pas de la magie noire, mais l’alcoolisme."
+ },
+ "film:KM": {
+  "en": "The first film made in the Comoros.",
+  "fr": "Le premier film réalisé aux Comores."
+ },
+ "film:KZ": {
+  "en": "Saule and Zheksen are childhood friends from the same village. Zheksen's grandmother asks Saule to find a girl for her unmarried grandson, and Saule agrees to help, but tells Zheksen not to spoil the friendship under any circumstances. She begins to meet girls who want to marry Zheksen. At first, Zhexen didn’t like anyone - every time they met, something was wrong.  Eventually he finds a girl he likes and his life begins to change - he dresses better, takes care of himself and even dates Saule less often. Saule gets angry with his friend and accepts Yusuf's attention. One day Zheksen and Saule fight and ruin their relationship. In anger, Zheksen decides to marry a girl named Alka.",
+  "fr": "Saule et Zheksen sont des amis d’enfance du même village. La grand-mère de Zheksen demande à Saule de trouver une fille pour son petit-fils célibataire. Saule accepte de l’aider mais dit à Zheksen de ne surtout pas gâcher leur amitié. Elle commence à rencontrer des filles qui veulent épouser Zheksen. Au début, Zheksen n’aime personne : à chaque rencontre, quelque chose cloche. Il finit par trouver une fille qui lui plaît et sa vie commence à changer : il s’habille mieux, prend soin de lui et voit même Saule moins souvent. Saule se fâche contre son ami et accepte l’attention de Yusuf. Un jour, Zheksen et Saule se disputent et leur relation est brisée. Sous le coup de la colère, Zheksen décide d’épouser une fille nommée Alka."
+ },
+ "film:LA": {
+  "en": "Sorn, a multiracial photographer, is assigned by his editor to take pictures of Laos, where he's reluctant to go. Even though, Sorn is half-Laotian, going back to his homeland is never on his mind. Sorn arrives at Pak-Cher town where he hires a guide, Noi to take him out to the best picture spots in Laos.",
+  "fr": "Sorn, photographe métis, est envoyé par son rédacteur en chef photographier le Laos, où il rechigne à aller. Bien que Sorn soit à moitié laotien, retourner dans son pays natal ne lui a jamais traversé l’esprit. Il arrive dans la ville de Pak-Cher, où il engage un guide, Noi, pour l’emmener aux meilleurs endroits à photographier au Laos."
+ },
+ "film:LC": {
+  "en": "In Troubled Waters, Mathurine Emmanuel brings us an astoundingly beautiful yet shockingly disturbing film about the devastating effects of child abuse and the healing powers of love. The movie leaves one with the disquieting feeling of the vulnerability of children to preying adults, and sends the message loud and clear that parents can never be too careful about the safety of their children and that it takes a whole community to raise and keep a child safe.",
+  "fr": "Dans Troubled Waters, Mathurine Emmanuel nous livre un film d’une beauté stupéfiante et pourtant choquant et dérangeant sur les effets dévastateurs de la maltraitance des enfants et sur le pouvoir guérisseur de l’amour. Le film laisse une impression troublante de la vulnérabilité des enfants face aux adultes prédateurs, et dit haut et fort que les parents ne sont jamais trop prudents pour la sécurité de leurs enfants et qu’il faut toute une communauté pour élever un enfant et le garder en sécurité."
+ },
+ "film:LI": {
+  "en": "Josef Rainer is a road worker in a mountain village in Liechtenstein. His wife Marianne works as a waitress in a restaurant to improve the meager housekeeping money. Some people ask themselves why she has married that poor devil since she could have married into money. But she stays to the keen wood carver. He works out fantastic objects of tree roots, but villagers jeer at him. The family dreams to get a cow of their own to be more independent. One day Josef scrapes together all savings and goes to the cattle market. Due to lack of money, a clever farmer palms a skinny, sick cow off on him. The children Hansli and his friend Ludmila take the cow to their heart. Ludmila even lends her name to the animal. Some time later Josef falls from a mountain and is unable to work for a long time. So a decision is made that cow Ludmila which produces no milk has to be slaughtered.",
+  "fr": "Josef Rainer est cantonnier dans un village de montagne du Liechtenstein. Sa femme Marianne travaille comme serveuse dans un restaurant pour améliorer le maigre budget du ménage. Certains se demandent pourquoi elle a épousé ce pauvre diable alors qu’elle aurait pu faire un riche mariage. Mais elle reste auprès de ce sculpteur sur bois passionné. Il réalise d’étonnants objets à partir de racines d’arbres, mais les villageois se moquent de lui. La famille rêve d’avoir sa propre vache pour être plus indépendante. Un jour, Josef rassemble toutes ses économies et se rend au marché aux bestiaux. Faute d’argent, un paysan rusé lui refile une vache maigre et malade. Les enfants, Hansli et son amie Ludmila, prennent la vache à cœur. Ludmila lui prête même son nom. Quelque temps plus tard, Josef fait une chute en montagne et ne peut plus travailler pendant longtemps. On décide donc que la vache Ludmila, qui ne donne pas de lait, doit être abattue."
+ },
+ "film:LK": {
+  "en": "Eda Raa (One Voice, Million Hearts) (2026) is a highly anticipated Sri Lankan Sinhala biographical film that chronicles the life and enduring musical legacy of the legendary vocalist Milton Mallawarachchi. Directed by Aruna Jayawardena, the film captures the deeply emotional and inspiring journey behind the iconic singer whose voice touched millions of hearts across generations. Brought to life by One Line Production & Entertainment, the movie features acclaimed actor Roshan Ravindra starring as Milton Mallawarachchi, supported by a stellar ensemble cast that includes Nethmi Roshel, Senali Fonseka, Sheshadri Priyasad, Dineth de Silva, and Dharmapriya Dias.",
+  "fr": "Eda Raa (One Voice, Million Hearts) (2026) est un film biographique sri-lankais en cinghalais très attendu, qui retrace la vie et l’héritage musical durable du légendaire chanteur Milton Mallawarachchi. Réalisé par Aruna Jayawardena, le film saisit le parcours profondément émouvant et inspirant de ce chanteur emblématique dont la voix a touché des millions de cœurs à travers les générations. Produit par One Line Production & Entertainment, il met en vedette l’acteur acclamé Roshan Ravindra dans le rôle de Milton Mallawarachchi, entouré d’une distribution remarquable qui comprend Nethmi Roshel, Senali Fonseka, Sheshadri Priyasad, Dineth de Silva et Dharmapriya Dias."
+ },
+ "film:LR": {
+  "en": "A murder mystery about a young man accused of killing his wife. He's imprisoned but a mystery shrouds the circumstances of her death. Set against the backdrop of postwar Liberia, the film is based on the acclaimed Bai T. Moore novel.",
+  "fr": "Une enquête criminelle sur un jeune homme accusé d’avoir tué sa femme. Il est emprisonné, mais un mystère entoure les circonstances de sa mort. Situé dans le Liberia d’après-guerre, le film est tiré du roman acclamé de Bai T. Moore."
+ },
+ "film:LT": {
+  "en": "Rimants is more interested in playing rugby, listening to music and dealing on the black market than studying for school, but when he falls in love with Monika, his faith in love and the future is tested.",
+  "fr": "Rimants s’intéresse davantage au rugby, à la musique et au marché noir qu’aux études, mais lorsqu’il tombe amoureux de Monika, sa foi en l’amour et en l’avenir est mise à l’épreuve."
+ },
+ "film:LU": {
+  "en": "Two troubled teens in Luxembourg act out their frustrations on the world, and slowly grow closer.",
+  "fr": "Deux adolescents en difficulté au Luxembourg expriment leurs frustrations contre le monde et se rapprochent peu à peu."
+ },
+ "film:MC": {
+  "en": "Based on the play A Midsummer Night's Dream by William Shakespeare, a choreographic film by Jean-Christophe Maillot. Gorgeous dancing – and wildly imaginative sets and costumes – bring to vivid life the ecstatic, elegant eroticism in Shakespeare‘s classic fantasy. Recorded at The Grimaldi Forum Monaco, 2009.",
+  "fr": "Inspiré de la pièce Le Songe d’une nuit d’été de William Shakespeare, un film chorégraphique de Jean-Christophe Maillot. Une danse splendide, des décors et des costumes d’une imagination débridée donnent vie à l’érotisme extatique et élégant de la fantaisie classique de Shakespeare. Enregistré au Grimaldi Forum Monaco, en 2009."
+ },
+ "film:MD": {
+  "en": "Moldova in the early 90s: Dima, a tractor driver, wants to be enrolled in the military troops to take part in the local war on the Transnistrian border. Vasea, an Afghan war veteran, joins him. While on their way to the front, they find a carbonized body. The authorities ignore them and won't help them to identify the body. Dima and Vasea decide to bury the corpse according to the proper Christian rituals, but not before setting out, together with the body, on an absurd journey to discover his identity.",
+  "fr": "La Moldavie au début des années 1990 : Dima, conducteur de tracteur, veut s’enrôler dans les troupes militaires pour participer à la guerre locale à la frontière de la Transnistrie. Vasea, vétéran de la guerre d’Afghanistan, le rejoint. En route vers le front, ils trouvent un corps carbonisé. Les autorités les ignorent et refusent de les aider à identifier le corps. Dima et Vasea décident d’enterrer le cadavre selon les rites chrétiens, mais pas avant de se lancer, avec le corps, dans un voyage absurde pour découvrir son identité."
+ },
+ "film:ME": {
+  "en": "A persecuted child finds shelter in the house of the enemy. The host faces an awestruck choice: to save the child's life and his own integrity - or risk losing his family to a group of armed kinsmen.",
+  "fr": "Un enfant persécuté trouve refuge dans la maison de l’ennemi. L’hôte fait face à un choix terrible : sauver la vie de l’enfant et son intégrité, ou risquer de perdre sa famille aux mains d’un groupe de parents armés."
+ },
+ "film:MH": {
+  "en": "An elderly nuclear survivor from Bikini Atoll in the Pacific summons a mysterious ancient deity to help reunite his family.",
+  "fr": "Un vieux rescapé nucléaire de l’atoll de Bikini, dans le Pacifique, invoque une mystérieuse divinité ancienne pour l’aider à réunir sa famille."
+ },
+ "film:MK": {
+  "en": "A Macedonian military deserter and his Italian blood-brother are searching for a dead grandmother wrapped up in a stolen carpet, all over the Balkan's criminal underworld.",
+  "fr": "Un déserteur macédonien et son frère de sang italien cherchent une grand-mère morte, enroulée dans un tapis volé, à travers tout le milieu criminel des Balkans."
+ },
+ "film:MM": {
+  "en": "A family move out of town to raise an autistic daughter peacefully. Then the girl changes, the emotional daughter becomes a polite and sweet little girl. The mother feels she really has became a perfect mother for the first time. But the house getting stranger day by day because of a mystery that has been unsolved for a decades. Who is really inside the little girl, the same autistic girl or a spirit? Will the mother want her real daughter back or continue with a sweet little girl?",
+  "fr": "Une famille quitte la ville pour élever en paix sa fille autiste. Puis la fillette change : l’enfant émotive devient une petite fille polie et douce. Pour la première fois, la mère a le sentiment d’être devenue une mère parfaite. Mais la maison devient de plus en plus étrange à cause d’un mystère non résolu depuis des décennies. Qui se trouve vraiment dans la petite fille : la même enfant autiste ou un esprit ? La mère voudra-t-elle retrouver sa vraie fille ou gardera-t-elle la douce petite fille ?"
+ },
+ "film:MN": {
+  "en": "Facing a corrupt court, Prosecutor Ganzorig decides to fight outside the law for justice. But this time, their fight for the honest truth will intensify and the dirty game will become more complicated as they will be persecuted by the people who have entered the government of neighboring countries.",
+  "fr": "Face à un tribunal corrompu, le procureur Ganzorig décide de se battre pour la justice en dehors de la loi. Mais cette fois, leur combat pour la vérité s’intensifie et le sale jeu se complique, car ils seront poursuivis par des gens entrés dans le gouvernement de pays voisins."
+ },
+ "film:MV": {
+  "en": "Ashraf (Ali Khalid) marries the Shaan (Hawwa Zahira), daughter of a rich businessman hoping he would inherit her fortune. When she marries him against her father's wishes she is disinherited from her father's wealth. When things doesn't go according to plan Ashraf blames it on his wife and treats her like trash. These actions are also encouraged by his mother.",
+  "fr": "Ashraf (Ali Khalid) épouse Shaan (Hawwa Zahira), fille d’un riche homme d’affaires, dans l’espoir d’hériter de sa fortune. Lorsqu’elle l’épouse contre la volonté de son père, elle est déshéritée. Quand les choses ne se passent pas comme prévu, Ashraf en rend sa femme responsable et la traite comme un rebut. Sa mère encourage aussi ces comportements."
+ },
+ "film:MW": {
+  "en": "Exploited by men and ridiculed by the world, two prostitutes find hope in each other as they search for the road to redemption.",
+  "fr": "Exploitées par les hommes et moquées par le monde, deux prostituées trouvent de l’espoir l’une dans l’autre en cherchant le chemin de la rédemption."
+ },
+ "film:NE": {
+  "en": "Recently returned to her home in the Sultanate of Zinder after completing her degree abroad, a young woman suffering from the pain of a lost love finds renewal while awaiting the mystical promise of a new moon.",
+  "fr": "De retour dans sa ville du sultanat de Zinder après avoir terminé ses études à l’étranger, une jeune femme qui souffre d’un amour perdu trouve un renouveau en attendant la promesse mystique d’une nouvelle lune."
+ },
+ "film:NI": {
+  "en": "This is the story of Yuma a strong-willed and rebellious girl from the poor neighborhoods of Managua who dreams of being a boxer.",
+  "fr": "L’histoire de Yuma, une fille volontaire et rebelle des quartiers pauvres de Managua qui rêve de devenir boxeuse."
+ },
+ "film:NP": {
+  "en": "A struggling single father battles poverty, using his musical talents to support and inspire his son. Together, they persevere through hardship, fueled by the father's dream of a better life.",
+  "fr": "Un père célibataire en difficulté lutte contre la pauvreté et utilise son talent musical pour soutenir et inspirer son fils. Ensemble, ils persévèrent dans l’adversité, portés par le rêve d’une vie meilleure de ce père."
+ },
+ "film:NR": {
+  "en": "Washed ashore on a small island in the Pacific, shipwrecked Scottish sailor, Hamish MacKay, is quickly taken captive by local islander Adiben. On route back to Adiben’s village where an ill fate certainly awaits him, Hamish must figure out a way to escape his captor. At the same time, Adiben must make an impossible choice: to fulfil his responsibility to his people or to help a stranger lost at the far end of the sea.",
+  "fr": "Échoué sur une petite île du Pacifique, le marin écossais naufragé Hamish MacKay est rapidement fait prisonnier par l’insulaire Adiben. Sur le chemin du village d’Adiben, où un sort funeste l’attend sûrement, Hamish doit trouver un moyen d’échapper à son geôlier. De son côté, Adiben doit faire un choix impossible : remplir son devoir envers son peuple ou aider un étranger perdu au bout de la mer."
+ },
+ "film:OM": {
+  "en": "Follows Tariq and Cai, two best friends who work together at a zoo, but their friendship is challenged when Tariq plans to steal animals from the zoo and sell them to save his sister from an abusive marriage.",
+  "fr": "Le film suit Tariq et Cai, deux meilleurs amis qui travaillent ensemble dans un zoo, mais leur amitié est mise à l’épreuve quand Tariq prévoit de voler des animaux du zoo et de les vendre pour sauver sa sœur d’un mariage violent."
+ },
+ "film:PE": {
+  "en": "Follows Machin's conflicted relationships with his girlfriend Emilia and with his best friend Culicich.",
+  "fr": "Le film suit les relations conflictuelles de Machin avec sa petite amie Emilia et avec son meilleur ami Culicich."
+ },
+ "film:PG": {
+  "en": "6-year-old Trish loves her daddy so much that she waits for him at the door every day to give him a cuddle as he returns from work. One day, the daily routine is broken, and one is left to bear it all. This film is a message about safety and family relationship.",
+  "fr": "Trish, six ans, aime tellement son papa qu’elle l’attend chaque jour à la porte pour lui faire un câlin quand il rentre du travail. Un jour, la routine est rompue, et quelqu’un doit tout supporter. Ce film est un message sur la sécurité et les relations familiales."
+ },
+ "film:RO": {
+  "en": "At a swanky hotel in a Black Sea resort, Gogu, one of the hotel employees, meets his uncle Marin, an Oltenian peasant who has come to visit. Gogu says he can sneak Marin into the hotel, as one of the rooms is empty awaiting the arrival of an American billionaire, Mr. Juvett. Marin is amazed by the revealing clothing worn by women at the resort, while the hotel guests are fascinated by his quaint peasant costume. In the hotel room, Marin is perplexed by the various gadgets. Meanwhile, the gangsters learn that Juvett has arrived at the hotel. Juvett is the father of the kidnapped girl, and is coming to pass over a million dollar ransom. A rival gang, who know about the kidnapping, plan to take the ransom for themselves. They follow Marin, believing him to be Juvett.",
+  "fr": "Dans un hôtel chic d’une station de la mer Noire, Gogu, employé de l’hôtel, retrouve son oncle Marin, un paysan de l’Olténie venu lui rendre visite. Gogu dit qu’il peut faire entrer Marin discrètement dans l’hôtel, car une chambre est vide en attendant l’arrivée d’un milliardaire américain, M. Juvett. Marin est stupéfait par les tenues légères des femmes de la station, tandis que les clients de l’hôtel sont fascinés par son pittoresque costume paysan. Dans la chambre, Marin est perplexe devant les divers gadgets. Pendant ce temps, les gangsters apprennent que Juvett est arrivé à l’hôtel. Juvett est le père de la jeune fille enlevée et vient remettre une rançon d’un million de dollars. Une bande rivale, qui connaît l’enlèvement, prévoit de s’emparer de la rançon. Elle suit Marin, le prenant pour Juvett."
+ },
+ "film:RS": {
+  "en": "A story about one team that decides to follow a dream that takes them on a journey to the First World Football Championship in Montevideo, Uruguay in 1930. A dream that allows them to become true stars and living legends.",
+  "fr": "L’histoire d’une équipe qui décide de suivre un rêve qui la mène au premier championnat du monde de football, à Montevideo, en Uruguay, en 1930. Un rêve qui lui permet de devenir de véritables stars et des légendes vivantes."
+ },
+ "film:RU": {
+  "en": "It takes one little big eared hero to bring back the sun and smiles to the adult world! Amazing adventures await a fluffy restless animal from a distant orange country when he gets to a small sea town. There he will find friends, home and finally a name. Helped – and hindered! – he will be by a unsociable old gardener, a strange fashionista aunt and her capricious granddaughter, a boy who can’t start talking in any way and his mother, who has a hard time, although she cooks the most delicious chocolate in the world. And many, many others, whose lives, along with the aroma of oranges, are about to burst into magic and adventure.",
+  "fr": "Il suffit d’un petit héros aux grandes oreilles pour ramener le soleil et les sourires dans le monde des adultes ! D’étonnantes aventures attendent un animal duveteux et remuant venu d’un lointain pays orange quand il arrive dans une petite ville au bord de la mer. Il y trouvera des amis, un foyer et enfin un nom. Il sera aidé, et gêné aussi, par un vieux jardinier peu sociable, une tante étrange et à la mode et sa petite-fille capricieuse, un garçon qui n’arrive d’aucune façon à se mettre à parler et sa mère, qui a la vie dure bien qu’elle prépare le plus délicieux chocolat du monde. Et par beaucoup, beaucoup d’autres, dont la vie, avec le parfum des oranges, est sur le point de basculer dans la magie et l’aventure."
+ },
+ "film:SB": {
+  "en": "Juvenile is about two teenagers lived two different lives in Honiara, Solomon Islands. A film that portrays family, friendship and bad choices that needed a system to help Henry and Jimmy get back on knees.",
+  "fr": "Juvenile raconte l’histoire de deux adolescents qui mènent deux vies différentes à Honiara, aux îles Salomon. Le film dépeint la famille, l’amitié et les mauvais choix, et la nécessité d’un système pour aider Henry et Jimmy à se relever."
+ },
+ "film:SC": {
+  "en": "The film is taken from a comedy theatrical play and it shows the customs of the traditional society in Seychelles.",
+  "fr": "Le film est tiré d’une pièce de théâtre comique et montre les coutumes de la société traditionnelle des Seychelles."
+ },
+ "film:SI": {
+  "en": "Due to poor business performance, a small hotel is being sold to an international buyer. Employees do not want to lose their jobs, so they take things into their own hands and try to sabotage the sale of the hotel.",
+  "fr": "À cause de mauvais résultats, un petit hôtel est vendu à un acheteur international. Les employés ne veulent pas perdre leur emploi, alors ils prennent les choses en main et tentent de saboter la vente de l’hôtel."
+ },
+ "film:SK": {
+  "en": "Political thriller based on the bestselling book of the same name by writer Arpad Soltész. It is set in the world of high politics, organized crime and big money. A promising member of parliament with the support of mafia starts his own party, which later wins the election with a landslide, and he becomes Prime Minister. Together with him, the country will be ruled by criminals who control the police, the courts and state business and subsidies. The mafia is also behind the disappearance of a teenager, Broni, from a rehabilitation centre. The girl is missing only by her friend Nada. She tells journalist Ondra about the missing inmate and the strange practices used by the management of the facility, such as forced sex or drugging. Based on her testimony, the young editor embarks on a dangerous investigation to uncover high-ranking politicians' links to the underworld and expose their abuse of power to enrich themselves and manipulate others.",
+  "fr": "Thriller politique tiré du livre à succès du même nom de l’écrivain Arpad Soltész. Il se déroule dans le monde de la haute politique, du crime organisé et de l’argent. Un député prometteur, soutenu par la mafia, fonde son propre parti, qui remporte ensuite les élections à une large majorité, et il devient Premier ministre. Avec lui, le pays sera dirigé par des criminels qui contrôlent la police, les tribunaux, ainsi que les affaires et les subventions de l’État. La mafia est aussi derrière la disparition d’une adolescente, Broni, d’un centre de réhabilitation. Seule son amie Nada remarque son absence. Elle parle de la détenue disparue et des pratiques étranges de la direction de l’établissement, comme les rapports sexuels forcés ou l’administration de drogues, au journaliste Ondra. Sur la base de son témoignage, le jeune rédacteur se lance dans une enquête dangereuse pour découvrir les liens de responsables politiques de haut rang avec le monde criminel et dénoncer leur abus de pouvoir pour s’enrichir et manipuler les autres."
+ },
+ "film:SL": {
+  "en": "A woman is sexually harassed by her boss and ex. Another, a lawyer, isn't taken seriously at her firm. Their paths converge.",
+  "fr": "Une femme est harcelée sexuellement par son patron, qui est aussi son ex. Une autre, avocate, n’est pas prise au sérieux dans son cabinet. Leurs chemins se croisent."
+ },
+ "film:SO": {
+  "en": "In a small town, a nomad cuts down a tree he needs to use. However, he accidentally chops down the wrong tree, felling the tree that sustains life itself. When the latter tree falls, all life disappears. The nomad then finds himself in the middle of a desert that he does not recognize, and he tries to work his way out of it. During this particular quest, he comes across a small tree that is in the process of dying and opts instead to save this one.",
+  "fr": "Dans une petite ville, un nomade abat un arbre dont il a besoin. Mais il coupe par erreur le mauvais arbre, celui qui entretient la vie elle-même. Quand ce dernier tombe, toute vie disparaît. Le nomade se retrouve alors au milieu d’un désert qu’il ne reconnaît pas et tente d’en sortir. Au cours de cette quête, il croise un petit arbre en train de mourir et choisit de sauver celui-là."
+ },
+ "film:SR": {
+  "en": "Back in his native Suriname to see his dying mother, an Afro-Surinamese student from the Netherlands’ former colony finds himself torn between his Amsterdam-based life with his white Dutch girlfriend and a future in his newly independent homeland when he falls for a local Hindostani nurse.",
+  "fr": "De retour dans son Suriname natal pour voir sa mère mourante, un étudiant afro-surinamien venu de l’ancienne colonie des Pays-Bas se retrouve déchiré entre sa vie à Amsterdam avec sa petite amie néerlandaise blanche et un avenir dans sa patrie nouvellement indépendante, lorsqu’il tombe amoureux d’une infirmière hindoustanie locale."
+ },
+ "film:SS": {
+  "en": "A comedy short from South Sudan.",
+  "fr": "Une comédie courte du Soudan du Sud."
+ },
+ "film:SV": {
+  "en": "A narcissistic comedian wakes up in the opposite sex body following an automobile accident.",
+  "fr": "Un humoriste narcissique se réveille dans un corps du sexe opposé après un accident de voiture."
+ },
+ "film:SZ": {
+  "en": "Gugu is being thrown out by her husband Themba, who is apparently having an affair with an ex-girlfriend. She crashes at a friend’s house, confronts the ex, and eventually calls in her uncle to mediate with Themba.",
+  "fr": "Gugu est chassée par son mari Themba, qui a apparemment une liaison avec une ex-petite amie. Elle s’installe chez une amie, confronte l’ex et finit par appeler son oncle pour qu’il serve de médiateur avec Themba."
+ },
+ "film:TJ": {
+  "en": "The setting is Central Asia during the Russian civil war. In the post-revolutionary twenties, when the power in European Russia was (officially) \"fully in the hands of the workers and peasants\", but the fight against the Basmachi rebels was in full swing. When a Red Army detachment captures Sultan Mazar, the brains behind the Bazmachi contingent, a decision is made to escort urgently the prisoner to the Bukhara province. The difficult mission is entrusted to a grizzled mountain trapper and conscientious revolutionary called Mirzo. His expertise is essential to traverse the precarious paths and steep mountain ridges along the way, impossible terrain for the inexperienced. A group consisting of Mirzo, his brother Kova, the Sultan, his daughter Zaranghis and slave Saifulla set off on this journey. They are forced to fight on the mountain ridges as well as negotiate the natural dangers and harsh elements.",
+  "fr": "L’action se déroule en Asie centrale pendant la guerre civile russe. Dans les années vingt qui suivent la révolution, le pouvoir en Russie d’Europe est (officiellement) « entièrement aux mains des ouvriers et des paysans », mais la lutte contre les rebelles basmatchis bat son plein. Quand un détachement de l’Armée rouge capture Sultan Mazar, le cerveau du contingent basmatchi, on décide d’escorter d’urgence le prisonnier vers la province de Boukhara. Cette mission difficile est confiée à un trappeur de montagne aguerri et révolutionnaire consciencieux nommé Mirzo. Son expérience est indispensable pour franchir les sentiers précaires et les crêtes escarpées du trajet, un terrain impossible pour les inexpérimentés. Un groupe composé de Mirzo, de son frère Kova, du Sultan, de sa fille Zaranghis et de l’esclave Saifulla se met en route. Ils sont forcés de se battre sur les crêtes de la montagne et d’affronter les dangers naturels et les éléments hostiles."
+ },
+ "film:TL": {
+  "en": "Beatriz’s young husband disappears during the brutal Kraras massacre by occupying Indonesian forces, sixteen years later she is troubled by his return; is this mysterious stranger her husband, an impostor, or a spirit?",
+  "fr": "Le jeune mari de Beatriz disparaît lors du massacre brutal de Kraras par les forces d’occupation indonésiennes. Seize ans plus tard, son retour la trouble : cet étranger mystérieux est-il son mari, un imposteur ou un esprit ?"
+ },
+ "film:TM": {
+  "en": "A woman whose husband has been killed in WWII lives with her father-in-law in the desert. She cannot leave and go back to her family, because that would mean the end of hope that her husband, a heroic pilot, might return one day.",
+  "fr": "Une femme dont le mari a été tué pendant la Seconde Guerre mondiale vit avec son beau-père dans le désert. Elle ne peut pas partir et retourner dans sa famille, car cela signifierait la fin de l’espoir que son mari, pilote héroïque, revienne un jour."
+ },
+ "film:TO": {
+  "en": "Based on a true story,  a Tongan boy has to make a decision whether to stay on the island in poverty or stow away in a ship and disappoint his family.",
+  "fr": "Inspiré d’une histoire vraie, un garçon tongien doit décider s’il reste sur l’île dans la pauvreté ou s’il se cache clandestinement sur un navire et déçoit sa famille."
+ },
+ "film:TT": {
+  "en": "TRINIDAD - King Curtis, a vagrant on the streets of Port of Spain, is constantly ignored by passersby. He speaks and if he has to - sometimes shouts the truth about the stories behind the newspaper headlines. As the conductor of our story, King Curtis introduces us to a young man named Charlie...  Charlie, a resident east of the lighthouse, is trying his best to stay on the right path. However, with no job in sight, he is finding it hard to say no to other \"opportunities\". A chance of redemption presents itself when Dinah, a professional streetwalker, crosses his path in need of help.  As the story unfolds, King Curtis reveals the ripple effect created by a person's decision making; leading to moments of triumph and moments of tragedy.  'God Loves The Fighter' is a feature film. Set and filmed in Trinidad, W.I.",
+  "fr": "TRINIDAD : King Curtis, un vagabond des rues de Port of Spain, est constamment ignoré des passants. Il dit, et si nécessaire, il crie parfois la vérité sur les histoires derrière les gros titres des journaux. Chef d’orchestre de notre histoire, King Curtis nous présente un jeune homme nommé Charlie... Charlie, qui habite à l’est du phare, fait de son mieux pour rester sur le droit chemin. Mais sans emploi en vue, il a du mal à dire non à d’autres « opportunités ». Une chance de rédemption se présente quand Dinah, une prostituée de métier, croise son chemin et a besoin d’aide. Au fil de l’histoire, King Curtis révèle l’effet d’entraînement des décisions d’une personne, qui mène à des moments de triomphe et à des moments de tragédie. « God Loves The Fighter » est un long métrage. Situé et tourné à Trinidad, Antilles."
+ },
+ "film:TV": {
+  "en": "A duty-bound rooster fights ancient stone monsters to defend his witless hens.",
+  "fr": "Un coq soucieux de son devoir combat d’anciens monstres de pierre pour défendre ses poules sans cervelle."
+ },
+ "film:TW": {
+  "en": "Inside a women's prison, four inmates form an unlikely bond with a newborn baby girl and create a choir to give her one final beautiful memory after she is diagnosed with an eye disease.",
+  "fr": "Dans une prison pour femmes, quatre détenues nouent un lien inattendu avec une petite fille nouveau-née et créent une chorale pour lui offrir un dernier beau souvenir après qu’une maladie des yeux lui a été diagnostiquée."
+ },
+ "film:TZ": {
+  "en": "Mbwana and his best friend Juma are two young men with big dreams. These dreams become reality when they photograph a gigantic fish leaping out of the sea and their small town blossoms into a tourist hot-spot as a result. But for Mbwana, the reality isn't what he dreamed – and when he meets the fish again, both of them forgotten, ruined and old, he decides only one of them can survive. Jonah is a big fish story about the old and the new, and the links and the distances between them. A visual feast, shot though with humour and warmth, it tells an old story in a completely new way.",
+  "fr": "Mbwana et son meilleur ami Juma sont deux jeunes hommes aux grands rêves. Ces rêves deviennent réalité lorsqu’ils photographient un poisson gigantesque jaillissant de la mer, et leur petite ville devient de ce fait un haut lieu touristique. Mais pour Mbwana, la réalité n’est pas celle dont il rêvait. Quand il retrouve le poisson, tous deux oubliés, ruinés et vieux, il décide qu’un seul des deux peut survivre. Jonah est une histoire de gros poisson sur l’ancien et le nouveau, et sur les liens et les distances qui les séparent. Festin visuel, traversé d’humour et de chaleur, il raconte une vieille histoire d’une façon entièrement nouvelle."
+ },
+ "film:UA": {
+  "en": "Vasyl Serediuk - head of the local Museum - having sent his daughter Kateryna to a french university, never expected the outcome: a month ago she informed him that she is getting married to a French heart surgeon François. Since then Vasyl’s proud statement spread throughout the whole region: “The Serediuks  have made their European choice!\".  How huge was his surprise when he saw that the cherished European future son-in-law is a Frenchman of African origin. Organizing a wedding so that it never happens seems like a brilliant idea. But when true love stands in the way, the success of such plan is not a given.",
+  "fr": "Vasyl Serediuk, directeur du musée local, avait envoyé sa fille Kateryna dans une université française et ne s’attendait pas à cela : il y a un mois, elle lui a annoncé qu’elle allait épouser un chirurgien cardiaque français, François. Depuis, la fière déclaration de Vasyl s’est répandue dans toute la région : « Les Serediuk ont fait leur choix européen ! » Quelle ne fut pas sa surprise en découvrant que le futur gendre européen tant espéré est un Français d’origine africaine. Organiser un mariage pour qu’il n’ait jamais lieu lui semble une idée brillante. Mais quand le véritable amour se met en travers du chemin, la réussite d’un tel plan n’est pas acquise."
+ },
+ "film:UZ": {
+  "en": "Set in the rural village of White Storks, the story tackles the taboo subject of an extramarital affair. Strong-willed Malika, married but childless, is openly consorting with another man with whom she shares a seemingly tender bond.",
+  "fr": "Dans le village rural de Cigognes blanches, l’histoire aborde le sujet tabou de la liaison extraconjugale. Malika, femme volontaire, mariée mais sans enfant, fréquente ouvertement un autre homme avec qui elle partage un lien apparemment tendre."
+ },
+ "film:VA": {
+  "en": "An account of the pontificate of Pope Francis",
+  "fr": "Un récit du pontificat du pape François."
+ },
+ "film:VC": {
+  "en": "Black Doll is an intimate picture of a young girl’s relationship with her dolls and her hair, touching on a range of issues including femininity, race, and self-presentation.",
+  "fr": "Black Doll est un portrait intime de la relation d’une petite fille avec ses poupées et ses cheveux, qui aborde toute une série de questions, dont la féminité, la race et la façon de se présenter."
+ },
+ "film:VE": {
+  "en": "Andres (Jean Pierre Agostini) it's a fan of Los Leones del Caracas one of the principal baseball teams of Venezuela. Julissa (Juliette Pardau) it's a fan of Los Navegantes del Magallanes, the rival team. One day Andres gets tickets to see the game in Magallanes VIP Zone. He meets Julissa and her dad who is not only fan but one of the team's managers. Andres and Julissa will fall in love and will have to pretend to be fan of the other's team. But soon trouble will arise.",
+  "fr": "Andres (Jean Pierre Agostini) est un fan des Leones del Caracas, l’une des principales équipes de baseball du Venezuela. Julissa (Juliette Pardau) est une fan des Navegantes del Magallanes, l’équipe rivale. Un jour, Andres obtient des billets pour voir le match dans la zone VIP des Magallanes. Il rencontre Julissa et son père, qui n’est pas seulement un fan mais l’un des dirigeants de l’équipe. Andres et Julissa tomberont amoureux et devront faire semblant d’être fans de l’équipe de l’autre. Mais les ennuis ne tardent pas à survenir."
+ },
+ "film:VN": {
+  "en": "The valorous story of a battalion at the 1972 Second Battle of Quảng Trị, and the high-stakes negotiations leading to the Paris Peace Accords in 1973.",
+  "fr": "L’histoire valeureuse d’un bataillon lors de la seconde bataille de Quảng Trị en 1972, et les négociations à haut risque qui mènent aux accords de paix de Paris en 1973."
+ },
+ "film:VU": {
+  "en": "Kasis Road lies just outside of town. It is a world of corrugated iron shacks, dirt roads, no electricity, fatherless children adn gangs of aimless young men like Tony. There are few jobs and only a bleak future, but Tony and his friends enjoy their freedom until he gets a woman pregnant.",
+  "fr": "Kasis Road se trouve juste à l’extérieur de la ville. C’est un monde de cabanes en tôle ondulée, de chemins de terre, sans électricité, d’enfants sans père et de bandes de jeunes sans but comme Tony. Il y a peu d’emplois et seulement un avenir sombre, mais Tony et ses amis profitent de leur liberté jusqu’à ce qu’il mette une femme enceinte."
+ },
+ "film:WS": {
+  "en": "The Orator (O Le Tulafale) is a contemporary drama about courage, forgiveness and love. Small in stature and humble, Saili lives a simple life with his beloved wife and daughter in an isolated, traditional village in the islands of Samoa. Forced to protect his land and family, Saili must face his fears and seek the right to speak up for those he loves.",
+  "fr": "The Orator (O Le Tulafale) est un drame contemporain sur le courage, le pardon et l’amour. De petite taille et humble, Saili mène une vie simple avec sa femme bien-aimée et sa fille dans un village traditionnel isolé des îles Samoa. Contraint de protéger sa terre et sa famille, Saili doit affronter ses peurs et revendiquer le droit de parler pour ceux qu’il aime."
+ },
+ "film:ZA": {
+  "en": "Hekule, the King of Kuvukiland, is given a gemstone by the dying Kunji Balanadin. The stone is cursed and causes Hekule to become possessed by the spirit of the mischievous Kunji. It is up Mr. Bones, the royal witch doctor to cure his King and get rid of this cursed stone by returning the gem to its home in an Indian fishing village.",
+  "fr": "Hekule, roi de Kuvukiland, reçoit une pierre précieuse de Kunji Balanadin, qui se meurt. La pierre est maudite : Hekule est possédé par l’esprit espiègle de Kunji. Il revient à Mr. Bones, le guérisseur royal, de soigner son roi et de se débarrasser de cette pierre maudite en la rapportant chez elle, dans un village de pêcheurs indien."
+ },
+ "film:ZM": {
+  "en": "On an empty road in the middle of the night, Shula stumbles across the body of her uncle. As funeral proceedings begin around them, she and her cousins bring to light the buried secrets of their middle-class Zambian family.",
+  "fr": "Sur une route déserte, en pleine nuit, Shula tombe sur le corps de son oncle. Pendant que les funérailles s’organisent autour d’eux, elle et ses cousins mettent au jour les secrets enfouis de leur famille zambienne de classe moyenne."
+ },
+ "series:AL": {
+  "en": "The Kuqézis are definitely a model family, not in the sense that they're perfect, but in the fact that despite the problems they go through, they remain a positive family where morality, mutual respect and the best values ​​prevail.",
+  "fr": "Les Kuqézi sont assurément une famille modèle, non pas parce qu’elle serait parfaite, mais parce que, malgré les problèmes qu’elle traverse, elle reste une famille positive où règnent la morale, le respect mutuel et les meilleures valeurs."
+ },
+ "series:AR": {
+  "en": "Valientes is a telenovela from Argentina, aired by Canal 13 at the prime time and produced by Pol-Ka. Main actors are Luciano Castro, Julieta Díaz and Arnaldo André, and it's one of the most successful TV programs from Argentina of 2009. With a daily rating of nearly 27,4 points, it is the most successful production of Pol-Ka. It run from February 2009 to 2010. From April 16, 2010 the show was airing in Slovakia on JOJ Plus but due the poor ratings it was cancelled after 48 episodes, the rest of the episodes start broadcast on JOJ Plus from March 6, 2012 taking the slot at 4 AM.",
+  "fr": "Valientes est une telenovela argentine diffusée par Canal 13 en prime time et produite par Pol-Ka. Ses acteurs principaux sont Luciano Castro, Julieta Díaz et Arnaldo André. Ce fut l’un des programmes les plus réussis de la télévision argentine en 2009. Avec une audience quotidienne proche de 27,4 points, c’est la production la plus réussie de Pol-Ka. Elle a été diffusée de février 2009 à 2010. À partir du 16 avril 2010, la série est passée en Slovaquie sur JOJ Plus, mais, faute d’audience, elle a été arrêtée au bout de 48 épisodes. Les épisodes restants ont été diffusés sur JOJ Plus à partir du 6 mars 2012, à 4 heures du matin."
+ },
+ "series:AZ": {
+  "en": "The series is about a mysterious serial killer who keeps the whole city in fear and terror. All attempts to find the killer have failed. As a result, experienced detectives Rauf Eyvazov and Kanan Orujov are assigned to find the killer. Each murder carries a message and makes the crime case more complicated.",
+  "fr": "La série parle d’un mystérieux tueur en série qui plonge toute la ville dans la peur et la terreur. Toutes les tentatives pour le retrouver ont échoué. Les enquêteurs expérimentés Rauf Eyvazov et Kanan Orujov sont alors chargés de le trouver. Chaque meurtre porte un message et complique un peu plus l’affaire."
+ },
+ "series:BA": {
+  "en": "The show's plot revolves around humorous situations involving three generations of the Fazlinovic family living in a Sarajevo apartment. The oldest of the family is Izet. Izet has a son Faruk, who in turn has a son Damir.",
+  "fr": "L’intrigue tourne autour de situations comiques impliquant trois générations de la famille Fazlinović, qui vivent dans un appartement de Sarajevo. Le plus âgé est Izet. Izet a un fils, Faruk, qui a lui-même un fils, Damir."
+ },
+ "series:BD": {
+  "en": "One fateful night, a police station in Bangladesh, and a motley crowd consisting of criminals, an eminent industrialist, media, general public. What does this night have in store for them?",
+  "fr": "Une nuit décisive, dans un commissariat du Bangladesh, une foule hétéroclite se retrouve réunie : des criminels, un industriel éminent, les médias, le grand public. Que leur réserve cette nuit ?"
+ },
+ "series:BE": {
+  "en": "F.C. De Kampioenen, was a long-running Flemish sitcom chronicling the adventures of a fictional local football team. It aired on the Belgian-Flemish channel één between 1990 and 2011, for 21 seasons with 273 half-hour long episodes, making it one of the most successful comedy programs ever on Belgian television. In 2009 a film had been planned, but has since been cancelled following complaints by the actors about the script. In 2012 the crew announced a new script was written and a movie will be produced. The movie is to be released in December 2013.\n\nThe series relies heavily on stereotypical characters and farce for its humour. The story is mainly set around a few members of the football club who regularly visit the club canteen before or after a soccer training or match. The canteen is run by Pascale, who is in a relationship with Maurice. The football club is sponsored by the owner of a sausage factory, Balthazar Boma. Next to the field is an antiques shop, owned by the fraudulent Fernand. Most of the episodes are based on misunderstandings or dirty tricks from Fernand.",
+  "fr": "F.C. De Kampioenen était une sitcom flamande de longue durée qui racontait les aventures d’une équipe de football locale fictive. Elle a été diffusée sur la chaîne flamande één de 1990 à 2011, sur 21 saisons et 273 épisodes d’une demi-heure, ce qui en fait l’un des programmes comiques les plus réussis de l’histoire de la télévision belge. Un film avait été prévu en 2009, mais il a été abandonné après les plaintes des acteurs au sujet du scénario. En 2012, l’équipe a annoncé qu’un nouveau scénario avait été écrit et qu’un film serait produit. Il devait sortir en décembre 2013.\n\nLa série repose largement sur des personnages stéréotypés et sur la farce pour son humour. L’histoire tourne surtout autour de quelques membres du club de football qui fréquentent régulièrement la buvette du club avant ou après un entraînement ou un match. La buvette est tenue par Pascale, qui est en couple avec Maurice. Le club est sponsorisé par le propriétaire d’une fabrique de saucisses, Balthazar Boma. À côté du terrain se trouve une boutique d’antiquités, tenue par le malhonnête Fernand. La plupart des épisodes reposent sur des malentendus ou des mauvais coups de Fernand."
+ },
+ "series:BH": {
+  "en": "Swalef Tafash is a Bahraini comedy series set in a Gulf village during the 1940s and 1950s. The show follows the lighthearted and often absurd adventures of Tafash, a kind-hearted but naive man who constantly finds himself caught in humorous and unpredictable situations. Alongside his loyal and equally quirky friend Jassoum, Tafash navigates daily village life, interacting with a colorful cast of characters who reflect the customs, traditions, and social dynamics of the era.",
+  "fr": "Swalef Tafash est une série comique bahreïnie qui se passe dans un village du Golfe pendant les années 1940 et 1950. Elle suit les aventures légères et souvent absurdes de Tafash, un homme bon mais naïf qui se retrouve sans cesse dans des situations drôles et imprévisibles. Avec son ami fidèle et tout aussi excentrique, Jassoum, Tafash traverse la vie quotidienne du village et croise une galerie de personnages hauts en couleur qui reflètent les coutumes, les traditions et la dynamique sociale de l’époque."
+ },
+ "series:BY": {
+  "en": "1919. Polish troops are once again arriving in Belarusian Polesia. Everyone has their own interests: some support the Reds, some the Poles, and still others oppose everyone. Every family is drawn into the maelstrom of war. Thus, 70-year-old Vasil Talash is forced to take up arms to save his young son. But being alone in war is a lost cause. So Talash turns to the Bolshevik detachment for support.",
+  "fr": "1919. Les troupes polonaises arrivent à nouveau dans le Polessié biélorusse. Chacun a ses intérêts : certains soutiennent les Rouges, d’autres les Polonais, d’autres encore s’opposent à tout le monde. Chaque famille est aspirée dans le tourbillon de la guerre. Ainsi, Vasil Talach, 70 ans, est obligé de prendre les armes pour sauver son jeune fils. Mais seul, la guerre est perdue d’avance. Talach se tourne donc vers le détachement bolchevique pour obtenir du soutien."
+ },
+ "series:CA": {
+  "en": "Following the adventures of a bunch of nobodies who get up to a whole lot of nothing in the fictional prairie town of Dog River, Saskatchewan, Corner Gas focuses on the life (or lack thereof) of Brent LeRoy, proprietor of a gas station that is the only stop for miles around and a hub of action on the Prairies.",
+  "fr": "Corner Gas suit les aventures d’une bande de moins que rien qui ne font pas grand-chose dans la ville fictive de Dog River, en Saskatchewan, au milieu des prairies. La série se concentre sur la vie (ou son absence) de Brent LeRoy, propriétaire d’une station-service qui est le seul arrêt à des kilomètres à la ronde et le centre de l’animation dans les Prairies."
+ },
+ "series:CL": {
+  "en": "'Pelluco' Solís,  a young lower-middle class waiter, crosses paths with Rodolfo Ruttenmeyer -a man who looks just like him- in an unfortunate accident that will change their lives forever.",
+  "fr": "« Pelluco » Solís, jeune serveur issu de la classe moyenne inférieure, croise Rodolfo Ruttenmeyer, un homme qui lui ressemble comme deux gouttes d’eau, lors d’un malheureux accident qui changera leurs vies à jamais."
+ },
+ "series:DO": {
+  "en": "The colorful lives of neighbors in a middle-class apartment building in Santo Domingo.",
+  "fr": "La vie colorée des voisins d’un immeuble de classe moyenne à Saint-Domingue."
+ },
+ "series:EC": {
+  "en": "Mortal Glitch tells the story of a girl who feels that her destiny is much more of what she does now, but has to fight with the status quo in order to save the world. Through unique humor, and surprising storytelling the creators of enchufe.tv take the hero's journey and give it a contemporary approach.",
+  "fr": "Mortal Glitch raconte l’histoire d’une jeune fille qui sent que son destin vaut bien plus que ce qu’elle fait aujourd’hui, mais qui doit lutter contre le statu quo pour sauver le monde. Avec un humour singulier et un récit plein de surprises, les créateurs d’enchufe.tv donnent au voyage du héros une approche contemporaine."
+ },
+ "series:EE": {
+  "en": "A group of women create an organization named \"Kättemaksukontor\" to fight for the rights of women and help solve murder mysteries for the police.",
+  "fr": "Un groupe de femmes crée une organisation appelée « Kättemaksukontor » pour défendre les droits des femmes et aider la police à résoudre des meurtres."
+ },
+ "series:EG": {
+  "en": "Adel is a young man working as a security camera installer. His life takes a dramatic turn when his family is threatened by a series of mysterious and escalating events. Adel becomes embroiled in a dangerous and complex situation when his work involves a certain individual, and he later meets a lawyer who becomes his partner in confronting these crises.",
+  "fr": "Adel est un jeune homme qui installe des caméras de surveillance. Sa vie prend un tournant dramatique lorsque sa famille est menacée par une série d’événements mystérieux qui s’aggravent. Adel se retrouve pris dans une situation dangereuse et complexe quand son travail le met en relation avec un certain individu. Il rencontre ensuite une avocate qui devient sa partenaire pour affronter ces crises."
+ },
+ "series:ES": {
+  "en": "A pharmacist attends to her colorful neighbors with the help — or distraction — of her eccentric assistants, restless children and flirty ex-husband.",
+  "fr": "Une pharmacienne s’occupe de ses voisins hauts en couleur, avec l’aide (ou la distraction) de ses assistants excentriques, de ses enfants agités et de son ex-mari charmeur."
+ },
+ "series:FI": {
+  "en": "Salatut elämät (Secret Lives) is a Finnish television soap opera that premiered on MTV3 on 25 January 1999. The series' storylines follow the daily lives of several families who live in the same apartment block in Helsinki.",
+  "fr": "Salatut elämät (Vies secrètes) est un feuilleton télévisé finlandais diffusé pour la première fois sur MTV3 le 25 janvier 1999. Les intrigues suivent la vie quotidienne de plusieurs familles qui habitent le même immeuble à Helsinki."
+ },
+ "series:GR": {
+  "en": "Who can forget the sore look of the gypsy. The mismatched love of a young architect with great ambitions and a beautiful gypsy just under twenty. A love that from birth carries, almost insurmountable obstacles, as it comes in complete contrast both with the \"properly\" environment of Antonis and with the marginal, but tightly closed to its own rules, world of Erato.",
+  "fr": "Qui peut oublier le regard douloureux de la gitane ? L’amour mal assorti d’un jeune architecte plein d’ambition et d’une belle gitane tout juste âgée de vingt ans. Un amour qui porte, dès sa naissance, des obstacles presque insurmontables, puisqu’il s’oppose totalement à la « bonne » société d’Antonis comme au monde marginal d’Erato, mais étroitement fermé sur ses propres règles."
+ },
+ "series:HK": {
+  "en": "The Legend of the Condor Heroes is a Hong Kong television series adapted from Louis Cha's novel of the same title. It was first broadcast on TVB Jade in Hong Kong in 1983. The 59 episodes long series is divided into three parts. This 1983 version is considered by many to be a classic television adaptation of the novel and features the breakthrough role of Barbara Yung, who played Huang Rong.",
+  "fr": "La Légende des héros chasseurs d’aigles est une série télévisée hongkongaise adaptée du roman du même titre de Louis Cha. Elle a été diffusée pour la première fois sur TVB Jade, à Hong Kong, en 1983. Longue de 59 épisodes, elle est divisée en trois parties. Cette version de 1983 est considérée par beaucoup comme une adaptation télévisée classique du roman. Elle met en vedette le premier grand rôle de Barbara Yung, qui jouait Huang Rong."
+ },
+ "series:HR": {
+  "en": "Larin izbor is a Croatian telenovela created by Jelena Popović Volarić and written by Tomislav Hrpka. The series premiered on September 4, 2011 on Nova TV. It has been sold to over seventeen countries worldwide.",
+  "fr": "Larin izbor est une telenovela croate créée par Jelena Popović Volarić et écrite par Tomislav Hrpka. La série a été diffusée pour la première fois le 4 septembre 2011 sur Nova TV. Elle a été vendue à plus de dix-sept pays dans le monde."
+ },
+ "series:HU": {
+  "en": "Szomszédok was a Hungarian television series, occasionally called the Hungarian Dallas, that ran from 1987–1999 and produced 331 episodes, airing its grand finale on December 31, 1999.\n\nThe series was a soap opera, dealing with the lives of ordinary people, living and working in or around an average lakótelep. Its characters were explored, over time, in equal depth: ranging from elderly pensioners, busy middle aged professionals, up-and-coming young people, and children growing into their teens.\n\nMany consider Szomszédok to be the definitive Hungarian television series, being a period piece of sorts that covers the last few years of the communist era, the rendszerváltozás, and nearly a decade of the new market economy Hungary thereafter.",
+  "fr": "Szomszédok était une série télévisée hongroise, parfois appelée le Dallas hongrois, diffusée de 1987 à 1999. Elle compte 331 épisodes, et son grand final est passé à l’antenne le 31 décembre 1999.\n\nLa série était un feuilleton qui traitait de la vie de gens ordinaires, qui vivent et travaillent dans une cité d’immeubles ou près d’elle. Ses personnages étaient approfondis avec le temps, avec la même attention : des retraités âgés, des professionnels de la quarantaine très occupés, des jeunes qui montent, et des enfants qui deviennent adolescents.\n\nBeaucoup considèrent Szomszédok comme la série télévisée hongroise par excellence, une sorte de film d’époque qui couvre les dernières années de l’ère communiste, le rendszerváltozás (le changement de régime), puis près d’une décennie de la nouvelle économie de marché en Hongrie."
+ },
+ "series:ID": {
+  "en": "Story of 2 siblings, Andin and Elsa, who love the same man. Their relationship got worse after they found that the man they love was going to marry one of them.",
+  "fr": "L’histoire de deux sœurs, Andin et Elsa, qui aiment le même homme. Leur relation se détériore quand elles découvrent que l’homme qu’elles aiment va épouser l’une d’elles."
+ },
+ "series:IL": {
+  "en": "A Touch Away is a 2006 Israeli television eight-episode mini-series set in Bnei Brak, a city to the east of Tel Aviv, within the larger Tel Aviv District, in Israel. It has been described as a kind of Romeo and Juliet story, focusing on the relationship of a young non-religious male Jewish immigrant from Russia who falls in love with a young woman who is part of the city's ultra-orthodox community. Using this relationship as the basis for the story, the series explores the lives of new immigrants and non-religious Jews in Israel.",
+  "fr": "A Touch Away est une mini-série télévisée israélienne de huit épisodes, sortie en 2006, qui se passe à Bnei Brak, ville située à l’est de Tel Aviv, dans le district de Tel Aviv, en Israël. On l’a décrite comme une sorte d’histoire de Roméo et Juliette, centrée sur la relation entre un jeune immigrant juif russe non religieux et une jeune femme de la communauté ultra-orthodoxe de la ville. À partir de cette relation, la série explore la vie des nouveaux immigrants et des Juifs non religieux en Israël."
+ },
+ "series:IN": {
+  "en": "Ramayan is a highly successful and phenomenally popular Indian epic television series created, written, and directed by Ramanand Sagar. The 78 episode series originally aired weekly on Doordarshan from 25 January 1987, to 31 July 1988, on Sundays at 9:30 a.m. IST.\n\nIt is a television adaptation of the ancient Indian Hindu religious epic of the same name and is primarily based on Valmiki's Ramayan and Tulsidas' Ramcharitmanas. It is also partly derived from portions of Kamban's Ramavataram and other works.",
+  "fr": "Ramayan est une série télévisée épique indienne au succès phénoménal, créée, écrite et réalisée par Ramanand Sagar. Les 78 épisodes ont été diffusés chaque semaine sur Doordarshan du 25 janvier 1987 au 31 juillet 1988, le dimanche à 9 h 30 (heure indienne).\n\nC’est l’adaptation télévisée de l’ancienne épopée religieuse hindoue du même nom, fondée principalement sur le Ramayana de Valmiki et le Ramcharitmanas de Tulsidas. Elle s’inspire aussi en partie de passages du Ramavataram de Kamban et d’autres œuvres."
+ },
+ "series:IQ": {
+  "en": "In a tale of love and revenge, two star-crossed lovers must face a ruthless society and a powerful patriarch hellbent on stopping their marriage.",
+  "fr": "Dans une histoire d’amour et de vengeance, deux amants maudits doivent affronter une société impitoyable et un puissant patriarche décidé à empêcher leur mariage."
+ },
+ "series:IR": {
+  "en": "\"Paytakht\" is a popular Iranian television series that follows the everyday lives of the Mamooli family, a Mazandarani household living in the village of Aliabad. The story centres on Naqi Mamooli, his wife Homa Saadat, their twin daughters Sara and Nika, Naqi's elderly father, Baba Panjali, who suffers from Alzheimer's disease, and Arastoo Amel, Naqi's cousin. Throughout the series, the family finds itself in a variety of humorous situations and unexpected adventures, creating a heart-warming blend of comedy and family drama.",
+  "fr": "« Paytakht » est une série télévisée iranienne populaire qui suit la vie quotidienne de la famille Mamooli, un foyer mazandarani qui vit dans le village d’Aliabad. L’histoire est centrée sur Naqi Mamooli, sa femme Homa Saadat, leurs filles jumelles Sara et Nika, le père âgé de Naqi, Baba Panjali, qui souffre de la maladie d’Alzheimer, et Arastoo Amel, le cousin de Naqi. Tout au long de la série, la famille se retrouve dans des situations amusantes et des aventures inattendues, un mélange chaleureux de comédie et de drame familial."
+ },
+ "series:JM": {
+  "en": "Royal Palm Estate mirrors life on an old sugar manor set in Jamaica. The drama spins around the lives of the well off Blackburn family who remain symbols of a provincial period long gone. It is a story loaded with worldwide interest, anticipation, comic drama, love and murder.",
+  "fr": "Royal Palm Estate reflète la vie dans une ancienne plantation de canne à sucre de la Jamaïque. Le drame tourne autour de la vie de la famille Blackburn, aisée, qui reste le symbole d’une époque provinciale révolue. C’est une histoire chargée d’intérêt dans le monde entier, de suspense, de drame comique, d’amour et de meurtre."
+ },
+ "series:JP": {
+  "en": "Oshin is a Japanese serialized morning television drama, which aired on broadcaster NHK from April 4, 1983 to March 31, 1984. The series follows the life of Shin Tanokura during the Meiji period up to the early 1980s. Shin was called \"Oshin\", which is an archaic Japanese cognomen.",
+  "fr": "Oshin est un feuilleton japonais du matin diffusé sur la chaîne NHK du 4 avril 1983 au 31 mars 1984. La série suit la vie de Shin Tanokura de l’ère Meiji jusqu’au début des années 1980. Shin était appelée « Oshin », un surnom archaïque japonais."
+ },
+ "series:KP": {
+  "en": "Two teenagers (Geumsaegi and Juldarami) fights against an evil army.",
+  "fr": "Deux adolescents (Geumsaegi et Juldarami) se battent contre une armée maléfique."
+ },
+ "series:KR": {
+  "en": "《그대 그리고 나》는 1997년 10월 11일부터 1998년 4월 26일까지 방영된 MBC 주말연속극이다. 《예스터데이》 후속으로 방영되었다.\n\n방영 내내 관심과 화제를 불러일으키며 경이로운 시청률을 기록하였다.",
+  "fr": "《그대 그리고 나》 (You and I) est un feuilleton du week-end de MBC diffusé du 11 octobre 1997 au 26 avril 1998. Il a succédé à 《Yesterday》. Pendant toute sa diffusion, il a suscité l’intérêt et les discussions, et il a enregistré des audiences extraordinaires."
+ },
+ "series:KZ": {
+  "en": "Shalkar, a former Major Crimes investigator, has long been retired and is trying to forget himself with alcohol. Shalkar's routine is disrupted by a police officer who asks for help with the investigation. A maniac has appeared in the city, whose M.O. is similar to the killer Shalkar caught in the 1990s.",
+  "fr": "Shalkar, ancien enquêteur de la brigade criminelle, est retraité depuis longtemps et essaie de s’oublier dans l’alcool. Sa routine est bouleversée par un policier qui lui demande de l’aide pour une enquête. Un maniaque est apparu dans la ville, avec un mode opératoire semblable à celui du tueur que Shalkar avait arrêté dans les années 1990."
+ },
+ "series:LK": {
+  "en": "35 year old bachelor Jehan and his partner in crime Priyantha try to exploit the loopholes in the law in order to make a living.Koombiyo tells the story of Jehan Fernando, who has neither family nor home and lives alone in an abandoned building complex in Colombo. He accidentally meets Hiruni and Priyantha Mahaulpathagama in a public bus when Priyantha is coming to Colombo on his search for a job. Jehan convinces Priyantha to abandon the job he is going for and join Jehan's company Purchasing Lanka instead, which delivers retail items to customers claiming they are from supermarkets when in reality they are bought from the local flea markets. Priyantha starts living with Jehan while being a partner in his business and they quickly become good friends.",
+  "fr": "Jehan, célibataire de 35 ans, et son complice Priyantha essaient d’exploiter les failles de la loi pour gagner leur vie. Koombiyo raconte l’histoire de Jehan Fernando, qui n’a ni famille ni foyer et vit seul dans un ensemble d’immeubles abandonnés à Colombo. Il rencontre par hasard Hiruni et Priyantha Mahaulpathagama dans un bus public, alors que Priyantha arrive à Colombo pour chercher du travail. Jehan convainc Priyantha d’abandonner l’emploi qu’il vise et de rejoindre plutôt sa société, Purchasing Lanka, qui livre des articles de détail à des clients en prétendant qu’ils viennent de supermarchés, alors qu’ils sont en réalité achetés sur les marchés aux puces locaux. Priyantha s’installe chez Jehan tout en devenant son associé, et les deux deviennent vite de bons amis."
+ },
+ "series:LT": {
+  "en": "Moterys meluoja geriau is a Lithuanian TV series produced by TV3. It is the most watched Lithuanian drama of all time. It is based on a novel by Daiva Vaitkevičiūtė. The series follows four young women and their love interests.",
+  "fr": "Moterys meluoja geriau est une série télévisée lituanienne produite par TV3. C’est le drame lituanien le plus regardé de tous les temps. Elle est tirée d’un roman de Daiva Vaitkevičiūtė. La série suit quatre jeunes femmes et leurs amours."
+ },
+ "series:LV": {
+  "en": "Based on the novels by Vladimirs Kaijaks, the series tell the history of a Latvian family - the Nārbuļi family - from 1885 throughout all the events of the 20th century in the history of Latvia, up to 1995.",
+  "fr": "D’après les romans de Vladimirs Kaijaks, la série raconte l’histoire d’une famille lettone, les Nārbuļi, de 1885 à 1995, à travers tous les événements du XXe siècle dans l’histoire de la Lettonie."
+ },
+ "series:LY": {
+  "en": "In a Bedouin setting, the events of the series reflect many aspects of the everyday life of citizens, highlight the lived reality with all its social problems, in a satirical comic framework.",
+  "fr": "Dans un cadre bédouin, les événements de la série reflètent de nombreux aspects de la vie quotidienne des citoyens et mettent en lumière la réalité vécue avec tous ses problèmes sociaux, dans un cadre satirique et comique."
+ },
+ "series:MD": {
+  "en": "An intricate intertwining of politics, investigations and romance unfolds against the backdrop of Moldova over the past thirty years, where the forces of good and evil collide in a compelling plot.",
+  "fr": "Un enchevêtrement complexe de politique, d’enquêtes et de romance se déploie sur fond de Moldavie au cours des trente dernières années, où les forces du bien et du mal s’affrontent dans une intrigue captivante."
+ },
+ "series:MX": {
+  "en": "Cuna de lobos is a Mexican soap opera produced by Televisa and broadcast by Canal de las Estrellas in 1986 to 1987. The serial, about the struggle for power within a wealthy Mexican dynasty, was enormously popular in its native Mexico. It was also a hit in several foreign countries, including the United States, Germany and Australia.\n\nThe soap opera starring antagonistically María Rubio as the main villain interpreting the evil \"Catalina Creel\", with Gonzalo Vega, Diana Bracho, Alejandro Camacho and Rebecca Jones.",
+  "fr": "Cuna de lobos est un feuilleton mexicain produit par Televisa et diffusé sur Canal de las Estrellas de 1986 à 1987. La série, qui raconte la lutte pour le pouvoir au sein d’une riche dynastie mexicaine, a connu un immense succès dans son pays d’origine. Elle a aussi eu du succès dans plusieurs pays étrangers, notamment aux États-Unis, en Allemagne et en Australie.\n\nLe feuilleton met en vedette María Rubio dans le rôle de la principale méchante, la cruelle « Catalina Creel », avec Gonzalo Vega, Diana Bracho, Alejandro Camacho et Rebecca Jones."
+ },
+ "series:MY": {
+  "en": "Khuzairi Samad is a humble, dearly respected, filial son, one who always put his loved ones happiness before him who is secretly in love with Mia Adriana an arrogant, insolent, disdain person who always thinks less of other people.",
+  "fr": "Khuzairi Samad est un fils modeste, très respecté et dévoué, qui place toujours le bonheur de ses proches avant le sien. Il est secrètement amoureux de Mia Adriana, une personne arrogante, insolente et dédaigneuse, qui pense toujours moins bien des autres."
+ },
+ "series:NZ": {
+  "en": "After her husband is incarcerated, matriarch Cheryl decides that her career criminal family should go straight and abide by the law.",
+  "fr": "Après l’incarcération de son mari, la matriarche Cheryl décide que sa famille de criminels de carrière doit se ranger et respecter la loi."
+ },
+ "series:PE": {
+  "en": "One of Lima’s most exclusive residential neighborhoods is turned upside down by the arrival of the Gonzales family, who have come from the countryside to settle into a half-finished house they inherited. Their down-to-earth ways will rub the neighbors the wrong way, especially the Maldinis, who will do everything in their power to get rid of them.\n\nAs the years go by and new seasons unfold, the story deepens with the arrival of the Montalván family, who will bring even more conflicts and unexpected situations to this unique neighborhood.",
+  "fr": "L’un des quartiers résidentiels les plus huppés de Lima est bouleversé par l’arrivée de la famille Gonzales. Venue de la campagne, elle s’installe dans une maison inachevée dont elle a hérité. Ses manières simples agacent les voisins, surtout les Maldini, qui feront tout leur possible pour s’en débarrasser.\n\nAu fil des ans et des saisons, l’histoire s’approfondit avec l’arrivée de la famille Montalván, qui apporte encore plus de conflits et de situations inattendues dans ce quartier singulier."
+ },
+ "series:PH": {
+  "en": "Driven by the heartbreak from her ill-fated romance with Eduardo and the tragic loss of her loved ones, Amor seeks revenge against his family. Unbeknownst to Amor, her daughter is still alive and is in a similar love affair with Eduardo's son.",
+  "fr": "Poussée par le chagrin de sa romance malheureuse avec Eduardo et par la perte tragique de ses proches, Amor cherche à se venger de la famille de celui-ci. À son insu, sa fille est toujours en vie et vit une histoire d’amour semblable avec le fils d’Eduardo."
+ },
+ "series:PK": {
+  "en": "Sometimes even love is not enough to keep some people happy. Meray Paas Tum Ho revolves around the lives of an ordinary couple, Danish and Mehwish who have different needs and mindset which slowly drifts them apart.",
+  "fr": "Parfois, même l’amour ne suffit pas à rendre certaines personnes heureuses. Meray Paas Tum Ho tourne autour de la vie d’un couple ordinaire, Danish et Mehwish, qui ont des besoins et une mentalité différents, ce qui les éloigne lentement l’un de l’autre."
+ },
+ "series:PL": {
+  "en": "Ranczo [\"Ranch\"] is a Polish television comedy series, directed by Wojciech Adamczyk, that has aired since March 2006 on TVP1. It follows the story of Lucy Wilska, a Polish-American who has inherited her grandmother's country home in the fictional small town of Wilkowyje. She arrives in Wilkowyje intent on selling the cottage but, after seeing the charm of the village, decides to stay.",
+  "fr": "Ranczo (« Le Ranch ») est une série comique télévisée polonaise, réalisée par Wojciech Adamczyk, diffusée depuis mars 2006 sur TVP1. Elle raconte l’histoire de Lucy Wilska, une Polono-Américaine qui a hérité de la maison de campagne de sa grand-mère dans la petite ville fictive de Wilkowyje. Elle arrive à Wilkowyje avec l’intention de vendre la maison mais, séduite par le charme du village, décide de rester."
+ },
+ "series:PS": {
+  "en": "A satirical Palestinian political series that comically criticizes reality, and each episode bears a different title, such as Syrian Drama, Smudge, Splash, Elections, etc.",
+  "fr": "Une série politique palestinienne satirique qui critique la réalité de façon comique. Chaque épisode porte un titre différent, par exemple Drame syrien, Tache, Éclaboussure, Élections, etc."
+ },
+ "series:RO": {
+  "en": "\"Las Fierbinti\" is a Romanian drama-comedy series set in a fictional small village, where everyday life, local politics, and village gossip turn into humor and chaos.",
+  "fr": "« Las Fierbinti » est une série roumaine de drame et de comédie qui se passe dans un petit village fictif, où la vie quotidienne, la politique locale et les commérages du village tournent à l’humour et au chaos."
+ },
+ "series:RS": {
+  "en": "The intertwined lives of numerous characters set in 1990s Belgrade who all try to live happily during rather unhappy times.",
+  "fr": "Les vies entremêlées de nombreux personnages, dans le Belgrade des années 1990, qui essaient tous de vivre heureux en des temps plutôt malheureux."
+ },
+ "series:SD": {
+  "en": "The series follows a man struggling to provide for his family as difficult circumstances push him down a darker path, leading him to embrace a new side of himself.",
+  "fr": "La série suit un homme qui peine à faire vivre sa famille, alors que des circonstances difficiles le poussent sur une pente plus sombre et l’amènent à embrasser une nouvelle facette de lui-même."
+ },
+ "series:SE": {
+  "en": "Svensson, Svensson is a Swedish sitcom. It has also been made into a feature film and a play.\n\nTwo seasons consisting of 12 episodes each were broadcast in the autumn of 1994 and the autumn of 1996. They have since been repeated numerous times. The series was revived for a third season in 2007.\n\nSvensson, Svensson is one of the most successful sitcoms in Swedish television history. During the second season, each episode gathered more than 2.5 million viewers, in a country which at the time had a population of around 8.8 million people. The most watched episode was broadcast on 17 November 1996 and gathered 3,395,000 viewers.\n\nThe series centres around the Svensson family who lives in the Vivalla area of Örebro. The family consists of the father Gustav who works as mailman, the mother Lena who works at a bank, their teenage daughter Lina and their son Max.\n\nFor the revival, Gustav has had to retire from his work at the post office, while Lena works for the local government. Max now works at the bank and Lina has married the conductor John who brought his daughter Greta into the family.",
+  "fr": "Svensson, Svensson est une sitcom suédoise. Elle a aussi été adaptée en long métrage et en pièce de théâtre.\n\nDeux saisons de 12 épisodes chacune ont été diffusées à l’automne 1994 et à l’automne 1996. Elles ont depuis été rediffusées de nombreuses fois. La série a été relancée pour une troisième saison en 2007.\n\nSvensson, Svensson est l’une des sitcoms les plus réussies de l’histoire de la télévision suédoise. Pendant la deuxième saison, chaque épisode a réuni plus de 2,5 millions de téléspectateurs, dans un pays qui comptait alors environ 8,8 millions d’habitants. L’épisode le plus regardé, diffusé le 17 novembre 1996, a rassemblé 3 395 000 téléspectateurs.\n\nLa série est centrée sur la famille Svensson, qui vit dans le quartier de Vivalla, à Örebro. La famille se compose du père Gustav, facteur, de la mère Lena, qui travaille dans une banque, de leur fille adolescente Lina et de leur fils Max.\n\nPour la reprise, Gustav a dû prendre sa retraite de la poste, tandis que Lena travaille pour la collectivité locale. Max travaille maintenant à la banque et Lina a épousé le chef d’orchestre John, qui a fait entrer sa fille Greta dans la famille."
+ },
+ "series:SG": {
+  "en": "A biographic flashback of an extended Peranakan family in Malacca; set in the 1930s, the story spans over 70 years and several generations of three families.",
+  "fr": "Un retour en arrière biographique sur une grande famille peranakan de Malacca. L’histoire commence dans les années 1930 et couvre plus de 70 ans et plusieurs générations de trois familles."
+ },
+ "series:SI": {
+  "en": "The story takes place in the Goriska region, on an estate worth several million euros, which is also a tourist facility outside the series. The Spacapans have owned this estate since 1715. The current owner of the estate is Berto Spacapan, whose wife Tonka died in an accident.",
+  "fr": "L’histoire se déroule dans la région de Goriška, sur un domaine qui vaut plusieurs millions d’euros et qui est aussi un site touristique en dehors de la série. Les Špacapan possèdent ce domaine depuis 1715. Son propriétaire actuel est Berto Špacapan, dont la femme Tonka est morte dans un accident."
+ },
+ "series:SY": {
+  "en": "A modern classic of Arab television. A social drama set in the 1920s in Damascus- It highlights Damascene life, noble values, and ancient customs and traditions represented by the people of Harat al-Dabeh who fled to Harat al-Salihiyah after the French bombed Harat al-Dabeh. The events take place after the gold is stolen from the house of the cloth merchant Abu Ibrahim, and the guard Abu al-Samu is killed. The men of the neighborhood try to find the thief.",
+  "fr": "Un classique moderne de la télévision arabe. Un drame social qui se passe dans les années 1920 à Damas. Il met en lumière la vie damascène, les nobles valeurs et les anciennes coutumes et traditions incarnées par les habitants de Harat al-Dabeh, réfugiés à Harat al-Salihiyah après le bombardement de Harat al-Dabeh par les Français. Les événements commencent après le vol de l’or dans la maison du marchand de tissus Abou Ibrahim et le meurtre du gardien Abou al-Samou. Les hommes du quartier essaient de retrouver le voleur."
+ },
+ "series:TH": {
+  "en": "Kobori, a young Japanese soldier, falls in love with Angsumalin, a Thai woman, with pure intentions. However, their love is interrupted by political games, turning it into a bittersweet affair. By the time Angsumalin, who is deeply devoted to her country, realizes the truth in her heart, it might be too late.",
+  "fr": "Kobori, un jeune soldat japonais, tombe amoureux d’Angsumalin, une Thaïlandaise, avec des intentions pures. Mais leur amour est interrompu par des jeux politiques, qui en font une liaison douce-amère. Quand Angsumalin, profondément dévouée à son pays, prend conscience de la vérité dans son cœur, il sera peut-être trop tard."
+ },
+ "series:TZ": {
+  "en": "JQ Knew That is a 2021 Tv series showing a young man named Josephs who is considered a traitor and a bad luck by his society because he wanted to induce civilization to his local village after being abroad in studies. The villagers did not believe in western culture.",
+  "fr": "JQ Knew That est une série télévisée de 2021 qui montre un jeune homme nommé Josephs, considéré par sa société comme un traître et un porte-malheur parce qu’il voulait apporter la civilisation à son village après avoir étudié à l’étranger. Les villageois ne croyaient pas à la culture occidentale."
+ },
+ "series:VE": {
+  "en": "A loving overweight woman must overcome the obstacles in the way between her and her true love.",
+  "fr": "Une femme aimante et en surpoids doit surmonter les obstacles qui se dressent entre elle et son véritable amour."
+ },
+ "series:XK": {
+  "en": "The life of a greedy businessman, his wife and their four children.",
+  "fr": "La vie d’un homme d’affaires cupide, de sa femme et de leurs quatre enfants."
+ },
+ "series:YE": {
+  "en": "A rogue group of armed bandits loots innocent people on the streets, while police forces and tribesmen try to get rid of them and their evils, and then events follow.",
+  "fr": "Une bande de bandits armés dépouille des innocents dans la rue, tandis que les forces de police et les hommes des tribus essaient de s’en débarrasser et d’en finir avec leurs méfaits. Les événements s’enchaînent ensuite."
+ },
+ "series:ZA": {
+  "en": "initially recounted the tale of two KwaMashu township families, the criminal Xulu family and the Christian Mdletshe family, whose boys were switched during childbirth in a hospital. But since then, a lot has changed in the plot.",
+  "fr": "Au départ, la série raconte l’histoire de deux familles du township de KwaMashu : les Xulu, des criminels, et les Mdletshe, des chrétiens, dont les garçons ont été échangés à la naissance dans un hôpital. Mais depuis, l’intrigue a beaucoup changé."
+ }
+}

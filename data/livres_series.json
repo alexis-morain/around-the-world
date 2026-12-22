@@ -1,7 +1,7 @@
 {
  "AD": {
   "book": {
-   "orig": "",
+   "orig": "Blau de Prússia",
    "fr": "",
    "en": "Blau de Prússia",
    "author": "Albert Villaró i Boix",
@@ -25,7 +25,7 @@
  },
  "AE": {
   "book": {
-   "orig": "",
+   "orig": "شاهندة",
    "fr": "",
    "en": "Shahenda",
    "author": "Rashid Abdullah Al Noaimi",
@@ -88,7 +88,7 @@
  },
  "AG": {
   "book": {
-   "orig": "",
+   "orig": "Unburnable",
    "fr": "",
    "en": "Unburnable",
    "author": "Marie-Elena John",
@@ -151,7 +151,7 @@
  },
  "AM": {
   "book": {
-   "orig": "",
+   "orig": "Վերք Հայաստանի",
    "fr": "",
    "en": "Wounds of Armenia",
    "author": "Khatchatour Abovian",
@@ -189,7 +189,7 @@
  },
  "AO": {
   "book": {
-   "orig": "",
+   "orig": "Luuanda",
    "fr": "Histoire de la poule et de l'oeuf",
    "en": "Luuanda",
    "author": "José Luandino Vieira",
@@ -453,8 +453,8 @@
  },
  "BD": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "লজ্জা",
+   "fr": "Lajja",
    "en": "Lajja",
    "author": "Taslima Nasreen",
    "author_en": "Taslima Nasrin",
@@ -579,7 +579,7 @@
    "author_en": "Ivan Vazov",
    "year": "1889",
    "qid": "Q2668054",
-   "links": 19,
+   "links": 20,
    "level": "A",
    "metric": "survey",
    "value": "Vainqueur de la campagne « Голямото четене » (Big Read) de la BNT en 2009 : roman préféré des Bulgares",
@@ -612,7 +612,7 @@
  },
  "BH": {
   "book": {
-   "orig": "",
+   "orig": "معلقة طرفة بن العبد",
    "fr": "",
    "en": "Muʻallaqah of Tarafa",
    "author": "T̩arafa ibn al-ʿAbd",
@@ -659,10 +659,10 @@
    "author_en": "Roland Rugero",
    "year": "2012",
    "qid": "Q55604713",
-   "links": 1,
+   "links": 2,
    "level": "C",
    "metric": "wikipedia",
-   "value": "1",
+   "value": "2",
    "source_url": "https://www.wikidata.org/wiki/Q55604713",
    "cover": "/covers/Q55604713.jpg",
    "cover_credit": "https://openlibrary.org/works/OL20249801W",
@@ -810,7 +810,7 @@
  "BW": {
   "book": {
    "orig": "A Question of Power",
-   "fr": "",
+   "fr": "Question de pouvoirs",
    "en": "A Question of Power",
    "author": "Bessie Head",
    "author_en": "Bessie Emery Head",
@@ -873,7 +873,7 @@
  },
  "BZ": {
   "book": {
-   "orig": "",
+   "orig": "In Times Like These",
    "fr": "",
    "en": "In Times Like These",
    "author": "Zee Edgell",
@@ -1267,8 +1267,8 @@
  },
  "CR": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "Cocorí",
+   "fr": "Cocori",
    "en": "Cocorí",
    "author": "Joaquín Gutiérrez",
    "author_en": "Joaquín Gutiérrez Mangel",
@@ -1436,7 +1436,7 @@
    "author_en": "Patrick Süskind",
    "year": "1985",
    "qid": "Q459303",
-   "links": 41,
+   "links": 42,
    "level": "A",
    "metric": "survey",
    "value": "4e du sondage ZDF « Unsere Besten : les livres préférés des Allemands » (2004), 1er roman de langue allemande après Tolkien, la Bible et Follett",
@@ -1536,7 +1536,7 @@
  "DM": {
   "book": {
    "orig": "Good Morning, Midnight",
-   "fr": "",
+   "fr": "Bonjour minuit",
    "en": "Good Morning, Midnight",
    "author": "Jean Rhys",
    "author_en": "Jean Rhys",
@@ -1610,7 +1610,7 @@
    "level": "B",
    "metric": "sales",
    "value": "plus d'un million d'exemplaires vendus dans le monde arabe, hors éditions pirates (site de l'autrice) ; 2,3 millions d'exemplaires pour l'ensemble de son œuvre selon Forbes 2006",
-   "source_url": "https://www.ahlammosteghanemi.com/biographie",
+   "source_url": "https://web.archive.org/web/20260722144152/https://www.ahlammosteghanemi.com/biographie",
    "cover": "/covers/Q12212596.jpg",
    "cover_credit": "https://openlibrary.org/works/OL12463490M",
    "research_note": "Chiffre mondial arabe, pas propre à l'Algérie ; source = site de l'autrice, recoupé par Wikipédia FR. Œuvre en arabe, conforme à l'override.",
@@ -1909,7 +1909,7 @@
    "author_en": "Antoine de Saint-Exupéry",
    "year": "1943",
    "qid": "Q25338",
-   "links": 151,
+   "links": 152,
    "level": "A",
    "metric": "sales",
    "value": "Plus de 12 millions d'exemplaires vendus en France (plus de 200 millions dans le monde)",
@@ -1990,7 +1990,7 @@
    "author_en": "J. R. R. Tolkien",
    "year": "1954",
    "qid": "Q15228",
-   "links": 149,
+   "links": 150,
    "level": "A",
    "metric": "survey",
    "value": "N°1 du sondage BBC The Big Read 2003 (plus de 700 000 votes) : roman préféré des Britanniques",
@@ -2127,7 +2127,7 @@
  },
  "GM": {
   "book": {
-   "orig": "",
+   "orig": "Chaff on the Wind",
    "fr": "",
    "en": "Chaff on the Wind",
    "author": "Ebou Dibba",
@@ -2513,7 +2513,7 @@
    "tmdb_id": 131876,
    "poster": "/kmrriUVoMcplpC9Yodp8qUNnSDA.jpg",
    "votes": 1,
-   "lang": "en",
+   "lang": "id",
    "level": "A",
    "metric": "ratings",
    "value": "rating 14,8 / share 51,5 % le 23/02/2021 (AGB Nielsen) ; présenté comme la sinetron au plus haut rating",
@@ -2843,8 +2843,8 @@
  },
  "JO": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "مدن الملح",
+   "fr": "Villes de sel",
    "en": "Cities of Salt",
    "author": "Abd al-Rahman Munif",
    "author_en": "Abdul Rahman Munif",
@@ -3139,7 +3139,7 @@
  },
  "KW": {
   "book": {
-   "orig": "",
+   "orig": "ساق البامبو",
    "fr": "",
    "en": "The Bamboo Stalk",
    "author": "Saud Alsanousi",
@@ -3181,7 +3181,7 @@
    "orig": "Ұшқан ұя",
    "fr": "Le Nid natal",
    "en": "The Soaring Nest",
-   "author": "Baurzhan Momyshuly",
+   "author": "Baourjan Momych-Ouli",
    "author_en": "Baurzhan Momyshuly",
    "year": "1975",
    "qid": "Q20486355",
@@ -3282,7 +3282,7 @@
  },
  "LC": {
   "book": {
-   "orig": "",
+   "orig": "Beef, No Chicken",
    "fr": "",
    "en": "Beef, No Chicken",
    "author": "Derek Walcott",
@@ -3331,7 +3331,7 @@
  "LK": {
   "book": {
    "orig": "The Seven Moons of Maali Almeida",
-   "fr": "",
+   "fr": "Les Sept Lunes de Maali Almeida",
    "en": "The Seven Moons of Maali Almeida",
    "author": "Shehan Karunatilaka",
    "author_en": "Shehan Karunatilaka",
@@ -3418,7 +3418,7 @@
  },
  "LT": {
   "book": {
-   "orig": "",
+   "orig": "Metai",
    "fr": "Metai",
    "en": "The Seasons",
    "author": "Kristijonas Donelaitis",
@@ -3538,8 +3538,8 @@
  },
  "LY": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "العلكة",
+   "fr": "Chewing-gum",
    "en": "Chewing Gum",
    "author": "Mansour Bushnaf",
    "author_en": "Mansour Bushnaf",
@@ -3681,7 +3681,7 @@
  },
  "ME": {
   "book": {
-   "orig": "",
+   "orig": "Луча микрокозма",
    "fr": "",
    "en": "The Ray of the Microcosm",
    "author": "Petar II Petrović-Njegoš",
@@ -3734,8 +3734,8 @@
  },
  "MK": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "Сестрата на Зигмунд Фројд",
+   "fr": "La Liste de Freud",
    "en": "Freud's Sister",
    "author": "Goce Smilevski",
    "author_en": "Goce Smilevski",
@@ -3802,7 +3802,7 @@
  },
  "MN": {
   "book": {
-   "orig": "",
+   "orig": "Гологдсон хүүхэн",
    "fr": "",
    "en": "Gologdson huuhen",
    "author": "Tsendiin Damdinsüren",
@@ -3927,7 +3927,7 @@
  },
  "MW": {
   "book": {
-   "orig": "",
+   "orig": "A Love Poem for My Country",
    "fr": "",
    "en": "A Love Poem for My Country",
    "author": "Frank Chipasula",
@@ -3992,7 +3992,7 @@
  },
  "MY": {
   "book": {
-   "orig": "",
+   "orig": "Hikayat Abdullah",
    "fr": "",
    "en": "Hikayat Abdullah",
    "author": "Abdullah bin Abdul Kadir",
@@ -4127,7 +4127,7 @@
  "NI": {
   "book": {
    "orig": "Azul…",
-   "fr": "",
+   "fr": "Azul",
    "en": "Azul",
    "author": "Rubén Darío",
    "author_en": "Rubén Darío",
@@ -4198,10 +4198,10 @@
    "author_en": "Jostein Gaarder",
    "year": "1991",
    "qid": "Q61324",
-   "links": 53,
+   "links": 54,
    "level": "B",
    "metric": "wikipedia",
-   "value": "53",
+   "value": "54",
    "source_url": "https://www.wikidata.org/wiki/Q61324",
    "cover": "/covers/Q61324.jpg",
    "cover_credit": "https://openlibrary.org/works/OL922430W",
@@ -4317,7 +4317,7 @@
  "OM": {
   "book": {
    "orig": "",
-   "fr": "",
+   "fr": "Les Corps célestes",
    "en": "Celestial Bodies",
    "author": "Jokha Alharthi",
    "author_en": "Jokha al-Harthi",
@@ -4371,7 +4371,7 @@
    "votes": 0,
    "lang": "es",
    "level": "B",
-   "metric": "rating",
+   "metric": "ratings",
    "value": "12,2 de rating (34 % de part d'audience) en total personnes, 15,6 chez les femmes, « production nationale la plus vue » selon Telemetro",
    "source_url": "https://www.produ.com/television/noticias/el-picaflor-original-de-telemetro-triunfa-con-la-audiencia-panamena/",
    "research_note": "Page ouverte (PRODU, article daté du 28 juil. 2016) : chiffres communiqués par la chaîne Telemetro, novela panameña lancée le 4 juil. 2016 ; le texte écrit « du 2017 » (coquille probable, l'article date de 2016). Mesure d'audience faite à Panama mais relayée par le diffuseur, sur les premières semaines seulement. TMDB 284587 vérifié (El Picaflor, 2016-07-04, origine PA, 0 vote). Autre candidate : La cáscara (1996, TMDB 319495), sans source de popularité."
@@ -4547,8 +4547,8 @@
  },
  "PS": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "رجال في الشمس",
+   "fr": "Des hommes dans le soleil",
    "en": "Men in the Sun",
    "author": "Ghassan Kanafani",
    "author_en": "Ghassan Kanafani",
@@ -4846,8 +4846,8 @@
  },
  "SA": {
   "book": {
-   "orig": "Girls of Riyadh",
-   "fr": "",
+   "orig": "بنات الرياض",
+   "fr": "Les Filles de Riyad",
    "en": "Girls of Riyadh",
    "author": "Rajaa Alsanea",
    "author_en": "Rajaa al-Sanea",
@@ -5036,7 +5036,7 @@
  },
  "SI": {
   "book": {
-   "orig": "",
+   "orig": "Zdravljica",
    "fr": "Zdravljica",
    "en": "Zdravljica",
    "author": "France Prešeren",
@@ -5076,7 +5076,7 @@
  },
  "SK": {
   "book": {
-   "orig": "",
+   "orig": "Marína",
    "fr": "",
    "en": "Marína",
    "author": "Andrej Sládkovič",
@@ -5235,7 +5235,7 @@
  },
  "SS": {
   "book": {
-   "orig": "",
+   "orig": "They Poured Fire on Us From the Sky",
    "fr": "",
    "en": "They Poured Fire on Us From the Sky",
    "author": "Benson Deng, Alephonsion Deng",
@@ -5307,7 +5307,7 @@
  },
  "SY": {
   "book": {
-   "orig": "",
+   "orig": "الشراع والعاصفة",
    "fr": "La voile et la tempête",
    "en": "Sail and Storm",
    "author": "Hanna Mineh",
@@ -5403,7 +5403,7 @@
    "tmdb_id": null,
    "poster": null,
    "votes": 0,
-   "lang": "mi",
+   "lang": "gej",
    "level": "B",
    "metric": "streaming",
    "value": "Plus de 6 millions de vues pour la saison 1 (10 épisodes), « un record pour une web-série togolaise » ; 4 millions de vues en deux mois (Ocean's News, mars 2024)",
@@ -5414,7 +5414,7 @@
  },
  "TH": {
   "book": {
-   "orig": "",
+   "orig": "คู่กรรม",
    "fr": "",
    "en": "Khu Kam",
    "author": "Thommayanti",
@@ -5547,7 +5547,7 @@
  },
  "TO": {
   "book": {
-   "orig": "",
+   "orig": "Tales of A Princess",
    "fr": "",
    "en": "Tales of A Princess",
    "author": "Suli Moa",
@@ -5578,7 +5578,7 @@
    "author_en": "Sabahattin Ali",
    "year": "1943",
    "qid": "Q6092439",
-   "links": 9,
+   "links": 10,
    "level": "B",
    "metric": "sales",
    "value": "1 625 922 exemplaires vendus en Turquie, 85 éditions entre 1998 et juillet 2017 (chiffres de Yapı Kredi Yayınları, un seul éditeur ; Kuyucaklı Yusuf du même auteur : 789 499)",
@@ -5856,7 +5856,7 @@
    "fr": "La Trêve",
    "en": "The Truce",
    "author": "Mario Benedetti",
-   "author_en": "Popis benedetti",
+   "author_en": "Mario Benedetti",
    "year": "1961",
    "qid": "Q5968310",
    "links": 8,
@@ -5932,10 +5932,10 @@
    "author_en": "Rómulo Gallegos",
    "year": "1929",
    "qid": "Q1272527",
-   "links": 12,
+   "links": 13,
    "level": "B",
    "metric": "wikipedia",
-   "value": "12",
+   "value": "13",
    "source_url": "https://www.wikidata.org/wiki/Q1272527",
    "cover": "/covers/Q1272527.jpg",
    "cover_credit": "https://openlibrary.org/works/OL1277046W",
@@ -5964,7 +5964,7 @@
  },
  "VN": {
   "book": {
-   "orig": "Đoạn Trường Tân Thanh",
+   "orig": "斷腸新聲",
    "fr": "Kim-Vân-Kiêu",
    "en": "The Tale of Kieu",
    "author": "Nguyễn Du",
@@ -6009,7 +6009,7 @@
  },
  "WS": {
   "book": {
-   "orig": "",
+   "orig": "Where We Once Belonged",
    "fr": "",
    "en": "Where We Once Belonged",
    "author": "Sia Figiel",
@@ -6053,8 +6053,8 @@
  },
  "YE": {
   "book": {
-   "orig": "",
-   "fr": "",
+   "orig": "ابنة سوسلوف",
+   "fr": "La Fille de Souslov",
    "en": "Suslov's Daughter",
    "author": "Habib Abdulrab Sarori",
    "author_en": "Habib Abdulrab Sarori",
@@ -6159,7 +6159,7 @@
  "ZW": {
   "book": {
    "orig": "Nervous Conditions",
-   "fr": "",
+   "fr": "À fleur de peau",
    "en": "Nervous Conditions",
    "author": "Tsitsi Dangarembga",
    "author_en": "Tsitsi Dangarembga",

@@ -9,7 +9,7 @@ export interface Film {
   title: string; title_fr: string; title_en: string; year: string; lang: string; animation: boolean;
   runtime: number | null; metric: string; value: string; source: string; runner_up: string;
   tmdb_id: number | null; imdb_id: string; poster: string | null; poster_url: string; poster_credit: string;
-  backdrop: string | null; overview_fr: string; overview_en: string;
+  backdrop: string | null; overview_fr: string; overview_en: string; overview_fr_tr?: string;
   providers_fr: Record<string, string[]>; justwatch_fr: string;
   tmdb_top: string; fatw: string; video: string; note_fr: string;
   ratings?: { imdb: Rating | null; tmdb: Rating | null; rt: Rating | null };
@@ -20,7 +20,7 @@ export interface Film {
   lb_best?: { tmdb_id: number; slug: string; year: string; orig: string; fr: string; en: string } | null;
 }
 /** Champs communs au livre et à la série après la fusion de la recherche (scripts/books_series.py). */
-interface WorkMeta { overview_fr?: string; overview_en?: string; level: string; metric: string; value: string; source_url: string; research_note?: string }
+interface WorkMeta { overview_fr?: string; overview_en?: string; overview_fr_tr?: string; level: string; metric: string; value: string; source_url: string; research_note?: string }
 /** Le livre du pays. qid peut être vide (absent de Wikidata), cover vide ou null (couverture typographique). */
 export interface Book extends WorkMeta { orig: string; fr: string; en: string; author: string; author_en: string; year: string; qid: string; wiki_fr?: string; wiki_en?: string; links: number; cover: string | null; cover_credit: string }
 /** La série du pays. tmdb_id et poster peuvent être null (série absente de TMDB). */
@@ -28,6 +28,10 @@ export interface Series extends WorkMeta { orig: string; fr: string; en: string;
 
 export const IMG = "https://image.tmdb.org/t/p/";
 export const CONTINENTS = ["europe", "africa", "middle_east", "asia", "americas", "oceania"];
+// langues que Intl.DisplayNames ne nomme pas
+const EXTRA_LANG_NAMES: Record<string, Record<Lang, string>> = {
+  mnk: { fr: "mandingue", en: "Mandinka" }, gej: { fr: "mina", en: "Mina" },
+};
 export const LANG_FIX: Record<string, string> = { cn: "yue", zxx: "zxx", sh: "sr", mo: "ro", "fr/en": "fr" };
 
 export const films: Film[] = (data as { films: Film[] }).films;
@@ -47,15 +51,16 @@ export function langName(code: string, lang: Lang): string {
   if (!code) return "";
   if (code === "zxx") return lang === "fr" ? "sans dialogue" : "no dialogue";
   if (code === "fr/en") return lang === "fr" ? "français et anglais" : "French and English";
+  if (EXTRA_LANG_NAMES[code]) return EXTRA_LANG_NAMES[code][lang];
   langNames[lang] ??= new Intl.DisplayNames([lang], { type: "language" });
   try { return langNames[lang]!.of(LANG_FIX[code] || code) || code; } catch { return code; }
 }
 
-export const localTitle = (f: Film, lang: Lang) => (lang === "fr" ? f.title_fr : f.title_en) || f.title;
+export const localTitle = (f: Film, lang: Lang) => workTitle({ orig: f.title, fr: f.title_fr, en: f.title_en }, lang);
 export const overview = (f: Film, lang: Lang) => (lang === "fr" ? f.overview_fr || f.overview_en : f.overview_en || f.overview_fr);
 /** Le résumé dans la langue de la page, ou l'autre langue en repli, avec la langue réelle du texte. */
 export function overviewIn(f: Film, lang: Lang): { text: string; lang: Lang; fallback: boolean } {
-  return pickOverview(f.overview_fr, f.overview_en, lang);
+  return pickOverview(f.overview_fr, f.overview_en, lang, f.overview_fr_tr);
 }
 export function posterSrc(f: Film, size: string): string {
   if (f.poster) return `${IMG}${size}${f.poster}`;

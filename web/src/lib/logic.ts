@@ -191,9 +191,15 @@ export function nameLen(name: string): "s" | "m" | "l" {
   return n <= 9 ? "s" : n <= 16 ? "m" : "l";
 }
 
-/** Titre d'un livre ou d'une série : langue de la page, puis titre original, puis l'autre langue. */
+// Grec, cyrillique, arménien, hébreu, arabe, indien, thaï, géorgien, éthiopien, CJK, hangul…
+const NON_LATIN = /[\u0370-\u03FF\u0400-\u052F\u0530-\u1DFF\u2E80-\uFFEF]/;
+
+/** Titre dans la langue de la page, sinon l'original, sinon l'autre langue ;
+ *  un titre en alphabet latin passe devant un titre illisible pour le visiteur. */
 export function workTitle(w: { orig: string; fr: string; en: string }, lang: Lang): string {
-  return (lang === "fr" ? w.fr : w.en) || w.orig || (lang === "fr" ? w.en : w.fr) || "";
+  const cands = (lang === "fr" ? [w.fr, w.orig, w.en] : [w.en, w.orig, w.fr]).filter(Boolean);
+  const first = cands[0] || "";
+  return NON_LATIN.test(first) ? cands.find((c) => !NON_LATIN.test(c)) || first : first;
 }
 
 /** Article Wikipédia d'un élément Wikidata dans la langue de la page (Wikidata redirige). */
@@ -231,12 +237,16 @@ export function workLinks(kind: "book" | "series", w: { qid?: string; tmdb_id?: 
 }
 
 /** Le résumé dans la langue de la page, ou l'autre langue en repli (avec la langue réelle du texte), ou rien si les deux manquent. */
-export function pickOverview(fr: string | undefined, en: string | undefined, lang: Lang): { text: string; lang: Lang; fallback: boolean } {
+export interface Overview { text: string; lang: Lang; fallback: boolean; translated: boolean }
+/** Résumé dans la langue de la page ; en français, la traduction de l'anglais (`frTr`)
+ *  passe avant le texte anglais ; sinon l'autre langue, signalée par `fallback`. */
+export function pickOverview(fr: string | undefined, en: string | undefined, lang: Lang, frTr?: string): Overview {
   const own = (lang === "fr" ? fr : en) || "";
-  if (own) return { text: own, lang, fallback: false };
+  if (own) return { text: own, lang, fallback: false, translated: false };
+  if (lang === "fr" && frTr) return { text: frTr, lang, fallback: false, translated: true };
   const other: Lang = lang === "fr" ? "en" : "fr";
   const text = (other === "fr" ? fr : en) || "";
-  return { text, lang: text ? other : lang, fallback: !!text };
+  return { text, lang: text ? other : lang, fallback: !!text, translated: false };
 }
 
 export type Box = [number, number, number, number];

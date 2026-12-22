@@ -1,7 +1,8 @@
 {
  "AD": {
   "book": "Q8210920",
-  "note": "Livre : Manual Digest est une chronique historique, pas une œuvre littéraire : roman suivant retenu."
+  "note": "Livre : Manual Digest est une chronique historique, pas une œuvre littéraire : roman suivant retenu.",
+  "book_orig": "Blau de Prússia"
  },
  "AF": {
   "book": "Q5688116",
@@ -10,11 +11,13 @@
  "AM": {
   "book": "Q13055019",
   "note": "Livre : L'Histoire de l'Arménie est une chronique ; Les Blessures de l'Arménie d'Abovian, premier roman arménien moderne, la suit. Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
-  "series_level": "B"
+  "series_level": "B",
+  "book_orig": "Վերք Հայաստանի"
  },
  "AO": {
   "series_level": "B",
-  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11)."
+  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
+  "book_orig": "Luuanda"
  },
  "AT": {
   "book": "Q1513820",
@@ -46,7 +49,8 @@
  },
  "BH": {
   "series_level": "B",
-  "note": "Série : niveau B, sondage de lecteurs d'un journal (2009, 420 voix) (3e passe, 20/11)."
+  "note": "Série : niveau B, sondage de lecteurs d'un journal (2009, 420 voix) (3e passe, 20/11).",
+  "book_orig": "معلقة طرفة بن العبد"
  },
  "BI": {
   "book_fr": "Baho!",
@@ -96,7 +100,9 @@
  },
  "CR": {
   "series_level": "B",
-  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11)."
+  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
+  "book_fr": "Cocori",
+  "book_orig": "Cocorí"
  },
  "CU": {
   "book": "Q579507",
@@ -119,7 +125,8 @@
  },
  "DM": {
   "series": null,
-  "note": "Série : Seule candidate : une série russe."
+  "note": "Série : Seule candidate : une série russe.",
+  "book_fr": "Bonjour minuit"
  },
  "DO": {
   "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11).",
@@ -224,7 +231,9 @@
  },
  "JO": {
   "book": "Q6854984",
-  "note": "Livre : Nicomaque de Gérase est un mathématicien grec : Villes de sel de Munif retenu."
+  "note": "Livre : Nicomaque de Gérase est un mathématicien grec : Villes de sel de Munif retenu.",
+  "book_fr": "Villes de sel",
+  "book_orig": "مدن الملح"
  },
  "KE": {
   "book": "Q3953479",
@@ -268,7 +277,8 @@
  },
  "LK": {
   "book_orig": "The Seven Moons of Maali Almeida",
-  "note": "Livre : titre original forcé (Wikidata renvoie un titre japonais)."
+  "note": "Livre : titre original forcé (Wikidata renvoie un titre japonais).",
+  "book_fr": "Les Sept Lunes de Maali Almeida"
  },
  "LR": {
   "note": "Livre : niveau B, classique sans chiffre de lecture (recherche du 27/11).",
@@ -278,7 +288,8 @@
   "book": "Q7762870",
   "note": "Livre : Le catéchisme de Mažvydas est religieux : Les Saisons de Donelaitis, premier poème lituanien, retenu. Série : Ølhunden Berit est norvégienne ; les séries lituaniennes ont moins de 3 votes. Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
   "series": null,
-  "series_level": "B"
+  "series_level": "B",
+  "book_orig": "Metai"
  },
  "LV": {
   "series_level": "B",
@@ -287,7 +298,9 @@
  "LY": {
   "book": "Q18786522",
   "note": "Livre : Le Livre vert est un texte politique de Kadhafi : Chewing Gum de Mansour Bushnaf, roman en arabe, retenu. Série : niveau B, classements de vues Facebook (3e passe, 20/11).",
-  "series_level": "B"
+  "series_level": "B",
+  "book_fr": "Chewing-gum",
+  "book_orig": "العلكة"
  },
  "MA": {
   "book": "Q3225152",
@@ -299,7 +312,9 @@
  },
  "MK": {
   "book": "Q29832270",
-  "note": "Livre : Les Chants populaires bulgares sont un recueil de chants collectés : La Liste de Freud de Goce Smilevski retenu."
+  "note": "Livre : Les Chants populaires bulgares sont un recueil de chants collectés : La Liste de Freud de Goce Smilevski retenu.",
+  "book_fr": "La Liste de Freud",
+  "book_orig": "Сестрата на Зигмунд Фројд"
  },
  "ML": {
   "book_level": "B",
@@ -313,7 +328,8 @@
  "MN": {
   "series": null,
   "note": "Série : 成吉思汗 est une production chinoise en mandarin. Série : niveau B, un seul mois de mesure (mai 2015) (3e passe, 20/11).",
-  "series_level": "B"
+  "series_level": "B",
+  "book_orig": "Гологдсон хүүхэн"
  },
  "MR": {
   "book": null,
@@ -375,7 +391,9 @@
  "PS": {
   "book": "Q2895697",
   "note": "Livre : Les candidats sont des textes antiques ou religieux : Des hommes dans le soleil de Ghassan Kanafani retenu. Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
-  "series_level": "B"
+  "series_level": "B",
+  "book_fr": "Des hommes dans le soleil",
+  "book_orig": "رجال في الشمس"
  },
  "PY": {
   "series_level": "B",
@@ -396,7 +414,9 @@
  },
  "SA": {
   "book": "Q4120154",
-  "note": "Livre : Les candidats sont religieux : Les Filles de Riyad de Rajaa Alsanea retenu."
+  "note": "Livre : Les candidats sont religieux : Les Filles de Riyad de Rajaa Alsanea retenu.",
+  "book_fr": "Les Filles de Riyad",
+  "book_orig": "بنات الرياض"
  },
  "SC": {
   "book": "Q137459255",
@@ -411,7 +431,8 @@
  },
  "SI": {
   "series_level": "B",
-  "note": "Série : niveau B, superlatif de presse, chiffres en extrait."
+  "note": "Série : niveau B, superlatif de presse, chiffres en extrait.",
+  "book_orig": "Zdravljica"
  },
  "SN": {
   "series_level": "B",
@@ -430,15 +451,18 @@
  "SY": {
   "book": "Q12188833",
   "note": "Livre : L'Échelle sainte est un texte religieux : La Voile et la tempête de Hanna Mina retenu. Série : niveau B, sondage de suivi, pas d'audience mesurée.",
-  "series_level": "B"
+  "series_level": "B",
+  "book_orig": "الشراع والعاصفة"
  },
  "TG": {
   "series_level": "B",
-  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11)."
+  "note": "Série : niveau B, mention de presse sans chiffre d'audience (3e passe, 20/11).",
+  "series_lang": "gej"
  },
  "TH": {
   "series_level": "B",
-  "note": "Série : niveau B, record annoncé par le diffuseur."
+  "note": "Série : niveau B, record annoncé par le diffuseur.",
+  "book_orig": "คู่กรรม"
  },
  "TM": {
   "book": null,
@@ -446,7 +470,8 @@
  },
  "TO": {
   "series": null,
-  "note": "Série : Seule candidate : une série turque."
+  "note": "Série : Seule candidate : une série turque.",
+  "book_orig": "Tales of A Princess"
  },
  "TR": {
   "book_level": "B",
@@ -490,11 +515,66 @@
  },
  "YE": {
   "series_level": "B",
-  "note": "Série : niveau B, vues YouTube d'une seule saison de Ramadan (3e passe, 20/11)."
+  "note": "Série : niveau B, vues YouTube d'une seule saison de Ramadan (3e passe, 20/11).",
+  "book_fr": "La Fille de Souslov",
+  "book_orig": "ابنة سوسلوف"
  },
  "ZW": {
   "book": "Q6996918",
   "note": "Livre : Peter V. Brett est américain : À fleur de peau de Tsitsi Dangarembga retenu. Série : niveau B, chiffre du promoteur (câble USAID 2003) (3e passe, 20/11).",
-  "series_level": "B"
+  "series_level": "B",
+  "book_fr": "À fleur de peau"
+ },
+ "ID": {
+  "series_lang": "id"
+ },
+ "BD": {
+  "book_fr": "Lajja",
+  "book_orig": "লজ্জা"
+ },
+ "BW": {
+  "book_fr": "Question de pouvoirs"
+ },
+ "NI": {
+  "book_fr": "Azul"
+ },
+ "OM": {
+  "book_fr": "Les Corps célestes"
+ },
+ "AE": {
+  "book_orig": "شاهندة"
+ },
+ "AG": {
+  "book_orig": "Unburnable"
+ },
+ "BZ": {
+  "book_orig": "In Times Like These"
+ },
+ "GM": {
+  "book_orig": "Chaff on the Wind"
+ },
+ "KW": {
+  "book_orig": "ساق البامبو"
+ },
+ "LC": {
+  "book_orig": "Beef, No Chicken"
+ },
+ "ME": {
+  "book_orig": "Луча микрокозма"
+ },
+ "MW": {
+  "book_orig": "A Love Poem for My Country"
+ },
+ "MY": {
+  "book_orig": "Hikayat Abdullah"
+ },
+ "SK": {
+  "book_orig": "Marína"
+ },
+ "SS": {
+  "book_orig": "They Poured Fire on Us From the Sky"
+ },
+ "WS": {
+  "book_orig": "Where We Once Belonged"
  }
 }

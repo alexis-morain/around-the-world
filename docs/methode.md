@@ -55,4 +55,4 @@ Mêmes règles d'origine et de langue que pour les films : auteur du pays, ou s�
 - Les petits pays ont peu de sources : 28 pays sans livre et 76 sans série.
 - Plusieurs niveaux A reposent sur des extraits de recherche plutôt que sur la page complète de la source ; la note de chaque œuvre le signale.
 - Certains titres français de séries sont des traductions faites pendant la recherche.
-- Résumés : début de l'article Wikipédia pour les livres (CC BY-SA), synopsis TMDB pour les séries. Couvertures : Open Library, sinon une couverture typographique.
+- Résumés : début de l'article Wikipédia pour les livres (CC BY-SA), synopsis TMDB pour les séries. Quand il n'existe qu'en anglais, la fiche française en donne une traduction, signalée « Résumé traduit de l'anglais » (films, livres et séries). Couvertures : Open Library, sinon une couverture typographique.

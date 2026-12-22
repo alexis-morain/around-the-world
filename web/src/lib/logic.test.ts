@@ -127,6 +127,16 @@ describe("workTitle", () => {
     expect(workTitle({ orig: "Dark", fr: "", en: "" }, "fr")).toBe("Dark");
     expect(workTitle({ orig: "", fr: "", en: "Solaris" }, "fr")).toBe("Solaris");
   });
+  it("préfère un titre en alphabet latin quand le titre choisi ne l'est pas", () => {
+    // TMDB recopie l'original comme titre français quand le film n'est pas sorti en France
+    expect(workTitle({ orig: "المعلم", fr: "المعلم", en: "The Teacher" }, "fr")).toBe("The Teacher");
+    expect(workTitle({ orig: "Скажене весілля", fr: "", en: "Crazy Wedding" }, "fr")).toBe("Crazy Wedding");
+    expect(workTitle({ orig: "陽光女子合唱團", fr: "", en: "陽光女子合唱團" }, "en")).toBe("陽光女子合唱團");
+  });
+  it("garde l'alphabet latin étendu (vietnamien, roumain, islandais)", () => {
+    expect(workTitle({ orig: "Mưa đỏ", fr: "Mưa đỏ", en: "Red Rain" }, "fr")).toBe("Mưa đỏ");
+    expect(workTitle({ orig: "Nea Mărin miliardar", fr: "", en: "Uncle Marin" }, "fr")).toBe("Nea Mărin miliardar");
+  });
 });
 
 describe("wikiUrl", () => {
@@ -306,15 +316,20 @@ describe("nameLen", () => {
 
 describe("pickOverview", () => {
   it("donne le texte de la langue de la page", () => {
-    expect(pickOverview("Bonjour", "Hello", "fr")).toEqual({ text: "Bonjour", lang: "fr", fallback: false });
-    expect(pickOverview("Bonjour", "Hello", "en")).toEqual({ text: "Hello", lang: "en", fallback: false });
+    expect(pickOverview("Bonjour", "Hello", "fr")).toEqual({ text: "Bonjour", lang: "fr", fallback: false, translated: false });
+    expect(pickOverview("Bonjour", "Hello", "en")).toEqual({ text: "Hello", lang: "en", fallback: false, translated: false });
   });
   it("retombe sur l'autre langue avec la mention", () => {
-    expect(pickOverview("", "Hello", "fr")).toEqual({ text: "Hello", lang: "en", fallback: true });
-    expect(pickOverview("Bonjour", undefined, "en")).toEqual({ text: "Bonjour", lang: "fr", fallback: true });
+    expect(pickOverview("", "Hello", "fr")).toEqual({ text: "Hello", lang: "en", fallback: true, translated: false });
+    expect(pickOverview("Bonjour", undefined, "en")).toEqual({ text: "Bonjour", lang: "fr", fallback: true, translated: false });
+  });
+  it("en français, préfère la traduction de l'anglais au texte anglais, avec sa mention", () => {
+    expect(pickOverview("", "Hello", "fr", "Bonjour (traduit)")).toEqual({ text: "Bonjour (traduit)", lang: "fr", fallback: false, translated: true });
+    expect(pickOverview("Bonjour", "Hello", "fr", "Autre")).toEqual({ text: "Bonjour", lang: "fr", fallback: false, translated: false });
+    expect(pickOverview("", "Hello", "en", "Bonjour (traduit)")).toEqual({ text: "Hello", lang: "en", fallback: false, translated: false });
   });
   it("ne donne rien si les deux manquent", () => {
-    expect(pickOverview("", "", "fr")).toEqual({ text: "", lang: "fr", fallback: false });
+    expect(pickOverview("", "", "fr")).toEqual({ text: "", lang: "fr", fallback: false, translated: false });
     expect(pickOverview(undefined, undefined, "en").text).toBe("");
   });
 });

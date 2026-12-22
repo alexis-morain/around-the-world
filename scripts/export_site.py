@@ -73,6 +73,32 @@ BOOKS_SERIES = json.loads(BS_PATH.read_text()) if BS_PATH.exists() else {}
 LB_PATH = ROOT / "data" / "letterboxd_best.json"
 LB_BEST = json.loads(LB_PATH.read_text())["films"] if LB_PATH.exists() else {}
 
+TR_PATH = ROOT / "data" / "resumes_fr_traduits.json"
+TRANSLATED = json.loads(TR_PATH.read_text()) if TR_PATH.exists() else {}
+YT_PATH = ROOT / "data" / "trailers_youtube.json"
+YT_TRAILERS = json.loads(YT_PATH.read_text()) if YT_PATH.exists() else {}
+
+
+def translated_fr(key, overview_fr, overview_en):
+    """Traduction française de l'anglais, seulement si le résumé anglais n'a pas changé."""
+    t = TRANSLATED.get(key)
+    if overview_fr or not overview_en or not isinstance(t, dict) or t.get("en") != overview_en:
+        return ""
+    return t.get("fr", "")
+
+
+def with_translation(work, key):
+    if not work:
+        return work
+    tr = translated_fr(key, work.get("overview_fr"), work.get("overview_en"))
+    return {**work, "overview_fr_tr": tr} if tr else work
+
+
+def youtube_trailer(iso, title):
+    t = YT_TRAILERS.get(iso)
+    return t["key"] if isinstance(t, dict) and t.get("title") == title else ""
+
+
 films = []
 for r in rows:
     kind, value = metric(r.get("critere"))
@@ -96,9 +122,11 @@ for r in rows:
         "video": video_text(r.get("video")), "note_fr": note_fr(r.get("note"), r.get("iso2", "")),
         "decade": decade(r.get("annee")),
         "ratings": {k: ratings_row.get(k) for k in ("imdb", "tmdb", "rt")},
-        "trailer": (ratings_row.get("trailer") or {}).get("key", ""),
-        "book": (BOOKS_SERIES.get(r["iso2"]) or {}).get("book"),
-        "series": (BOOKS_SERIES.get(r["iso2"]) or {}).get("series"),
+        "overview_fr_tr": translated_fr(f"film:{r['iso2']}", r.get("overview_fr"), r.get("overview_en")),
+        "trailer": (ratings_row.get("trailer") or {}).get("key", "")
+                   or youtube_trailer(r["iso2"], r.get("titre_original") or ""),
+        "book": with_translation((BOOKS_SERIES.get(r["iso2"]) or {}).get("book"), f"book:{r['iso2']}"),
+        "series": with_translation((BOOKS_SERIES.get(r["iso2"]) or {}).get("series"), f"series:{r['iso2']}"),
         "lb_best": LB_BEST.get(r["iso2"]),
     })
 
